@@ -8,7 +8,7 @@ interface UiState {
   selectedSpotId: string | null;
   compare: string[];
   mapZoneId: number | null;
-  layers: { npcs: boolean; ore: boolean; herb: boolean; fishing_pool: boolean; spots: boolean; route: boolean; hull: boolean };
+  layers: { npcs: boolean; ore: boolean; herb: boolean; fishing_pool: boolean; spots: boolean; route: boolean; hull: boolean; flight: boolean; repair: boolean; vendor: boolean; inn: boolean };
   showAllResources: boolean;
   setFilters: (f: Partial<FinderFilters>) => void;
   setSort: (s: SortKey) => void;
@@ -25,7 +25,7 @@ export const useUi = create<UiState>((set) => ({
   selectedSpotId: null,
   compare: [],
   mapZoneId: null,
-  layers: { npcs: true, ore: true, herb: true, fishing_pool: true, spots: true, route: true, hull: true },
+  layers: { npcs: true, ore: true, herb: true, fishing_pool: true, spots: true, route: true, hull: true, flight: true, repair: true, vendor: false, inn: true },
   showAllResources: false,
   setFilters: (f) => set((s) => ({ filters: { ...s.filters, ...f } })),
   setSort: (sort) => set({ sort }),

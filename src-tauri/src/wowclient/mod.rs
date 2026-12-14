@@ -3,9 +3,13 @@
 //! stitches them and keeps the result only in the app data folder. Nothing is downloaded or redistributed,
 //! the game files are opened read-only and the game process is never touched.
 
+pub mod aerial;
 pub mod blp;
 pub mod casc;
+pub mod cdn;
 pub mod db2;
+pub mod model;
+mod probe;
 
 use crate::error::{AppError, AppResult};
 use crate::i18n::tr;

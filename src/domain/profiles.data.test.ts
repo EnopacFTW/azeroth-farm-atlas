@@ -155,3 +155,28 @@ describe('AoE-Filter und Fraktion (Community-Spots)', () => {
     expect(c.farmableBy).toBe('alliance');
   });
 });
+
+describe('Klassen-Eignung aus den Farm-Guides', () => {
+  const mage: Profile = { ...base, class: 'mage', level: 42, goals: ['xp'] };
+  const ranked = rankSpots(mage, candidates(42), f({ objectives: ['xp'] }));
+
+  it('rated community spots carry the class rating and a guide', () => {
+    const ww = ranked.find((r) => r.spot.id === 'community:mageweave-tanaris-wastewander')!;
+    expect(ww).toBeTruthy();
+    expect(ww.spot.classFit?.mage).toBe(5);
+    expect(ww.spot.hasGuide).toBeTruthy();
+    expect(ww.factors.find((x) => x.key === 'class')?.value).toBe(1);
+  });
+
+  it('"for my class" keeps only spots the guides rate 3+ for the class', () => {
+    const only = rankSpots(mage, candidates(42), f({ objectives: ['xp'], myClassOnly: true }));
+    expect(only.length).toBeGreaterThan(0);
+    for (const r of only) expect(r.spot.classFit?.mage ?? 0).toBeGreaterThanOrEqual(3);
+  });
+
+  it('a hunter does not get the mage rating', () => {
+    const hunter = rankSpots({ ...mage, class: 'hunter' }, candidates(42), f({ objectives: ['xp'] }));
+    const ww = hunter.find((r) => r.spot.id === 'community:mageweave-tanaris-wastewander');
+    expect(ww?.factors.find((x) => x.key === 'class')).toBeUndefined();
+  });
+});

@@ -57,6 +57,11 @@ pub async fn zone_layer(state: State<'_, AppState>, zone_id: u32) -> AppResult<V
 }
 
 #[tauri::command]
+pub async fn dungeon_farms(state: State<'_, AppState>) -> AppResult<Vec<Value>> {
+    game::dungeon_farms(&*state.game()?)
+}
+
+#[tauri::command]
 pub async fn list_sources(state: State<'_, AppState>) -> AppResult<Vec<Value>> {
     game::sources(&*state.game()?)
 }
@@ -64,4 +69,33 @@ pub async fn list_sources(state: State<'_, AppState>) -> AppResult<Vec<Value>> {
 #[tauri::command]
 pub async fn get_coverage(state: State<'_, AppState>) -> AppResult<Value> {
     game::coverage(&*state.game()?)
+}
+
+// ------------------------------------------------------------------ own spots (built from database mobs)
+
+#[tauri::command]
+pub async fn zone_npcs(state: State<'_, AppState>, zone_id: u32) -> AppResult<Vec<Value>> {
+    crate::db::custom_spots::zone_npcs(&*state.game()?, zone_id)
+}
+
+#[tauri::command]
+pub async fn list_user_spots(state: State<'_, AppState>) -> AppResult<Vec<Value>> {
+    crate::db::custom_spots::list(&*state.user()?)
+}
+
+#[tauri::command]
+pub async fn get_user_spot(state: State<'_, AppState>, id: String) -> AppResult<Option<Value>> {
+    crate::db::custom_spots::get(&*state.user()?, &id)
+}
+
+#[tauri::command]
+pub async fn save_user_spot(state: State<'_, AppState>, def: crate::db::custom_spots::CustomSpotDef) -> AppResult<String> {
+    let game = state.game()?;
+    let mut user = state.user()?;
+    crate::db::custom_spots::save(&game, &mut user, def)
+}
+
+#[tauri::command]
+pub async fn delete_user_spot(state: State<'_, AppState>, id: String) -> AppResult<()> {
+    crate::db::custom_spots::delete(&*state.user()?, &id)
 }

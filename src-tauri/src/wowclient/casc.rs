@@ -34,6 +34,9 @@ pub struct BuildInfoRow {
     pub build_key: String,
     pub version: String,
     pub active: bool,
+    /// CDN configuration key (archive list) and CDN path, e.g. `tpr/wow`
+    pub cdn_key: String,
+    pub cdn_path: String,
 }
 
 /// Parses `<WoW>/.build.info` (pipe-separated table, header `Name!TYPE:len`).
@@ -43,7 +46,7 @@ pub fn read_build_info(root: &Path) -> AppResult<Vec<BuildInfoRow>> {
     let header: Vec<String> = lines.next().ok_or_else(|| bad(".build.info"))?.split('|').map(|h| h.split('!').next().unwrap_or("").to_string()).collect();
     let col = |n: &str| header.iter().position(|h| h == n);
     let (Some(p), Some(b)) = (col("Product"), col("Build Key")) else { return Err(bad(".build.info")) };
-    let (v, a) = (col("Version"), col("Active"));
+    let (v, a, ck, cp) = (col("Version"), col("Active"), col("CDN Key"), col("CDN Path"));
     Ok(lines
         .map(|l| l.split('|').collect::<Vec<_>>())
         .filter_map(|f| {
@@ -52,6 +55,8 @@ pub fn read_build_info(root: &Path) -> AppResult<Vec<BuildInfoRow>> {
                 build_key: f.get(b)?.to_string(),
                 version: v.and_then(|i| f.get(i)).unwrap_or(&"").to_string(),
                 active: a.and_then(|i| f.get(i)).map(|s| *s == "1").unwrap_or(true),
+                cdn_key: ck.and_then(|i| f.get(i)).unwrap_or(&"").to_string(),
+                cdn_path: cp.and_then(|i| f.get(i)).unwrap_or(&"").to_string(),
             })
         })
         .filter(|r| hex16(&r.build_key).is_some())
@@ -68,6 +73,8 @@ struct IdxEntry {
 pub struct Storage {
     data_dir: PathBuf,
     build: HashMap<String, String>,
+    cdn_key: String,
+    cdn_path: String,
 }
 
 impl Storage {
@@ -81,7 +88,7 @@ impl Storage {
             .filter_map(|l| l.split_once(" = "))
             .map(|(a, b)| (a.trim().to_string(), b.trim().to_string()))
             .collect();
-        Ok(Storage { data_dir, build })
+        Ok(Storage { data_dir, build, cdn_key: row.cdn_key.to_lowercase(), cdn_path: row.cdn_path })
     }
 
     fn cfg_key(&self, name: &str, index: usize) -> AppResult<[u8; 16]> {
@@ -133,7 +140,7 @@ impl Storage {
         f.seek(SeekFrom::Start(e.offset + 30))?;
         let mut raw = vec![0u8; e.size as usize - 30];
         f.read_exact(&mut raw).map_err(|_| bad("data archive"))?;
-        blte_decode(&raw)
+        blte_decode_opt(&raw, true)
     }
 
     /// Reads files by encoding key; missing (not installed locally) keys are left out.
@@ -146,6 +153,40 @@ impl Storage {
             if let Some(e) = idx.get(&short(k)) {
                 if let Ok(data) = self.read_entry(*e) {
                     out.insert(*k, data);
+                }
+            }
+        }
+        Ok(out)
+    }
+
+    /// Finds encoded files in the CDN archive indices the client keeps locally (`Data/indices`): the archive group
+    /// index (binary search over its table of contents) and the loose-file index.
+    fn cdn_locate(&self, ekeys: &HashSet<[u8; 16]>) -> AppResult<HashMap<[u8; 16], CdnLoc>> {
+        if self.cdn_key.len() != 32 || ekeys.is_empty() {
+            return Ok(HashMap::new());
+        }
+        let k = &self.cdn_key;
+        let cfg = std::fs::read_to_string(self.data_dir.join("config").join(&k[0..2]).join(&k[2..4]).join(k)).map_err(|_| bad("cdn config"))?;
+        let get = |name: &str| cfg.lines().find_map(|l| l.split_once(" = ").filter(|(a, _)| a.trim() == name).map(|(_, b)| b.trim().to_string()));
+        let archives: Vec<String> = get("archives").map(|v| v.split_whitespace().map(str::to_string).collect()).unwrap_or_default();
+        let hexs = |b: &[u8]| b.iter().map(|x| format!("{x:02x}")).collect::<String>();
+        let data_path = |h: &str| format!("data/{}/{}/{}", &h[0..2], &h[2..4], h);
+        let mut out = HashMap::new();
+        if let Some(group) = get("archive-group") {
+            let path = self.data_dir.join("indices").join(format!("{group}.index"));
+            for (key, (size, off)) in index_lookup(&path, ekeys).unwrap_or_default() {
+                let (arch, offset) = ((off >> 32) as usize, off & 0xFFFF_FFFF);
+                if let Some(a) = archives.get(arch) {
+                    out.insert(key, CdnLoc { path: data_path(a), range: Some((offset, offset + size as u64 - 1)) });
+                }
+            }
+        }
+        if out.len() < ekeys.len() {
+            if let Some(fi) = get("file-index") {
+                let path = self.data_dir.join("indices").join(format!("{fi}.index"));
+                let rest: HashSet<[u8; 16]> = ekeys.iter().filter(|e| !out.contains_key(*e)).copied().collect();
+                for (key, _) in index_lookup(&path, &rest).unwrap_or_default() {
+                    out.insert(key, CdnLoc { path: data_path(&hexs(&key)), range: None });
                 }
             }
         }
@@ -178,6 +219,93 @@ pub struct Index<'a> {
     root: Vec<u8>,
 }
 
+/// An opened client storage that keeps encoding and root in memory, for several lookups in a row
+/// (models, textures, minimap tiles). Read-only like everything here.
+pub struct Client {
+    storage: Storage,
+    enc: Vec<u8>,
+    root: Vec<u8>,
+    remote: Option<Box<RemoteFetch>>,
+}
+
+/// Fetches `(CDN-relative path, optional byte range)` from Blizzard's patch CDN; None on any failure.
+pub type RemoteFetch = dyn Fn(&str, Option<(u64, u64)>) -> Option<Vec<u8>> + Send + Sync;
+
+/// Where an encoded file lives on the patch CDN: `data/ab/cd/<archive>` + byte range, or a loose file.
+#[derive(Debug, Clone, PartialEq)]
+pub struct CdnLoc {
+    pub path: String,
+    pub range: Option<(u64, u64)>,
+}
+
+impl Client {
+    pub fn open(root: &Path, product: &str) -> AppResult<Client> {
+        let storage = Storage::open(root, product)?;
+        let Index { enc, root, .. } = storage.index()?;
+        Ok(Client { storage, enc, root, remote: None })
+    }
+
+    /// Lets files that the local (streamed) install has not downloaded yet be fetched from the patch CDN, exactly
+    /// the files the game itself would stream. Off unless the user enables it.
+    pub fn with_remote(mut self, f: Box<RemoteFetch>) -> Client {
+        self.remote = Some(f);
+        self
+    }
+
+    pub fn cdn_path(&self) -> &str {
+        &self.storage.cdn_path
+    }
+
+    /// Decoded contents of the given file data IDs: local storage first, then (if enabled) the patch CDN.
+    pub fn read_fdids(&self, fdids: &[i64]) -> AppResult<HashMap<i64, Vec<u8>>> {
+        let mut out = read_fdids_with(&self.storage, &self.enc, &self.root, fdids)?;
+        let Some(fetch) = &self.remote else { return Ok(out) };
+        let missing: HashSet<i64> = fdids.iter().copied().filter(|f| *f > 0 && !out.contains_key(f)).collect();
+        if missing.is_empty() {
+            return Ok(out);
+        }
+        let (_, ckeys) = root_scan(&self.root, &HashSet::new(), &missing)?;
+        let c2e = encoding_lookup(&self.enc, &ckeys.values().copied().collect())?;
+        let ekeys: HashSet<[u8; 16]> = c2e.values().copied().collect();
+        let locs = self.storage.cdn_locate(&ekeys).unwrap_or_default();
+        for (fdid, ck) in ckeys {
+            let Some(loc) = c2e.get(&ck).and_then(|e| locs.get(e)) else { continue };
+            if let Some(raw) = fetch(&loc.path, loc.range) {
+                if let Ok(d) = blte_decode_opt(&raw, true) {
+                    out.insert(fdid, d);
+                }
+            }
+        }
+        Ok(out)
+    }
+
+    /// Which of the given file data IDs are stored locally (a streamed install may not have downloaded everything).
+    pub fn present(&self, fdids: &[i64]) -> AppResult<HashSet<i64>> {
+        let wanted: HashSet<i64> = fdids.iter().copied().filter(|f| *f > 0).collect();
+        let (_, ckeys) = root_scan(&self.root, &HashSet::new(), &wanted)?;
+        let c2e = encoding_lookup(&self.enc, &ckeys.values().copied().collect())?;
+        let short = |k: &[u8; 16]| -> [u8; 9] { k[..9].try_into().unwrap() };
+        let idx = self.storage.idx_lookup(&c2e.values().map(short).collect())?;
+        Ok(ckeys.into_iter().filter(|(_, c)| c2e.get(c).is_some_and(|e| idx.contains_key(&short(e)))).map(|(f, _)| f).collect())
+    }
+
+    pub fn read_fdid(&self, fdid: i64) -> Option<Vec<u8>> {
+        self.read_fdids(&[fdid]).ok()?.remove(&fdid)
+    }
+}
+
+fn read_fdids_with(storage: &Storage, enc: &[u8], root: &[u8], fdids: &[i64]) -> AppResult<HashMap<i64, Vec<u8>>> {
+    let wanted: HashSet<i64> = fdids.iter().copied().filter(|f| *f > 0).collect();
+    if wanted.is_empty() {
+        return Ok(HashMap::new());
+    }
+    let (_, ckeys) = root_scan(root, &HashSet::new(), &wanted)?;
+    let c2e = encoding_lookup(enc, &ckeys.values().copied().collect())?;
+    let ekeys: Vec<[u8; 16]> = c2e.values().copied().collect();
+    let data = storage.read_ekeys(&ekeys)?;
+    Ok(ckeys.into_iter().filter_map(|(id, c)| c2e.get(&c).and_then(|e| data.get(e)).map(|d| (id, d.clone()))).collect())
+}
+
 impl Index<'_> {
     /// Path → file data ID (only paths the root file knows by name hash).
     pub fn fdids_by_name(&self, paths: &[String]) -> AppResult<HashMap<String, i64>> {
@@ -188,16 +316,19 @@ impl Index<'_> {
 
     /// Decoded contents of the given file data IDs that are present in the local storage.
     pub fn read_fdids(&self, fdids: &[i64]) -> AppResult<HashMap<i64, Vec<u8>>> {
-        let (_, ckeys) = root_scan(&self.root, &HashSet::new(), &fdids.iter().copied().collect())?;
-        let c2e = encoding_lookup(&self.enc, &ckeys.values().copied().collect())?;
-        let ekeys: Vec<[u8; 16]> = c2e.values().copied().collect();
-        let data = self.storage.read_ekeys(&ekeys)?;
-        Ok(ckeys.into_iter().filter_map(|(id, c)| c2e.get(&c).and_then(|e| data.get(e)).map(|d| (id, d.clone()))).collect())
+        read_fdids_with(self.storage, &self.enc, &self.root, fdids)
     }
 }
 
 /// Decodes a BLTE container. Encrypted chunks are rejected (no keys are used).
 pub fn blte_decode(b: &[u8]) -> AppResult<Vec<u8>> {
+    blte_decode_opt(b, false)
+}
+
+/// Like [`blte_decode`]; with `zero_encrypted` encrypted chunks (no keys are used) become zero bytes of their decoded
+/// size instead of failing the whole file. Client tables keep their readable sections that way (encrypted sections are
+/// recognised as all-zero by the DB2 reader).
+pub fn blte_decode_opt(b: &[u8], zero_encrypted: bool) -> AppResult<Vec<u8>> {
     if b.get(0..4) != Some(b"BLTE") {
         return Err(bad("BLTE"));
     }
@@ -221,7 +352,7 @@ pub fn blte_decode(b: &[u8]) -> AppResult<Vec<u8>> {
         return Err(bad("BLTE size"));
     }
     let mut out = Vec::with_capacity(total);
-    for (csize, _) in chunks {
+    for (csize, dsize) in chunks {
         let d = b.get(p..p + csize).ok_or_else(|| bad("BLTE"))?;
         p += csize;
         match d.first() {
@@ -229,7 +360,8 @@ pub fn blte_decode(b: &[u8]) -> AppResult<Vec<u8>> {
             Some(b'Z') => {
                 flate2::read::ZlibDecoder::new(&d[1..]).take((MAX_FILE_BYTES - out.len()) as u64).read_to_end(&mut out).map_err(|_| bad("zlib"))?;
             }
-            Some(b'F') => out.extend(blte_decode(&d[1..])?),
+            Some(b'F') => out.extend(blte_decode_opt(&d[1..], zero_encrypted)?),
+            Some(b'E') if zero_encrypted && dsize > 0 => out.resize(out.len() + dsize, 0),
             Some(b'E') => return Err(AppError::new("wow_client_encrypted", tr("Datei ist verschlüsselt", "File is encrypted"))),
             _ => return Err(bad("BLTE mode")),
         }
@@ -334,6 +466,64 @@ pub fn root_scan(root: &[u8], hashes: &HashSet<u64>, fdids: &HashSet<i64>) -> Ap
         }
     }
     Ok((fdid_of, best.into_iter().map(|(f, (c, _))| (f, c)).collect()))
+}
+
+/// Looks keys up in a CDN index file (`.index`: 4 KiB blocks of sorted entries, table of contents with the last key
+/// of every block, 28-byte footer). Returns key → (size, offset); for archive-group indices the offset is
+/// `archive index << 32 | offset`.
+pub fn index_lookup(path: &Path, keys: &HashSet<[u8; 16]>) -> AppResult<HashMap<[u8; 16], (u32, u64)>> {
+    let mut f = File::open(path).map_err(|_| bad("cdn index"))?;
+    let len = f.metadata()?.len();
+    if len < 28 + 4096 {
+        return Err(bad("cdn index"));
+    }
+    let mut footer = [0u8; 28];
+    f.seek(SeekFrom::Start(len - 28))?;
+    f.read_exact(&mut footer)?;
+    let (block_kb, off_bytes, size_bytes, key_bytes, ck_bytes) = (footer[11] as u64, footer[12] as usize, footer[13] as usize, footer[14] as usize, footer[15] as u64);
+    if key_bytes != 16 || size_bytes != 4 || !(off_bytes == 0 || off_bytes == 4 || off_bytes == 6) || block_kb == 0 {
+        return Err(bad("cdn index footer"));
+    }
+    let block = block_kb * 1024;
+    let n_blocks = (len - 28) / (block + 16 + ck_bytes);
+    let mut toc = vec![0u8; (n_blocks * 16) as usize];
+    f.seek(SeekFrom::Start(n_blocks * block))?;
+    f.read_exact(&mut toc)?;
+    let entry = key_bytes + size_bytes + off_bytes;
+    let mut wanted: Vec<[u8; 16]> = keys.iter().copied().collect();
+    wanted.sort();
+    let mut out = HashMap::new();
+    let mut buf = vec![0u8; block as usize];
+    let mut loaded: Option<u64> = None;
+    for k in wanted {
+        // first block whose last key >= k
+        let (mut lo, mut hi) = (0u64, n_blocks);
+        while lo < hi {
+            let mid = (lo + hi) / 2;
+            if &toc[(mid * 16) as usize..(mid * 16 + 16) as usize] < &k[..] { lo = mid + 1 } else { hi = mid }
+        }
+        if lo >= n_blocks {
+            continue;
+        }
+        if loaded != Some(lo) {
+            f.seek(SeekFrom::Start(lo * block))?;
+            f.read_exact(&mut buf)?;
+            loaded = Some(lo);
+        }
+        for e in buf.chunks_exact(entry) {
+            if e[..16] == k[..] {
+                let size = u32::from_be_bytes(e[16..20].try_into().unwrap());
+                let off = match off_bytes {
+                    6 => (u16::from_be_bytes([e[20], e[21]]) as u64) << 32 | u32::from_be_bytes(e[22..26].try_into().unwrap()) as u64,
+                    4 => u32::from_be_bytes(e[20..24].try_into().unwrap()) as u64,
+                    _ => 0,
+                };
+                out.insert(k, (size, off));
+                break;
+            }
+        }
+    }
+    Ok(out)
 }
 
 /// Jenkins `hashlittle2` over the normalised path (upper case, backslashes) as used by WoW root files.

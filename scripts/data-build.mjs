@@ -15,7 +15,7 @@ const Q = path.join(RAW, 'questiedb');
 const CM = path.join(RAW, 'cmangos', 'ClassicDB.sql');
 const OUT_DB = path.join(ROOT, 'src-tauri', 'resources', 'seed.db');
 const META = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'data', 'zones.json'), 'utf8'));
-const SEED_SCHEMA_VERSION = 2;
+const SEED_SCHEMA_VERSION = 5;
 
 const t0 = Date.now();
 const log = (...a) => console.log(`[${((Date.now() - t0) / 1000).toFixed(1)}s]`, ...a);
@@ -48,7 +48,7 @@ const SOURCES = [
     notes: 'Spots sind automatisch aus Forever-Spawnpunkten gruppiert (DBSCAN, eps 6 %). Keine handkuratierten Routen.' },
   { id: 'community_guides', name: 'Community-Farmguides (recherchiert)', url: 'scripts/data/community-spots.json', license: 'Fakten mit Quellenlink',
     version: builtAt.slice(0, 10), flavor: 'classic_era', reliability: 'manual_unverified',
-    notes: 'Empfohlene Farmspots aus öffentlichen Guides (Warcraft Tavern, Almar\'s Guides, wow-professions.com, Boostroom, Method.gg). Mobs, Koordinaten und Loot werden beim Build gegen die Forever-Spawndaten aufgelöst; Quellen je Spot verlinkt.' },
+    notes: 'Empfohlene Farmspots aus öffentlichen Guides (Warcraft Tavern, Almar\'s Guides, wow-professions.com, Boostroom, Method.gg) und Forever-Farmguides mit Pull-Technik und Klassen-Eignung (Conquest Capped, Sheep Happens, Leprestore, 2UpSkill, WoWCalc, Timesaver, Gamingcy, MMonster, WarcraftMaps u. a.). Mobs, Koordinaten und Loot werden beim Build gegen die Forever-Spawndaten aufgelöst; Quellen je Spot verlinkt; Gold/h gemeldet, nicht gemessen.' },
 ];
 
 // ---------------------------------------------------------------- QuestieDB
@@ -70,7 +70,7 @@ const T = readTables(sql, ['creature_template', 'creature_loot_template', 'skinn
   'gameobject_loot_template', 'fishing_loot_template', 'item_template', 'skill_fishing_base_level']);
 const pick = (t, cols) => toObjects(T.columns[t], T.rows[t], cols);
 const cCreatures = new Map(pick('creature_template', ['Entry', 'Name', 'MinLevel', 'MaxLevel', 'CreatureType', 'Family', 'Rank',
-  'MinLootGold', 'MaxLootGold', 'LootId', 'SkinningLootId', 'ExperienceMultiplier']).map((r) => [r.Entry, r]));
+  'MinLootGold', 'MaxLootGold', 'LootId', 'SkinningLootId', 'ExperienceMultiplier', 'ModelId1', 'ModelId2', 'ModelId3', 'ModelId4']).map((r) => [r.Entry, r]));
 const cItems = new Map(pick('item_template', ['entry', 'class', 'subclass', 'name', 'Quality', 'BuyPrice', 'SellPrice', 'stackable',
   'ItemLevel', 'RequiredLevel']).map((r) => [r.entry, r]));
 const cGameObjects = new Map(pick('gameobject_template', ['entry', 'type', 'name', 'data1']).map((r) => [r.entry, r]));
@@ -154,7 +154,12 @@ const CLASSIFICATION = { 0: 'normal', 1: 'elite', 2: 'rare_elite', 3: 'boss', 4:
 log('npcs + spawns…');
 const insNpc = ins('npcs', ['id', 'name_en', 'name_de', 'sub_name', 'level_min', 'level_max', 'rank', 'classification', 'creature_type',
   'family', 'zone_id', 'friendly_to', 'hostile', 'min_coin', 'max_coin', 'can_skin', 'skinning_skill_min', 'skinning_skill_max',
-  'in_classic', 'xp_mult', 'src_core', 'src_combat']);
+  'in_classic', 'xp_mult', 'display_ids', 'npc_flags', 'src_core', 'src_combat']);
+// creature display IDs (Classic ModelId1-4, distinct, non-zero) – the app loads the matching 3D model from the local client
+const displayIdsOf = (c) => {
+  const ids = [...new Set([c.ModelId1, c.ModelId2, c.ModelId3, c.ModelId4].map(Number).filter((v) => v > 0))];
+  return ids.length ? JSON.stringify(ids) : null;
+};
 const insNpcSpawn = ins('npc_spawns', ['npc_id', 'zone_id', 'x', 'y']);
 const npcInfo = new Map();
 let spawnCount = 0;
@@ -185,7 +190,7 @@ for (const [idStr, n] of Object.entries(qNpcs)) {
   insNpc(id, name, typeof de === 'string' ? de : null, subName ?? null, lmin ?? null, lmax ?? null, rank ?? null,
     CLASSIFICATION[rank] ?? null, typeName, c?.Family ?? null, zoneId || null, friendly ?? null, hostile, coinMin, coinMax,
     canSkin, canSkin ? skinningSkillForLevel(lmin) : null, canSkin ? skinningSkillForLevel(lmax) : null, c ? 1 : 0,
-    c ? Number(c.ExperienceMultiplier) : null, 'questiedb_forever', c ? 'cmangos_classic' : null);
+    c ? Number(c.ExperienceMultiplier) : null, c ? displayIdsOf(c) : null, npcFlags ?? 0, 'questiedb_forever', c ? 'cmangos_classic' : null);
   const pts = [];
   for (const [z, list] of Object.entries(spawns ?? {})) {
     for (const p of list ?? []) {
@@ -547,7 +552,41 @@ for (const [zoneId] of cFishLoot) {
 }
 // --- community spots: researched guide recommendations, resolved against the Forever spawn and loot data
 const COMMUNITY = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'data', 'community-spots.json'), 'utf8'));
+// detailed guides (class ratings, pull technique, Forever notes) live in their own file: merged into the community entries
+{
+  const G = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'data', 'spot-guides.json'), 'utf8'));
+  for (const [k, src] of Object.entries(G.sources)) {
+    if (COMMUNITY.sources[k]) throw new Error(`spot-guides: duplicate source ${k}`);
+    COMMUNITY.sources[k] = src;
+  }
+  const byId = new Map(COMMUNITY.spots.map((e) => [e.id, e]));
+  for (const [id, g] of Object.entries(G.guides)) {
+    const e = byId.get(id);
+    if (!e) throw new Error(`spot-guides: unknown community spot ${id}`);
+    if (g.guide) e.guide = g.guide;
+    if (g.classes) e.classes = g.classes;
+    for (const s of g.src ?? []) if (!e.src.includes(s)) e.src.push(s);
+  }
+  for (const e of G.spots) {
+    if (byId.has(e.id)) throw new Error(`spot-guides: duplicate spot ${e.id}`);
+    COMMUNITY.spots.push(e);
+  }
+}
 const insSpotSource = ins('spot_sources', ['spot_id', 'site', 'title', 'url', 'forever', 'note_en', 'note_de']);
+const insSpotGuide = ins('spot_guides', ['spot_id', 'guide_json']);
+const insSpotClass = ins('spot_classes', ['spot_id', 'class', 'rating']);
+const CLASS_IDS = ['warrior', 'paladin', 'hunter', 'rogue', 'priest', 'shaman', 'mage', 'warlock', 'druid'];
+const writeGuide = (spotId, e) => {
+  if (e.guide) {
+    const g = e.guide;
+    for (const lang of ['en', 'de']) if (g[lang] && typeof g[lang].how !== 'string') throw new Error(`community spot ${e.id}: guide.${lang}.how missing`);
+    insSpotGuide(spotId, JSON.stringify(g));
+  }
+  for (const [cls, rating] of Object.entries(e.classes ?? {})) {
+    if (!CLASS_IDS.includes(cls) || !(rating >= 1 && rating <= 5)) throw new Error(`community spot ${e.id}: bad class rating ${cls}=${rating}`);
+    insSpotClass(spotId, cls, rating);
+  }
+};
 const zoneByName = new Map([...zoneMeta].map(([id, z]) => [z.en.toLowerCase(), id]));
 const itemIdsByName = new Map();
 for (const r of db.prepare('SELECT id, name_en FROM items').all()) {
@@ -575,6 +614,7 @@ for (const e of COMMUNITY.spots) {
       .map(([, sid]) => sid);
     if (!targets.length) { communityReport.skipped.push(`${e.id}: no node spots`); continue; }
     for (const sid of targets) {
+      writeGuide(sid, e);
       for (const key of e.src) {
         const src = COMMUNITY.sources[key];
         if (!src) throw new Error(`community spot ${e.id}: unknown source ${key}`);
@@ -633,6 +673,7 @@ for (const e of COMMUNITY.spots) {
       for (const p of pts) insSpotPoint(id, 'npc', n.id, p.x, p.y);
     }
   }
+  writeGuide(id, e);
   for (const key of e.src) {
     const s = COMMUNITY.sources[key];
     if (!s) throw new Error(`community spot ${e.id}: unknown source ${key}`);
@@ -644,6 +685,32 @@ for (const e of COMMUNITY.spots) {
 log(`community spots: ${communityReport.resolved.length} resolved, ${communityReport.skipped.length} notes`);
 for (const s of communityReport.skipped) log(`  community: ${s}`);
 log(`spots: ${spotCount}`);
+
+// ---------------------------------------------------------------- dungeon farms (page "Dungeon farms")
+{
+  const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'data', 'dungeon-farms.json'), 'utf8'));
+  const insFarm = ins('dungeon_farms', ['spot_id', 'sort', 'farm_json']);
+  const seen = new Set();
+  D.farms.forEach((f, i) => {
+    const spotId = `community:${f.spot}`;
+    if (seen.has(spotId)) throw new Error(`dungeon-farms: duplicate ${f.spot}`);
+    seen.add(spotId);
+    const s = db.prepare('SELECT is_instance FROM spots WHERE id = ?').get(spotId);
+    if (!s) throw new Error(`dungeon-farms: unknown or unresolved spot ${f.spot}`);
+    if (!s.is_instance) throw new Error(`dungeon-farms: ${f.spot} is not a dungeon spot`);
+    if (!['solo', 'group', 'both'].includes(f.mode)) throw new Error(`dungeon-farms: ${f.spot} bad mode ${f.mode}`);
+    for (const lang of ['en', 'de']) {
+      const t = f[lang];
+      if (!t?.title || !t.about || !Array.isArray(t.route) || t.route.length < 2) throw new Error(`dungeon-farms: ${f.spot}.${lang} needs title, about and a route`);
+    }
+    if (f.en.route.length !== f.de.route.length || (f.en.todo?.length ?? 0) !== (f.de.todo?.length ?? 0)) throw new Error(`dungeon-farms: ${f.spot} EN/DE step counts differ`);
+    const { spot, ...farm } = f;
+    insFarm(spotId, i, JSON.stringify(farm));
+  });
+  const missing = db.prepare("SELECT id FROM spots WHERE is_instance = 1 AND id LIKE 'community:%'").all().filter((r) => !seen.has(r.id));
+  if (missing.length) log(`  dungeon farms without page entry: ${missing.map((r) => r.id).join(', ')}`);
+  log(`dungeon farms: ${seen.size}`);
+}
 
 // ---------------------------------------------------------------- vendors (Forever relation from QuestieDB item.vendors)
 const insVendor = ins('item_vendors', ['item_id', 'npc_id', 'source_id']);

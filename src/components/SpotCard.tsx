@@ -7,6 +7,7 @@ import { nm, num, title, titleAlt, tr } from '@/i18n';
 import { Badge, cx } from './ui';
 import { LevelRange } from './data';
 import { HoverCard, ItemTooltipBody } from './ItemTooltip';
+import { CreaturePortrait } from './ModelViewer';
 
 export function availabilityInfo(a: string): { label: string; tone: 'ok' | 'warn' | 'bad' | 'neutral' | 'info' } {
   switch (a) {
@@ -54,6 +55,8 @@ export function SpotCard({ s, active, favorite, inCompare, onSelect, onFavorite,
   const sp = s.spot;
   const a = availabilityInfo(s.availability);
   const items = sp.items.slice(0, 6);
+  const mainNpc = sp.npcs.slice().sort((x, y) => y.spawns - x.spawns)[0];
+  const classFit = s.factors.find((f) => f.key === 'class');
   const KindIcon = sp.reqSkillType === 'mining' ? Drill : sp.reqSkillType === 'herbalism' ? Leaf : sp.reqSkillType === 'fishing' ? Fish : sp.tags.includes('skinning') ? PawPrint : sp.tags.includes('cloth') ? Shirt : MapPin;
   return (
     <article
@@ -65,7 +68,9 @@ export function SpotCard({ s, active, favorite, inCompare, onSelect, onFavorite,
       aria-selected={active}
     >
       <div className="flex items-start gap-2">
-        <div className="grid size-8 shrink-0 place-items-center rounded-lg border border-gold/25 bg-gold/[0.08] text-gold shadow-[inset_0_1px_0_rgb(255_255_255/.06)]"><KindIcon className="size-4" /></div>
+        {mainNpc?.displayIds?.length
+          ? <CreaturePortrait displayIds={mainNpc.displayIds} name={nm(mainNpc)} size={38} className="mt-[-2px]" />
+          : <div className="grid size-8 shrink-0 place-items-center rounded-lg border border-gold/25 bg-gold/[0.08] text-gold shadow-[inset_0_1px_0_rgb(255_255_255/.06)]"><KindIcon className="size-4" /></div>}
         <div className="min-w-0 flex-1">
           <h3 className="truncate text-[13.5px] font-semibold text-ink transition-colors group-hover:text-gold-2" title={titleAlt(sp) ?? undefined}>{title(sp)}</h3>
           <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] text-muted">
@@ -85,6 +90,8 @@ export function SpotCard({ s, active, favorite, inCompare, onSelect, onFavorite,
       </div>
       <div className="mt-2 flex flex-wrap gap-1">
         {(sp.tags as string[]).includes('aoe') && <Badge tone="warn" title={tr('In AoE-Guides für Gruppen-Pulls empfohlen', 'Recommended for pack pulls in AoE guides')}><Flame className="size-3" /> AoE</Badge>}
+        {classFit && <Badge tone={classFit.value >= 0.8 ? 'ok' : classFit.value >= 0.6 ? 'gold' : 'neutral'} title={tr('Eignung deiner Klasse laut Guides (1–5)', 'Suitability for your class per the guides (1–5)')}><Star className="size-3" /> {tr('Klasse', 'Class')} {Math.round(classFit.value * 5)}/5</Badge>}
+        {sp.hasGuide ? <Badge tone="gold" title={tr('Ausführlicher Farm-Guide mit Pull-Technik in den Details', 'Detailed farm guide with pull technique in the details')}>Guide</Badge> : null}
         {sp.communitySources ? <Badge tone="info" title={tr('In recherchierten Farmguides empfohlen – Quellen in den Details', 'Recommended in researched farming guides – sources in the details')}><Users className="size-3" /> Community</Badge> : null}
         {sp.farmableBy && <Badge tone="warn">{sp.farmableBy === 'horde' ? tr('Nur Horde', 'Horde only') : tr('Nur Allianz', 'Alliance only')}</Badge>}
         {sp.hasElite ? <Badge tone="bad"><Skull className="size-3" /> Elite</Badge> : null}

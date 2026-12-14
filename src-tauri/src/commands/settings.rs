@@ -62,7 +62,8 @@ pub async fn reset_local_data(state: State<'_, AppState>, confirm: String) -> Ap
     }
     {
         let c = state.user()?;
-        c.execute_batch("DELETE FROM session_loot; DELETE FROM sessions; DELETE FROM favorites; DELETE FROM watchlist; DELETE FROM manual_prices; DELETE FROM profiles; DELETE FROM settings;")?;
+        c.execute_batch("DELETE FROM session_loot; DELETE FROM sessions; DELETE FROM favorites; DELETE FROM watchlist; DELETE FROM manual_prices; DELETE FROM profiles; DELETE FROM settings;
+          DELETE FROM user_spot_npcs; DELETE FROM user_spot_items; DELETE FROM user_spot_points; DELETE FROM user_spots;")?;
         let p = user::save_profile(&c, user::demo_profile())?;
         let s = AppSettings { active_profile_id: Some(p.id), ..Default::default() };
         user::save_settings(&c, &s)?;

@@ -23,6 +23,8 @@ export interface FinderFilters {
   communityOnly?: boolean;
   /** Only spots recommended for AoE grinding/farming (tag "aoe", from AoE guides). */
   aoeOnly?: boolean;
+  /** Only spots the guides rate for the profile's class (class fit ≥ 3 of 5). */
+  myClassOnly?: boolean;
   showUnavailable: boolean;
   maxAbove: number; // highest acceptable mob level above player level
 }
@@ -158,6 +160,16 @@ export function scoreSpot(profile: Profile, spot: SpotCandidate, filters: Finder
     whyNot.push(tr('Kein AoE-Spot laut Guides', 'Not an AoE spot according to the guides'));
   }
   if (aoe) why.push(tr('AoE-Spot: dichte Gruppen, in AoE-Guides empfohlen', 'AoE spot: dense packs, recommended in AoE guides'));
+  // ---- class suitability from the guides (1–5); unknown = not rated, never scored as 0
+  const classFit = spot.classFit?.[profile.class] ?? null;
+  const rated = Object.keys(spot.classFit ?? {}).length > 0;
+  if (filters.myClassOnly && !(classFit != null && classFit >= 3)) {
+    excluded = true;
+    whyNot.push(tr('Guides empfehlen den Spot nicht für deine Klasse', 'The guides do not recommend this spot for your class'));
+  }
+  if (classFit != null && classFit >= 4) why.push(tr(`Laut Guides sehr gut für deine Klasse (${classFit}/5) – Technik im Farm-Guide`, `Per the guides very good for your class (${classFit}/5) – technique in the farm guide`));
+  else if (classFit != null && classFit <= 2) whyNot.push(tr(`Für deine Klasse laut Guides nur mäßig (${classFit}/5)`, `Only moderate for your class per the guides (${classFit}/5)`));
+  else if (rated && classFit == null) missing.push(tr('Guides bewerten den Spot nicht für deine Klasse', 'The guides do not rate this spot for your class'));
   if (community) why.push(tr(`Von der Community empfohlen (${community} ${community === 1 ? 'Guide' : 'Guides'}, siehe Details)`, `Recommended by the community (${community} ${community === 1 ? 'guide' : 'guides'}, see details)`));
 
   // ---- hard: elites / instances / solo
@@ -264,6 +276,7 @@ export function scoreSpot(profile: Profile, spot: SpotCandidate, filters: Finder
     if (matched.length) why.push(`${tr('Erfüllt', 'Matches')}: ${matched.map(objLabel).join(', ')}`);
   }
   if (spot.spawnCount > 0) factors.push({ key: 'density', label: tr('Spawndichte', 'Spawn density'), weight: 15, value: densityFit(spot.spawnCount) });
+  if (classFit != null) factors.push({ key: 'class', label: tr('Klasse passt (Guides)', 'Class fit (guides)'), weight: 20, value: classFit / 5 });
   factors.push({
     key: 'risk', label: tr('Solo/Risiko', 'Solo/risk'), weight: 10,
     value: (spot.hasElite ? 0.3 : 1) * (spot.isInstance ? 0.5 : 1) * (risk === 'high' ? 0.4 : risk === 'medium' ? 0.8 : 1),

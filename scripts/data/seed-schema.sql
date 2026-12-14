@@ -21,6 +21,8 @@ CREATE TABLE npcs (
   skinning_skill_min INTEGER, skinning_skill_max INTEGER,
   in_classic INTEGER NOT NULL,
   xp_mult REAL,                   -- creature_template.ExperienceMultiplier (Classic), NULL = unknown
+  display_ids TEXT,               -- JSON array of creature display IDs (Classic ModelId1-4), NULL = unknown
+  npc_flags INTEGER NOT NULL DEFAULT 0, -- QuestieDB Forever npcFlags (Classic bits: 4 vendor, 8 flight master, 128 innkeeper, 16384 repair)
   src_core TEXT NOT NULL REFERENCES sources(id),   -- name/level/rank/spawns
   src_combat TEXT REFERENCES sources(id)           -- type/skinning/coin/loot
 );
@@ -93,6 +95,14 @@ CREATE INDEX idx_spot_points_spot ON spot_points(spot_id);
 CREATE TABLE spot_sources (spot_id TEXT NOT NULL, site TEXT NOT NULL, title TEXT NOT NULL, url TEXT NOT NULL, forever INTEGER NOT NULL,
   note_en TEXT, note_de TEXT);
 CREATE INDEX idx_spot_sources_spot ON spot_sources(spot_id);
+-- Detailed farm guide per community spot (pull technique, pack size, respawn, class notes, risks; own wording, JSON EN/DE).
+CREATE TABLE spot_guides (spot_id TEXT NOT NULL, guide_json TEXT NOT NULL);
+CREATE INDEX idx_spot_guides_spot ON spot_guides(spot_id);
+-- How well a class farms a community spot according to the guides (1 = possible … 5 = made for it).
+CREATE TABLE spot_classes (spot_id TEXT NOT NULL, class TEXT NOT NULL, rating INTEGER NOT NULL);
+CREATE INDEX idx_spot_classes_spot ON spot_classes(spot_id);
+-- Dungeon farms page: run name, solo/group, time per run, route stations and todo list per dungeon spot (JSON EN/DE, own wording).
+CREATE TABLE dungeon_farms (spot_id TEXT PRIMARY KEY, sort INTEGER NOT NULL, farm_json TEXT NOT NULL);
 
 CREATE VIRTUAL TABLE search_fts USING fts5(kind UNINDEXED, entity_id UNINDEXED, name_en, name_de, tokenize = 'unicode61 remove_diacritics 2');
 

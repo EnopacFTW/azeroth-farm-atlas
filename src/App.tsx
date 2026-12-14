@@ -14,6 +14,9 @@ import { ComparePage } from './pages/Compare';
 import { SessionsPage } from './pages/Sessions';
 import { SourcesPage } from './pages/Sources';
 import { SettingsPage } from './pages/Settings';
+import { ClassGuidesPage } from './pages/ClassGuides';
+import { MySpotsPage, SpotEditorPage } from './pages/MySpots';
+import { DungeonFarmsPage } from './pages/DungeonFarms';
 import { AuctionHousePage, useAutoRefresh } from './pages/AuctionHouse';
 import { setLang, tr } from './i18n';
 
@@ -45,9 +48,14 @@ export function App() {
         <Route path="/" element={<Navigate to="/finder" replace />} />
         <Route path="/finder" element={<FinderPage />} />
         <Route path="/atlas" element={<AtlasPage />} />
+        <Route path="/dungeons" element={<DungeonFarmsPage />} />
+        <Route path="/my-spots" element={<MySpotsPage />} />
+        <Route path="/my-spots/new" element={<SpotEditorPage key="new" />} />
+        <Route path="/my-spots/:id/edit" element={<SpotEditorPage />} />
         <Route path="/spots/:id" element={<SpotDetailPage />} />
         <Route path="/items/:id" element={<ItemDetailPage />} />
         <Route path="/mobs/:id" element={<NpcDetailPage />} />
+        <Route path="/classes" element={<ClassGuidesPage />} />
         <Route path="/professions" element={<ProfessionsPage />} />
         <Route path="/compare" element={<ComparePage />} />
         <Route path="/sessions" element={<SessionsPage />} />

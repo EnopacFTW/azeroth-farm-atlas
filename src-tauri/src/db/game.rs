@@ -72,6 +72,8 @@ pub fn spot_detail(c: &Connection, id: &str) -> AppResult<Option<Value>> {
              'farmableBy', s.farmable_by),
           'sources', (SELECT json_group_array(json_object('site', ss.site, 'title', ss.title, 'url', ss.url, 'forever', ss.forever,
              'noteEn', ss.note_en, 'noteDe', ss.note_de)) FROM spot_sources ss WHERE ss.spot_id = s.id),
+          'guides', (SELECT json_group_array(json(g.guide_json)) FROM spot_guides g WHERE g.spot_id = s.id),
+          'classFit', (SELECT json_group_object(class, r) FROM (SELECT class, MAX(rating) r FROM spot_classes sc WHERE sc.spot_id = s.id GROUP BY class)),
           'zone', (SELECT json_object('id', z.id, 'uiMapId', z.ui_map_id, 'nameEn', z.name_en, 'nameDe', z.name_de, 'continent', z.continent,
              'kind', z.kind, 'control', z.control, 'levelMin', z.level_min, 'levelMax', z.level_max, 'fishingBaseSkill', z.fishing_base_skill,
              'srcMeta', z.src_meta, 'srcMap', z.src_map) FROM zones z WHERE z.id = s.zone_id),
@@ -79,6 +81,7 @@ pub fn spot_detail(c: &Connection, id: &str) -> AppResult<Option<Value>> {
              'levelMin', n.level_min, 'levelMax', n.level_max, 'rank', n.rank, 'classification', n.classification, 'creatureType', n.creature_type,
              'canSkin', n.can_skin, 'skinMin', n.skinning_skill_min, 'skinMax', n.skinning_skill_max, 'minCoin', n.min_coin, 'maxCoin', n.max_coin,
              'inClassic', n.in_classic, 'xpMult', n.xp_mult, 'srcCore', n.src_core, 'srcCombat', n.src_combat, 'spawns', sn.spawn_count,
+             'displayIds', json(n.display_ids), 'friendlyTo', n.friendly_to,
              'loot', (SELECT json_group_array({LOOT_JSON}) FROM loot l JOIN items i ON i.id = l.item_id
                       WHERE l.source_type = 'npc' AND l.source_entity_id = n.id)))
              FROM spot_npcs sn JOIN npcs n ON n.id = sn.npc_id WHERE sn.spot_id = s.id),
@@ -89,7 +92,8 @@ pub fn spot_detail(c: &Connection, id: &str) -> AppResult<Option<Value>> {
              FROM spot_objects so JOIN objects o ON o.id = so.object_id WHERE so.spot_id = s.id),
           'zoneLoot', CASE WHEN s.kind IN ('fishing_zone', 'fishing_pool') THEN (SELECT json_group_array({LOOT_JSON}) FROM loot l
              JOIN items i ON i.id = l.item_id WHERE l.source_type = 'zone' AND l.source_entity_id = s.zone_id) ELSE json('[]') END,
-          'points', (SELECT json_group_array(json_array(p.entity_type, p.entity_id, p.x, p.y)) FROM spot_points p WHERE p.spot_id = s.id)
+          'points', (SELECT json_group_array(json_array(p.entity_type, p.entity_id, p.x, p.y)) FROM spot_points p WHERE p.spot_id = s.id),
+          'dungeonFarm', (SELECT json(f.farm_json) FROM dungeon_farms f WHERE f.spot_id = s.id)
         ) FROM spots s WHERE s.id = ?1"
     );
     json_one(c, &sql, [id])
@@ -130,7 +134,8 @@ pub fn npc_detail(c: &Connection, id: u32) -> AppResult<Option<Value>> {
           'npc', json_object('id', n.id, 'nameEn', n.name_en, 'nameDe', n.name_de, 'subName', n.sub_name, 'levelMin', n.level_min,
              'levelMax', n.level_max, 'rank', n.rank, 'classification', n.classification, 'creatureType', n.creature_type, 'zoneId', n.zone_id,
              'friendlyTo', n.friendly_to, 'hostile', n.hostile, 'canSkin', n.can_skin, 'skinMin', n.skinning_skill_min, 'skinMax', n.skinning_skill_max,
-             'minCoin', n.min_coin, 'maxCoin', n.max_coin, 'inClassic', n.in_classic, 'xpMult', n.xp_mult, 'srcCore', n.src_core, 'srcCombat', n.src_combat),
+             'minCoin', n.min_coin, 'maxCoin', n.max_coin, 'inClassic', n.in_classic, 'xpMult', n.xp_mult, 'srcCore', n.src_core, 'srcCombat', n.src_combat,
+             'displayIds', json(n.display_ids)),
           'spawns', (SELECT json_group_array(json_array(ns.zone_id, ns.x, ns.y)) FROM npc_spawns ns WHERE ns.npc_id = n.id),
           'loot', (SELECT json_group_array({LOOT_JSON}) FROM loot l JOIN items i ON i.id = l.item_id WHERE l.source_type = 'npc' AND l.source_entity_id = n.id),
           'spots', (SELECT json_group_array(json_object('spotId', s.id, 'titleDe', s.title_de, 'titleEn', s.title_en, 'zoneId', s.zone_id, 'kind', s.kind))
@@ -203,6 +208,14 @@ pub fn zone_layer(c: &Connection, zone_id: u32) -> AppResult<Value> {
          FROM object_spawns os JOIN objects o ON o.id = os.object_id WHERE os.zone_id = ?1 GROUP BY o.id",
         [zone_id],
     )?;
+    // service NPCs: vendor (4), flight master (8), innkeeper (128), repair (16384) – Forever npcFlags, faction from friendly_to
+    let services = json_rows(
+        c,
+        "SELECT json_object('npcId', n.id, 'nameEn', n.name_en, 'nameDe', n.name_de, 'subName', n.sub_name, 'friendlyTo', n.friendly_to,
+           'flags', n.npc_flags, 'points', json_group_array(json_array(ns.x, ns.y)))
+         FROM npc_spawns ns JOIN npcs n ON n.id = ns.npc_id WHERE ns.zone_id = ?1 AND (n.npc_flags & 16524) != 0 GROUP BY n.id",
+        [zone_id],
+    )?;
     let zone = json_one(
         c,
         "SELECT json_object('id', id, 'uiMapId', ui_map_id, 'nameEn', name_en, 'nameDe', name_de, 'kind', kind, 'control', control,
@@ -210,7 +223,27 @@ pub fn zone_layer(c: &Connection, zone_id: u32) -> AppResult<Value> {
         [zone_id],
     )?
     .ok_or_else(|| AppError::not_found(crate::i18n::tr("Zone nicht gefunden", "Zone not found")))?;
-    Ok(serde_json::json!({ "zone": zone, "spots": spots, "nodes": nodes }))
+    Ok(serde_json::json!({ "zone": zone, "spots": spots, "nodes": nodes, "services": services }))
+}
+
+/// All dungeon farms in one list (page order from scripts/data/dungeon-farms.json), with guide, class fit, sources and main drops.
+pub fn dungeon_farms(c: &Connection) -> AppResult<Vec<Value>> {
+    json_rows(
+        c,
+        "SELECT json_object('spotId', s.id, 'farm', json(f.farm_json), 'zoneId', s.zone_id,
+           'zone', json_object('nameEn', z.name_en, 'nameDe', z.name_de, 'uiMapId', z.ui_map_id),
+           'levelMin', s.level_min, 'levelMax', s.level_max, 'tags', json(s.tags), 'hasElite', s.has_elite, 'farmableBy', s.farmable_by,
+           'npcCount', (SELECT COUNT(*) FROM spot_npcs sn WHERE sn.spot_id = s.id),
+           'guide', (SELECT json(g.guide_json) FROM spot_guides g WHERE g.spot_id = s.id LIMIT 1),
+           'classFit', (SELECT json_group_object(class, r) FROM (SELECT class, MAX(rating) r FROM spot_classes sc WHERE sc.spot_id = s.id GROUP BY class)),
+           'sources', (SELECT json_group_array(json_object('site', site, 'title', title, 'url', url, 'forever', forever))
+              FROM (SELECT site, title, url, MAX(forever) forever FROM spot_sources ss WHERE ss.spot_id = s.id GROUP BY url)),
+           'items', (SELECT json_group_array(json_object('itemId', i.id, 'nameEn', i.name_en, 'nameDe', i.name_de, 'quality', i.quality,
+              'context', si.context, 'rate', si.rate, 'foreverConfirmed', si.forever_confirmed, 'vendorSell', i.vendor_sell, 'isCloth', i.is_cloth))
+              FROM (SELECT * FROM spot_items WHERE spot_id = s.id ORDER BY rank LIMIT 10) si JOIN items i ON i.id = si.item_id))
+         FROM dungeon_farms f JOIN spots s ON s.id = f.spot_id JOIN zones z ON z.id = s.zone_id ORDER BY f.sort",
+        [],
+    )
 }
 
 pub fn sources(c: &Connection) -> AppResult<Vec<Value>> {
@@ -291,6 +324,35 @@ mod tests {
         assert_eq!(de[0]["id"], 2319);
         assert_eq!(en[0]["id"], 2319);
         assert!(search(&c, "\"; DROP TABLE items; --", None, 5).is_ok(), "fts input is sanitized");
+    }
+
+    #[test]
+    fn zone_layer_has_service_npcs_with_faction() {
+        let c = game();
+        // Elwynn Forest: Goldshire innkeeper and repair vendors, all friendly to the Alliance
+        let l = zone_layer(&c, 12).unwrap();
+        let s = l["services"].as_array().unwrap();
+        assert!(s.iter().any(|n| n["flags"].as_i64().unwrap() & 128 != 0 && n["friendlyTo"] == "A"), "innkeeper");
+        assert!(s.iter().any(|n| n["flags"].as_i64().unwrap() & 16384 != 0), "repair");
+        // Wetlands: Menethil gryphon master
+        let w = zone_layer(&c, 11).unwrap();
+        assert!(w["services"].as_array().unwrap().iter().any(|n| n["flags"].as_i64().unwrap() & 8 != 0), "flight master");
+    }
+
+    #[test]
+    fn dungeon_farms_have_routes_in_both_languages() {
+        let c = game();
+        let rows = dungeon_farms(&c).unwrap();
+        assert!(rows.len() >= 19);
+        for r in &rows {
+            assert!(r["farm"]["en"]["route"].as_array().unwrap().len() >= 2, "{}", r["spotId"]);
+            assert_eq!(r["farm"]["en"]["route"].as_array().unwrap().len(), r["farm"]["de"]["route"].as_array().unwrap().len());
+        }
+        let tribute = rows.iter().find(|r| r["spotId"] == "community:gold-dmn-tribute").unwrap();
+        assert!(tribute["guide"]["en"]["how"].is_string());
+        assert!(tribute["classFit"]["hunter"].as_i64().unwrap() >= 4);
+        let d = spot_detail(&c, "community:gold-dmn-tribute").unwrap().unwrap();
+        assert_eq!(d["dungeonFarm"]["mode"], "solo");
     }
 
     #[test]

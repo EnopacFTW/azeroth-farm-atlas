@@ -31,6 +31,7 @@ CREATE TABLE watchlist (profile_id TEXT NOT NULL, item_id INTEGER NOT NULL, PRIM
 "#,
     ),
     (2, crate::db::maps::MIGRATION_SQL),
+    (3, crate::db::custom_spots::MIGRATION_SQL),
 ];
 
 pub fn open(path: &Path, backups_dir: &Path) -> AppResult<Connection> {
@@ -70,6 +71,8 @@ pub struct AppSettings {
     pub market: MarketSettings,
     pub language: String,
     pub show_unavailable: bool,
+    /// Load files a streamed WoW install has not downloaded yet (creature models, minimap tiles) from Blizzard's patch CDN.
+    pub client_cdn: bool,
 }
 
 impl Default for AppSettings {
@@ -86,6 +89,7 @@ impl Default for AppSettings {
             market: MarketSettings::default(),
             language: "de".into(),
             show_unavailable: false,
+            client_cdn: true,
         }
     }
 }

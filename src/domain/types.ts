@@ -41,6 +41,8 @@ export interface CandidateNpc {
   canSkin: 0 | 1 | null; skinMin: number | null; skinMax: number | null; creatureType: string | null; inClassic: 0 | 1; spawns: number;
   /** Classic creature XP multiplier, null = unknown (treated as 1). */
   xpMult?: number | null;
+  /** Creature display IDs (3D model from the local client), null = unknown. */
+  displayIds?: number[] | null;
 }
 export interface CandidateObject { id: number; nameEn: string; nameDe: string | null; nodeType: 'ore' | 'herb' | 'fishing_pool'; requiredSkill: number | null; spawns: number }
 export interface SpotItem {
@@ -66,6 +68,9 @@ export interface SpotCandidate {
   farmableBy?: 'alliance' | 'horde' | null;
   /** Number of community guides recommending this spot (0 = generated only). */
   communitySources?: number;
+  /** How well each class farms this spot according to the guides (1–5). */
+  classFit?: Partial<Record<ClassId, number>>;
+  hasGuide?: 0 | 1;
   npcs: CandidateNpc[]; objects: CandidateObject[]; items: SpotItem[];
 }
 
@@ -77,6 +82,28 @@ export interface LootRow {
 
 export interface SpotSource { site: string; title: string; url: string; forever: 0 | 1; noteEn: string | null; noteDe: string | null }
 
+/** Detailed farm guide of a community spot (own wording, from the linked guides; figures are reported, not measured). */
+export interface GuideText {
+  how: string;
+  steps?: string[];
+  classes?: Partial<Record<ClassId, string>>;
+  risks?: string;
+  forever?: string;
+  /** language-specific badge texts; fall back to the guide's top-level values */
+  pack?: string;
+  respawn?: string;
+  gph?: string;
+  levels?: string;
+}
+export interface SpotGuide {
+  pack?: string;
+  respawn?: string;
+  gph?: string;
+  levels?: string;
+  en: GuideText;
+  de: GuideText;
+}
+
 export interface SpotDetail {
   spot: Omit<SpotCandidate, 'zone' | 'npcs' | 'objects' | 'items'> & { hull: [number, number][] | null; route: [number, number][] | null };
   zone: ZoneRef & { id: number; continent: string; srcMeta: string; srcMap: string | null };
@@ -85,7 +112,11 @@ export interface SpotDetail {
   objects: (CandidateObject & { skillSource: string | null; srcCore: string; loot: LootRow[] })[];
   zoneLoot: LootRow[];
   sources: SpotSource[];
+  guides?: SpotGuide[];
+  classFit?: Partial<Record<ClassId, number>>;
   points: ['npc' | 'object', number, number, number][];
+  /** Present for dungeon spots on the dungeon farms page. */
+  dungeonFarm?: import('@/services/tauri').DungeonFarmInfo | null;
 }
 
 export type ProviderId = 'ahledger' | 'blizzard_forever' | 'auctionhouse_fyi' | 'manual';
@@ -128,6 +159,8 @@ export interface AppSettings {
   activeProfileId: string | null; uiScale: number; alwaysOnTop: boolean; staleMinutes: number;
   ahCutPercentFaction: number; ahCutPercentNeutral: number; refreshIntervalMin: number; providerPriority: string[];
   market: MarketSettings; language: 'de' | 'en'; showUnavailable: boolean;
+  /** Load missing client files (models, minimap tiles) from Blizzard's patch CDN. */
+  clientCdn?: boolean;
 }
 
 export interface SessionLoot { itemId: number; quantity: number; realizedCopper: number | null; unitPriceCopper: number | null; priceSource: string | null; priceObservedAt: string | null }

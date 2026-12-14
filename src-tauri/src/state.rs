@@ -13,14 +13,22 @@ pub struct AppState {
     pub market: MarketEngine,
     pub manifest: serde_json::Value,
     pub seed_installed_now: bool,
+    /// Opened local WoW client (models, aerial views); created on first use.
+    pub client: Mutex<Option<std::sync::Arc<crate::commands::client3d::ClientSession>>>,
 }
 
 impl AppState {
     pub fn init(data_dir: std::path::PathBuf, seed: &Path, manifest: &Path) -> AppResult<Self> {
         let paths = DataPaths::new(data_dir);
         let seed_installed_now = db::install_seed(seed, manifest, &paths)?;
-        let game = db::open_game(&paths.game_db)?;
-        let user = db::user::open(&paths.user_db, &paths.backups_dir)?;
+        let mut user = db::user::open(&paths.user_db, &paths.backups_dir)?;
+        let game = db::open_game_with_user(&paths.game_db, &paths.user_db)?;
+        if seed_installed_now {
+            // own spots are derived from game data: rebuild them against the new seed
+            for f in db::custom_spots::rebuild_all(&game, &mut user)? {
+                eprintln!("own spot not rebuilt: {f}");
+            }
+        }
         let cache = crate::market::cache::open(&paths.cache_db)?;
         crate::market::cache::purge_expired(&cache)?;
         let manifest_json = std::fs::read_to_string(manifest).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or(serde_json::Value::Null);
@@ -31,6 +39,7 @@ impl AppState {
             market: MarketEngine::new(HttpClient::new(NetworkPolicy::production()), cache),
             manifest: manifest_json,
             seed_installed_now,
+            client: Mutex::new(None),
         })
     }
 

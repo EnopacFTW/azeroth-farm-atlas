@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { FolderOpen, FolderSearch, Gamepad2, ImagePlus, Trash2 } from 'lucide-react';
+import { FolderOpen, FolderSearch, Gamepad2, ImagePlus, Plus, Trash2 } from 'lucide-react';
 import { useImportClientMaps, useWowClients } from '@/components/ClientMaps';
-import { WorldMap, type MapMarker } from '@/components/WorldMap';
+import { SERVICE_COLOR, SERVICE_GLYPH, WorldMap, type MapMarker } from '@/components/WorldMap';
 import { Badge, Button, Chip, cx, ErrorBox, inputCls, Spinner } from '@/components/ui';
-import { api, errorText, isClientMap, type WowClient } from '@/services/tauri';
+import { api, errorText, isClientMap, isUserSpot, type WowClient } from '@/services/tauri';
+import { serviceMarkers, SERVICE_KINDS, serviceLabel } from '@/domain/services';
 import { useActiveProfile } from '@/services/hooks';
 import { skillOf } from '@/domain/professionRules';
 import type { MapCalibration } from '@/domain/coordinates';
@@ -48,12 +49,14 @@ export function AtlasPage() {
     if (layers.spots) {
       for (const s of layer.data.spots) {
         if (s.kind === 'node_zone' || s.kind === 'fishing_pool') continue;
-        out.push({ key: `s${s.id}`, x: s.centerX, y: s.centerY, kind: s.hasElite ? 'elite' : s.hasRare ? 'rare' : 'spot', label: title(s),
-          lines: [s.levelMin != null ? `Level ${s.levelMin}–${s.levelMax}` : '', tr('Klick: Details öffnen', 'Click: open details')], onClick: () => nav(`/spots/${encodeURIComponent(s.id)}`) });
+        const own = isUserSpot(s.id);
+        out.push({ key: `s${s.id}`, x: s.centerX, y: s.centerY, kind: own ? 'spot_own' : s.hasElite ? 'elite' : s.hasRare ? 'rare' : 'spot', label: title(s),
+          lines: [s.levelMin != null ? `Level ${s.levelMin}–${s.levelMax}` : '', ...(own ? [tr('Eigener Spot', 'Own spot')] : []), tr('Klick: Details öffnen', 'Click: open details')], onClick: () => nav(`/spots/${encodeURIComponent(s.id)}`) });
       }
     }
+    if (profile) out.push(...serviceMarkers(layer.data.services ?? [], profile.faction, SERVICE_KINDS.filter((k) => layers[k])));
     return out;
-  }, [layer.data, layers, mining, herb, showAllResources, nav, calDraft != null]);
+  }, [layer.data, layers, mining, herb, showAllResources, nav, calDraft != null, profile?.faction]);
 
   const grouped = useMemo(() => {
     const g: Record<string, Record<string, any[]>> = {};
@@ -99,9 +102,17 @@ export function AtlasPage() {
           <Chip active={layers.ore} onClick={() => toggleLayer('ore')}>{tr('Erz', 'Ore')} {mining != null ? `(${mining})` : tr('(kein Bergbau)', '(no mining)')}</Chip>
           <Chip active={layers.herb} onClick={() => toggleLayer('herb')}>{tr('Kräuter', 'Herbs')} {herb != null ? `(${herb})` : tr('(keine Kräuterkunde)', '(no herbalism)')}</Chip>
           <Chip active={layers.fishing_pool} onClick={() => toggleLayer('fishing_pool')}>{tr('Fischschwärme', 'Fishing pools')}</Chip>
+          {SERVICE_KINDS.map((k) => (
+            <Chip key={k} active={layers[k]} onClick={() => toggleLayer(k)} title={tr('NPCs deiner Fraktion (QuestieDB Forever)', 'NPCs of your faction (QuestieDB Forever)')}>
+              <span style={{ color: SERVICE_COLOR(k) }}>{SERVICE_GLYPH[k]}</span> {serviceLabel(k, true)}
+            </Chip>
+          ))}
           <label className="flex items-center gap-1.5 text-[12.5px] text-muted cursor-pointer">
             <input type="checkbox" checked={showAllResources} onChange={(e) => setShowAllResources(e.target.checked)} className="accent-[var(--color-gold)]" /> {tr('Alle Ressourcen zeigen (auch ohne Skill)', 'Show all resources (even without skill)')}
           </label>
+          <Chip tone="info" onClick={() => nav(`/my-spots/new?zone=${zoneId}`)} title={tr('Eigenen Spot aus Mobs dieser Zone anlegen', 'Create your own spot from mobs of this zone')}>
+            <Plus className="size-3.5" /> {tr('Eigener Spot', 'Own spot')}
+          </Chip>
           <Chip tone="info" active={mapsOpen} onClick={() => setParams(mapsOpen ? { zone: String(zoneId) } : { zone: String(zoneId), maps: '1' })}>
             <ImagePlus className="size-3.5" /> {tr('Kartenbilder', 'Map images')}
           </Chip>
@@ -112,7 +123,7 @@ export function AtlasPage() {
         {layer.error && <div className="p-4"><ErrorBox error={layer.error} /></div>}
         <WorldMap className="min-h-0 flex-1" zoneId={zoneId} zoneName={z ? nm(z) : ''} uiMapId={z?.uiMapId} markers={markers} calibrationOverride={calDraft} imageOpacity={calDraft ? opacity : 1} />
         <div className="border-t border-line px-4 py-1.5 text-[11.5px] text-faint">
-          {markers.length} Marker · {tr('Spawnkoordinaten QuestieDB Forever (konvertiert) · Skillgrenzen Classic-Regeln · Flugpunkte/Händler nicht als Ebene vorhanden', 'Spawn coordinates QuestieDB Forever (converted) · skill thresholds Classic rules · no flight-path/vendor layer')}
+          {markers.length} Marker · {tr('Spawnkoordinaten QuestieDB Forever (konvertiert) · Skillgrenzen Classic-Regeln · Flugmeister/Händler/Reparatur/Gasthaus aus QuestieDB-Forever-NPC-Flags, nur deine Fraktion', 'Spawn coordinates QuestieDB Forever (converted) · skill thresholds Classic rules · flight masters/vendors/repair/inns from QuestieDB Forever NPC flags, your faction only')}
         </div>
       </section>
     </div>

@@ -1,6 +1,7 @@
 //! FarmForever (formerly Azeroth Farm Atlas) – Tauri 2 desktop backend.
 
 pub mod commands {
+    pub mod client3d;
     pub mod farm;
     pub mod maps;
     pub mod markets;
@@ -40,6 +41,10 @@ pub fn run() {
                     if let Err(e) = app.asset_protocol_scope().allow_directory(&s.paths.maps_dir, false) {
                         eprintln!("asset scope for maps not set: {e}");
                     }
+                    let _ = std::fs::create_dir_all(&s.paths.aerial_dir);
+                    if let Err(e) = app.asset_protocol_scope().allow_directory(&s.paths.aerial_dir, false) {
+                        eprintln!("asset scope for aerial views not set: {e}");
+                    }
                     if let Ok(settings) = db::user::get_settings(&*s.user()?) {
                         i18n::set_language(&settings.language);
                         if let Some(w) = app.get_webview_window("main") {
@@ -70,7 +75,17 @@ pub fn run() {
             commands::farm::list_zones,
             commands::farm::zone_layer,
             commands::farm::list_sources,
+            commands::farm::dungeon_farms,
             commands::farm::get_coverage,
+            commands::farm::zone_npcs,
+            commands::farm::list_user_spots,
+            commands::farm::get_user_spot,
+            commands::farm::save_user_spot,
+            commands::farm::delete_user_spot,
+            commands::client3d::client_status,
+            commands::client3d::creature_model,
+            commands::client3d::spot_aerial,
+            commands::client3d::reset_client,
             commands::maps::zone_density,
             commands::maps::get_map_asset,
             commands::maps::list_map_assets,

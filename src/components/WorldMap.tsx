@@ -3,13 +3,14 @@ import { useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import L from 'leaflet';
 import { ImagePlus, Maximize2, Minimize2 } from 'lucide-react';
-import { imageOverlayBounds, mapBounds, waypoint, wowToLatLng, ZONE_PLANE, type MapCalibration } from '@/domain/coordinates';
+import { imageOverlayBounds, latLngToWow, mapBounds, waypoint, wowToLatLng, ZONE_PLANE, type MapCalibration } from '@/domain/coordinates';
 import { api, copyText, isClientMap, mapImageUrl, type ZoneDensity } from '@/services/tauri';
 import { ClientMapsButton } from './ClientMaps';
 import { tr } from '@/i18n';
 import { cx } from './ui';
 
-export type MarkerKind = 'npc' | 'elite' | 'rare' | 'ore' | 'herb' | 'fishing_pool' | 'spot' | 'spot_active';
+export type MarkerKind = 'npc' | 'elite' | 'rare' | 'ore' | 'herb' | 'fishing_pool' | 'spot' | 'spot_active' | 'spot_own' | ServiceMarkerKind;
+export type ServiceMarkerKind = 'flight' | 'repair' | 'vendor' | 'inn';
 
 export interface MapMarker {
   key: string;
@@ -31,7 +32,17 @@ const COLORS: Record<MarkerKind, string> = {
   fishing_pool: '#6fa8dc',
   spot: '#d6b25e',
   spot_active: '#f1d58a',
+  spot_own: '#4fc1b0',
+  flight: '#7fb8ff',
+  repair: '#e0a35c',
+  vendor: '#d8c37a',
+  inn: '#e58fb0',
 };
+
+/** Service NPCs are drawn as small glyph badges so they never look like mob spawns. */
+export const SERVICE_GLYPH: Record<ServiceMarkerKind, string> = { flight: '✈', repair: '⚒', vendor: '¤', inn: '⌂' };
+export const SERVICE_COLOR = (k: ServiceMarkerKind) => COLORS[k];
+const isService = (k: MarkerKind): k is ServiceMarkerKind => k in SERVICE_GLYPH;
 
 const PLANE = ZONE_PLANE;
 const ll = (x: number, y: number) => wowToLatLng(x, y, PLANE);
@@ -111,22 +122,42 @@ function popupEl(m: MapMarker, zoneName?: string): HTMLElement {
   return el;
 }
 
+/** Creature portrait placed at a spawn (rendered from the local client's 3D model). */
+export interface MapPortrait { key: string; x: number; y: number; url: string; label: string; color?: string }
+
 export interface WorldMapProps {
   zoneId?: number | null;
   zoneName: string;
   uiMapId?: number | null;
   markers: MapMarker[];
+  portraits?: MapPortrait[];
   hull?: [number, number][] | null;
   route?: [number, number][] | null;
   routeLabel?: string;
   focus?: { x: number; y: number; r?: number } | null;
+  /** Click on the map (WoW %, clamped to 0–100) – e.g. to place an area. */
+  onMapClick?: (p: { x: number; y: number }) => void;
+  /** Area circle: centre in map %, radius in y-% (round on the 3:2 map). */
+  circle?: { x: number; y: number; r: number } | null;
   /** Live preview while aligning an imported image (Atlas). */
   calibrationOverride?: MapCalibration | null;
   imageOpacity?: number;
   className?: string;
 }
 
-export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, routeLabel, focus, calibrationOverride, imageOpacity = 1, className }: WorldMapProps) {
+/**
+ * Canvas renderer that ignores redraws after its canvas is gone. Leaflet 1.9's synchronous _redraw (from _updatePaths)
+ * nulls _redrawRequest without cancelling a frame that is already queued; that frame then fires after map.remove()
+ * and throws "Cannot read properties of undefined (reading 'clearRect'/'save')".
+ */
+const SafeCanvas = L.Canvas.extend({
+  _redraw(this: L.Canvas & { _ctx?: CanvasRenderingContext2D; _redrawRequest: number | null }) {
+    if (!this._ctx) { this._redrawRequest = null; return; }
+    (L.Canvas.prototype as unknown as { _redraw: () => void })._redraw.call(this);
+  },
+}) as unknown as new () => L.Canvas;
+
+export function WorldMap({ zoneId, zoneName, uiMapId, markers, portraits, hull, route, routeLabel, focus, onMapClick, circle, calibrationOverride, imageOpacity = 1, className }: WorldMapProps) {
   const host = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map | null>(null);
   const base = useRef<L.LayerGroup | null>(null);
@@ -134,6 +165,8 @@ export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, rout
   const image = useRef<L.ImageOverlay | null>(null);
   const attribution = useRef<string | null>(null);
   const [full, setFull] = useState(false);
+  const clickRef = useRef(onMapClick);
+  clickRef.current = onMapClick;
   const navigate = useNavigate();
   const grid = useMemo(gridSvg, []);
   const asset = useQuery({ queryKey: ['mapAsset', zoneId], queryFn: () => api.getMapAsset(zoneId!), enabled: zoneId != null, staleTime: Infinity });
@@ -149,6 +182,7 @@ export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, rout
       maxZoom: 6,
       zoomSnap: 0.25,
       preferCanvas: true,
+      renderer: new SafeCanvas(),
       attributionControl: true,
       maxBounds: L.latLngBounds(mapBounds(PLANE)).pad(0.15),
     });
@@ -157,10 +191,17 @@ export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, rout
     base.current = L.layerGroup().addTo(m);
     layer.current = L.layerGroup().addTo(m);
     map.current = m;
+    m.on('click', (e: L.LeafletMouseEvent) => {
+      if (!clickRef.current) return;
+      const p = latLngToWow(e.latlng.lat, e.latlng.lng, PLANE);
+      const clamp = (v: number) => Math.round(Math.min(100, Math.max(0, v)) * 10) / 10;
+      clickRef.current({ x: clamp(p.x), y: clamp(p.y) });
+    });
     const ro = new ResizeObserver(() => m.invalidateSize());
     ro.observe(host.current);
     return () => {
       ro.disconnect();
+      m.stop(); // end a running flyTo before tearing down
       m.remove();
       map.current = null;
     };
@@ -207,10 +248,22 @@ export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, rout
         .bindTooltip(routeLabel ?? tr('Kürzeste Punktfolge (Luftlinie, Terrain nicht berücksichtigt)', 'Shortest point sequence (straight line, terrain not considered)'), { sticky: true })
         .addTo(g);
     }
+    if (circle) {
+      L.circle(ll(circle.x, circle.y), { radius: circle.r, color: '#4fc1b0', weight: 1.5, fillOpacity: 0.08, dashArray: '5 4', interactive: false }).addTo(g);
+    }
     for (const mk of markers) {
-      const isSpot = mk.kind === 'spot' || mk.kind === 'spot_active';
+      if (isService(mk.kind)) {
+        const html = `<div class="ff-svc${mk.dimmed ? ' is-dim' : ''}" style="--c:${COLORS[mk.kind]}">${SERVICE_GLYPH[mk.kind]}</div>`;
+        L.marker(ll(mk.x, mk.y), { icon: L.divIcon({ html, className: '', iconSize: [18, 18], iconAnchor: [9, 9] }), keyboard: false, riseOnHover: true })
+          .bindTooltip(mk.label, { direction: 'top', offset: [0, -8] })
+          .bindPopup(() => popupEl(mk, zoneName))
+          .addTo(g);
+        continue;
+      }
+      const isSpot = mk.kind === 'spot' || mk.kind === 'spot_active' || mk.kind === 'spot_own';
       const c = L.circleMarker(ll(mk.x, mk.y), {
         radius: isSpot ? (mk.kind === 'spot_active' ? 8 : 6) : 3.5,
+        bubblingMouseEvents: !mk.onClick,
         color: isSpot ? '#0e1117' : COLORS[mk.kind],
         weight: isSpot ? 2 : 1,
         fillColor: COLORS[mk.kind],
@@ -222,7 +275,13 @@ export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, rout
       if (mk.onClick) c.on('click', mk.onClick);
       c.addTo(g);
     }
-  }, [markers, hull, route, routeLabel, zoneName]);
+    for (const p of portraits ?? []) {
+      const html = `<div class="ff-portrait" style="--c:${p.color ?? '#e2b85c'}"><img src="${p.url}" alt=""/><span>${p.label.replace(/[<>&"]/g, '')}</span></div>`;
+      L.marker(ll(p.x, p.y), { icon: L.divIcon({ html, className: '', iconSize: [52, 64], iconAnchor: [26, 54] }), keyboard: false, riseOnHover: true })
+        .bindTooltip(p.label, { direction: 'top', offset: [0, -50] })
+        .addTo(g);
+    }
+  }, [markers, portraits, hull, route, routeLabel, zoneName, circle?.x, circle?.y, circle?.r]);
 
   useEffect(() => {
     const m = map.current;
@@ -242,7 +301,7 @@ export function WorldMap({ zoneId, zoneName, uiMapId, markers, hull, route, rout
 
   return (
     <div className={cx(full ? 'fixed inset-3 z-[1000] rounded-lg border border-line-2 shadow-2xl' : 'relative', 'overflow-hidden bg-[#10151d]', className)}>
-      <div ref={host} className="absolute inset-0" />
+      <div ref={host} className={cx('absolute inset-0', onMapClick && 'ff-map-pick')} />
       <div className="pointer-events-none absolute left-14 top-2.5 z-[500] rounded bg-bg/85 px-2 py-1 text-[11.5px] text-muted">
         <span className="font-semibold text-ink">{zoneName}</span>
         {uiMapId ? <span className="ml-1.5 text-faint">UiMap {uiMapId}</span> : null}

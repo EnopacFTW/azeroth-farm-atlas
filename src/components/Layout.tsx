@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { BookOpen, Coins, Columns3, Compass, Database, Hammer, Map, Search, Settings, Timer, Wifi, WifiOff } from 'lucide-react';
+import { BookOpen, Castle, Coins, Columns3, Compass, Database, Hammer, Map, MapPinPlus, Search, Settings, Swords, Timer, Wifi, WifiOff } from 'lucide-react';
 import { api, isDesktop, type SearchHit } from '@/services/tauri';
 import { useActiveProfile, useProfiles, useSaveSettings } from '@/services/hooks';
 import { marketLabel } from '@/domain/market';
@@ -14,6 +14,9 @@ import { cx, Kbd } from './ui';
 const nav = () => [
   { to: '/finder', label: tr('Farmfinder', 'Farm finder'), Icon: Compass },
   { to: '/atlas', label: tr('Weltatlas', 'World atlas'), Icon: Map },
+  { to: '/dungeons', label: tr('Dungeonfarmen', 'Dungeon farms'), Icon: Castle },
+  { to: '/my-spots', label: tr('Eigene Spots', 'Own spots'), Icon: MapPinPlus },
+  { to: '/classes', label: tr('Klassenguides', 'Class guides'), Icon: Swords },
   { to: '/professions', label: tr('Berufe', 'Professions'), Icon: Hammer },
   { to: '/auction-house', label: tr('Auktionshaus', 'Auction house'), Icon: Coins },
   { to: '/compare', label: tr('Vergleich', 'Compare'), Icon: Columns3 },

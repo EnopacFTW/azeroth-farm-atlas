@@ -1,0 +1,3697 @@
+{
+ "_doc": "Detailed farm guides (researched 2026-12, WoW Forever guides and player reports). `sources` extend community-spots.json sources. `guides` attach a guide and class ratings (1-5, how well the class can farm the spot, AoE weighted heavily) to an existing community spot id; `src` adds sources to it. `spots` are new community spots in the community-spots.json format plus `guide`/`classes`. Notes are written in our own words; gold per hour figures are what guide authors or players report, never measured by us.",
+ "sources": {
+  "cc_mage_aoe": {
+   "site": "Conquest Capped",
+   "title": "WoW Forever Mage AoE Farming",
+   "url": "https://conquestcapped.com/guides/wow-forever/mage-aoe-farming/",
+   "forever": true
+  },
+  "cc_paladin_aoe": {
+   "site": "Conquest Capped",
+   "title": "WoW Forever Paladin AoE Farming",
+   "url": "https://conquestcapped.com/guides/wow-forever/paladin-aoe-farming/",
+   "forever": true
+  },
+  "cc_hunter_aoe": {
+   "site": "Conquest Capped",
+   "title": "WoW Forever Hunter AoE Farm",
+   "url": "https://conquestcapped.com/guides/wow-forever/hunter-aoe-farm/",
+   "forever": true
+  },
+  "cc_gold60": {
+   "site": "Conquest Capped",
+   "title": "WoW Forever Gold Farming at 60",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-gold-farming-60/",
+   "forever": true
+  },
+  "cc_solo_dungeon": {
+   "site": "Conquest Capped",
+   "title": "WoW Forever Solo Dungeon Farming",
+   "url": "https://conquestcapped.com/guides/wow-forever/solo-dungeon-farming/",
+   "forever": true
+  },
+  "cc_solo": {
+   "site": "Conquest Capped",
+   "title": "WoW Forever Solo Farming by Class",
+   "url": "https://conquestcapped.com/guides/wow-forever/wow-forever-solo-farming/",
+   "forever": true
+  },
+  "lep_mage": {
+   "site": "Leprestore",
+   "title": "WoW Forever Mage AoE Gold Farming Spots",
+   "url": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-mage-aoe-gold-farming-spots/",
+   "forever": true
+  },
+  "upskill_mage": {
+   "site": "2UpSkill",
+   "title": "WoW Forever Mage AoE Gold Farming Guide",
+   "url": "https://2upskill.com/wow-forever-mage-aoe-gold-farming-guide-best-spots-rotations-2026/",
+   "forever": true
+  },
+  "sheep_aoe": {
+   "site": "Sheep Happens",
+   "title": "Mage AoE Farming in WoW Forever",
+   "url": "https://sheephappens.app/en/aoe-farming/",
+   "forever": true
+  },
+  "wowcalc_aoe": {
+   "site": "WoWCalc",
+   "title": "WoW Forever AoE Leveling Spots",
+   "url": "https://wowcalc.net/en/forever/guides/aoe-leveling",
+   "forever": true
+  },
+  "timesaver_hyper": {
+   "site": "Timesaver",
+   "title": "WoW Forever Hyperspawn Spots by Level",
+   "url": "https://timesaver.gg/blog/wow-forever-hyperspawn-grind-spots",
+   "forever": true
+  },
+  "timesaver_class": {
+   "site": "Timesaver",
+   "title": "WoW Forever Best Class for Gold Farming",
+   "url": "https://timesaver.gg/blog/wow-forever-best-class-for-gold-farming",
+   "forever": true
+  },
+  "gamingcy_gold": {
+   "site": "Gamingcy",
+   "title": "WoW Forever Gold Farming Guide",
+   "url": "https://gamingcy.com/blog/wow-forever-gold-farming-guide",
+   "forever": true
+  },
+  "mmonster_gold": {
+   "site": "MMonster",
+   "title": "WoW Forever Gold Guide",
+   "url": "https://mmonster.co/wow-forever/guides/gold",
+   "forever": true
+  },
+  "bm_gold": {
+   "site": "BoostingMarket",
+   "title": "WoW Forever Gold Farming",
+   "url": "https://boostingmarket.com/blogs/wow-forever-gold-farming/",
+   "forever": true
+  },
+  "rb_gold": {
+   "site": "RankedBoost",
+   "title": "WoW Forever Gold Farming",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/gold-farming/",
+   "forever": true
+  },
+  "wm_farms": {
+   "site": "WarcraftMaps",
+   "title": "Gold Farm Routes",
+   "url": "https://warcraftmaps.com/gold/farms",
+   "forever": true
+  }
+ },
+ "guides": {
+  "aoe-hillsbrad-torn-fin": {
+   "src": [
+    "wowcalc_aoe",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 3,
+    "warlock": 2,
+    "priest": 2
+   },
+   "guide": {
+    "levels": "29–34",
+    "pack": "4–8",
+    "respawn": "~5 min",
+    "en": {
+     "how": "West-coast beach with only melee murlocs (Coastrunners and Muckdwellers) along the waterline – one of the cleanest early Blizzard spots because nothing in the pack casts.",
+     "steps": [
+      "Start at the southern end of the beach (around 28, 71) and walk north along the waterline; tag murlocs as they come until 4–8 follow you.",
+      "Walk back the way you came so the pack lines up behind you, then turn a few yards in front of them.",
+      "Frost Nova as soon as they bunch, step out of melee and channel Blizzard (a lower rank costs less mana and slows just as much).",
+      "Cone of Cold on whatever leaks out, Arcane Explosion to finish; drink while the next group respawns."
+     ],
+     "classes": {
+      "mage": "The reference spot for a 30ish Frost mage: melee only, flat sand, short respawn.",
+      "paladin": "Protection works with Consecration and Retribution Aura, but murlocs hit often – keep packs at 3–4 below level 35.",
+      "warlock": "Hellfire plus Voidwalker is possible but drains you fast; better for single-target DoT rotation through the beach."
+     },
+     "risks": "Oracles and Tidehunters further east cast and heal – never drag them into the pack.",
+     "forever": "Listed as Classic data on the AoE spot lists, i.e. not yet confirmed in Forever; respawns can vary with layer population."
+    },
+    "de": {
+     "how": "Strand an der Westküste mit reinen Nahkampf-Murlocs (Küstenläufer und Schlammbewohner) an der Wasserlinie – einer der saubersten frühen Blizzard-Spots, weil im Pack niemand zaubert.",
+     "steps": [
+      "Am Südende des Strands (etwa 28, 71) starten und an der Wasserlinie nach Norden laufen; Murlocs mitnehmen, bis 4–8 folgen.",
+      "Den Weg zurücklaufen, damit sich das Pack hinter dir aufreiht, dann ein paar Meter vor ihnen umdrehen.",
+      "Frostnova, sobald sie zusammenstehen, aus dem Nahkampf treten und Blizzard kanalisieren (ein niedrigerer Rang kostet weniger Mana und verlangsamt genauso).",
+      "Kältekegel auf Ausreißer, Arkane Explosion zum Abschluss; trinken, während die nächste Gruppe spawnt."
+     ],
+     "classes": {
+      "mage": "Der Referenz-Spot für Frostmagier um Stufe 30: nur Nahkämpfer, flacher Sand, kurzer Respawn.",
+      "paladin": "Schutz geht mit Weihe und Aura der Vergeltung, aber Murlocs schlagen oft zu – unter Stufe 35 lieber 3–4 Mobs.",
+      "warlock": "Höllenfeuer mit Leerwandler geht, leert dich aber schnell; besser einzeln mit DoTs den Strand abgehen."
+     },
+     "risks": "Orakel und Gezeitenjäger weiter östlich zaubern und heilen – niemals ins Pack ziehen.",
+     "forever": "Steht auf den AoE-Listen als Classic-Daten, also in Forever noch nicht bestätigt; Respawns schwanken mit der Layer-Bevölkerung.",
+     "respawn": "~5 Min."
+    }
+   }
+  },
+  "aoe-arathi-dabyrie": {
+   "src": [
+    "wowcalc_aoe",
+    "lep_mage",
+    "upskill_mage",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 3,
+    "warlock": 2
+   },
+   "guide": {
+    "levels": "30–36",
+    "pack": "5–8",
+    "respawn": "~6–7 min",
+    "gph": "variable (silk, greens)",
+    "en": {
+     "how": "Laborers and Militia in the open field of Dabyrie's Farmstead (around 55, 39) – a wide flat field that is ideal for kiting in circles.",
+     "steps": [
+      "Start at the field edge far from the farmhouse and loop around the edge to collect 5–8 farmers.",
+      "Frost Nova when they bunch up, step out and channel Blizzard; Arctic Reach helps you cover the whole pack.",
+      "Kite along the open field and re-cast Blizzard; Cone of Cold the Militia, they hit harder.",
+      "Stay out of the buildings – walls break line of sight and casters inside chain extra mobs."
+     ],
+     "classes": {
+      "mage": "Prime Horde spot at 30–36. Several guides describe it as the standard Frost route before Tanaris.",
+      "paladin": "Possible with Consecration in groups of 3–4; Militia damage makes larger pulls risky before 40.",
+      "warlock": "Single pulls with DoTs only – too much damage for Hellfire."
+     },
+     "risks": "Contested by Alliance players; casters and the farmhouse complicate pulls. Silk drops on roughly a third of kills.",
+     "forever": "Several Forever pages still label it as Classic-sourced; players report it works as long as the layer is not crowded."
+    },
+    "de": {
+     "how": "Arbeiter und Miliz auf dem offenen Feld von Dabyries Gehöft (etwa 55, 39) – ein weites, flaches Feld, perfekt zum Kiten im Kreis.",
+     "steps": [
+      "Am Feldrand weit weg vom Bauernhaus starten und am Rand entlanglaufen, bis 5–8 Bauern folgen.",
+      "Frostnova, wenn sie zusammenstehen, heraustreten und Blizzard kanalisieren; Arktische Reichweite hilft, das ganze Pack abzudecken.",
+      "Über das offene Feld kiten und Blizzard neu setzen; Kältekegel auf die Miliz, die schlägt härter zu.",
+      "Nicht in die Gebäude – Wände blockieren die Sicht und Zauberer drinnen ziehen weitere Mobs."
+     ],
+     "classes": {
+      "mage": "Top-Spot für die Horde mit 30–36. Mehrere Guides nennen ihn die Standard-Frostroute vor Tanaris.",
+      "paladin": "Mit Weihe in 3er–4er Gruppen machbar; der Schaden der Miliz macht größere Pulls vor 40 riskant.",
+      "warlock": "Nur Einzelpulls mit DoTs – zu viel Schaden für Höllenfeuer."
+     },
+     "risks": "Wird von Allianzspielern umkämpft; Zauberer und das Bauernhaus erschweren Pulls. Seide fällt bei etwa jedem dritten Kill.",
+     "forever": "Mehrere Forever-Seiten führen ihn noch als Classic-Quelle; laut Spielern funktioniert er, solange der Layer nicht voll ist.",
+     "respawn": "~6–7 Min.",
+     "gph": "schwankend (Seide, grüne Items)"
+    }
+   }
+  },
+  "aoe-arathi-goshek": {
+   "src": [
+    "lep_mage",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "30–37",
+    "pack": "3–4 to start",
+    "respawn": "normal",
+    "en": {
+     "how": "Hammerfall Peons and Grunts at Go'Shek Farm (around 60, 55) – the Alliance counterpart to Dabyrie's Farmstead and the strongest recent open-world small-pull demonstration in the Forever mage guides.",
+     "steps": [
+      "Start with 3–4 melee peons; grow the pull only once the rotation feels safe.",
+      "Group them, Frost Nova for space, then Flamestrike and Cone of Cold while you keep moving.",
+      "Finish with Arcane Explosion and drink between pulls.",
+      "Do not copy eight-target showcase pulls – one resist and the run ends."
+     ],
+     "classes": {
+      "mage": "Best Alliance AoE field at 30–37.",
+      "paladin": "Protection with Consecration on 3–4 peons; avoid Grunts in larger numbers."
+     },
+     "risks": "Horde players defend the farm; large pulls are not a safe default.",
+     "forever": "Shown in a Forever video from Nov 18; the guide recommends smaller pulls than the video."
+    },
+    "de": {
+     "how": "Hammerfall-Peons und -Grunzer auf dem Hof Go'Shek (etwa 60, 55) – das Allianz-Gegenstück zu Dabyries Gehöft und laut den Forever-Magierguides die stärkste aktuelle Demonstration für kleine Pulls in der offenen Welt.",
+     "steps": [
+      "Mit 3–4 Nahkampf-Peons anfangen; den Pull erst vergrößern, wenn die Rotation sicher sitzt.",
+      "Sammeln, Frostnova für Abstand, dann Flammenstoß und Kältekegel, während du in Bewegung bleibst.",
+      "Mit Arkaner Explosion abschließen und zwischen den Pulls trinken.",
+      "Keine Showcase-Pulls mit acht Zielen nachmachen – ein Resist und der Run ist vorbei."
+     ],
+     "classes": {
+      "mage": "Bestes AoE-Feld der Allianz mit 30–37.",
+      "paladin": "Schutz mit Weihe auf 3–4 Peons; Grunzer nicht in größerer Zahl ziehen."
+     },
+     "risks": "Hordespieler verteidigen den Hof; große Pulls sind kein sicherer Standard.",
+     "forever": "In einem Forever-Video vom 18. Nov. gezeigt; der Guide empfiehlt kleinere Pulls als im Video.",
+     "pack": "3–4 zum Start"
+    }
+   }
+  },
+  "aoe-alterac-corrahns-dagger": {
+   "src": [
+    "wowcalc_aoe",
+    "cc_paladin_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 4,
+    "warlock": 2,
+    "rogue": 2
+   },
+   "guide": {
+    "levels": "32–38",
+    "pack": "4–6",
+    "respawn": "~5 min",
+    "en": {
+     "how": "Syndicate thieves and footpads in the tent camps of southern Alterac. Few spawns per camp, so you work tent by tent rather than in one huge pull.",
+     "steps": [
+      "Body-pull one tent at a time and lead the group onto open ground away from the next tents.",
+      "Mage: Frost Nova, step out, Blizzard; Cone of Cold on runners. Paladin: Consecration with Retribution Aura, Hammer of Justice on a caster.",
+      "Clear the next tent while the first respawns."
+     ],
+     "classes": {
+      "mage": "Good silk and coin; only about a dozen spawns per camp limits the pace.",
+      "paladin": "The Forever paladin guide rates Syndicate camps 31–38 as fine for Protection.",
+      "rogue": "Pick Pocket before each kill adds a little coin."
+     },
+     "risks": "Drunken footpads wander in and join pulls.",
+     "forever": "Classic-sourced spawn layout; no Forever-specific changes reported."
+    },
+    "de": {
+     "how": "Syndikat-Diebe und -Strauchdiebe in den Zeltlagern im Süden des Alteracgebirges. Wenige Spawns pro Lager – man arbeitet sich Zelt für Zelt vor statt eines großen Pulls.",
+     "steps": [
+      "Ein Zelt nach dem anderen per Körperpull ziehen und die Gruppe auf freies Gelände weg von den nächsten Zelten führen.",
+      "Magier: Frostnova, raus, Blizzard; Kältekegel auf Flüchtende. Paladin: Weihe mit Aura der Vergeltung, Hammer der Gerechtigkeit auf einen Zauberer.",
+      "Das nächste Zelt räumen, während das erste respawnt."
+     ],
+     "classes": {
+      "mage": "Gute Seide und Münzen; nur etwa ein Dutzend Spawns pro Lager bremst das Tempo.",
+      "paladin": "Der Forever-Paladinguide bewertet Syndikatslager mit 31–38 als gut für Schutz.",
+      "rogue": "Vor jedem Kill Taschendiebstahl bringt etwas Münzgeld."
+     },
+     "risks": "Betrunkene Strauchdiebe wandern herein und schließen sich an.",
+     "forever": "Spawn-Layout aus Classic; keine Forever-spezifischen Änderungen gemeldet.",
+     "respawn": "~5 Min."
+    }
+   }
+  },
+  "aoe-dustwallow-murlocs": {
+   "src": [
+    "lep_mage",
+    "sheep_aoe",
+    "timesaver_hyper",
+    "cc_paladin_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 4,
+    "warlock": 2
+   },
+   "guide": {
+    "levels": "35–40",
+    "pack": "melee group only",
+    "respawn": "slowed (Nov 5 fix)",
+    "en": {
+     "how": "Mirefin murlocs on the Dreadmurk Shore (around 54, 16). Was the world-first group leveling route in the first week; still a solid melee-murloc pull spot.",
+     "steps": [
+      "Separate the Oracles and other casters from the melee murlocs – pull them alone or skip them.",
+      "Gather the melee group along the shore, Frost Nova, Blizzard, Cone of Cold.",
+      "Loot the Thick Murloc Scales (around 16% drop) and move to the next camp – do not wait for respawns."
+     ],
+     "classes": {
+      "mage": "Good XP at 35–40 if the layer is quiet.",
+      "paladin": "The Forever paladin guide rates Mirefin murlocs at 37–42 as good for Protection."
+     },
+     "risks": "Chasing healers ends pulls; other mage groups farm the same coast.",
+     "forever": "Blizzard fixed some Dustwallow murlocs that respawned too fast on Nov 5 – expect normal respawn now. One hyperspawn list even advises skipping them for that reason."
+    },
+    "de": {
+     "how": "Mirefin-Murlocs an der Dreadmurk-Küste (etwa 54, 16). In der ersten Woche die World-First-Gruppenroute; immer noch ein solider Spot für Nahkampf-Murlocs.",
+     "steps": [
+      "Orakel und andere Zauberer von den Nahkampf-Murlocs trennen – einzeln ziehen oder auslassen.",
+      "Die Nahkampfgruppe am Ufer sammeln, Frostnova, Blizzard, Kältekegel.",
+      "Dicke Murlocschuppen (ca. 16 %) looten und zum nächsten Lager – nicht auf Respawns warten."
+     ],
+     "classes": {
+      "mage": "Gute EP mit 35–40, wenn der Layer ruhig ist.",
+      "paladin": "Der Forever-Paladinguide bewertet Mirefin-Murlocs mit 37–42 als gut für Schutz."
+     },
+     "risks": "Flüchtende Heiler beenden Pulls; andere Magiergruppen farmen dieselbe Küste.",
+     "forever": "Blizzard hat am 5. Nov. zu schnell respawnende Murlocs in den Düstermarschen gefixt – jetzt normaler Respawn. Eine Hyperspawn-Liste rät deshalb sogar ab.",
+     "pack": "nur die Nahkampfgruppe",
+     "respawn": "verlangsamt (Fix 5. Nov.)"
+    }
+   }
+  },
+  "aoe-dustwallow-bloodfen": {
+   "src": [
+    "wowcalc_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "hunter": 3,
+    "druid": 2
+   },
+   "guide": {
+    "levels": "35–36",
+    "pack": "4–6",
+    "respawn": "~6 min",
+    "en": {
+     "how": "Bloodfen Raptors on the dry ground between the pools in northern Dustwallow (around 49, 18). Fast beasts, but no casters, and skinners get Heavy Leather.",
+     "steps": [
+      "Tag raptors while running so they chase you; Frost Nova once the last one reaches the pack.",
+      "Walk back on dry ground and channel Blizzard; Cone of Cold the ones that break out.",
+      "Skin everything before the next pull."
+     ],
+     "classes": {
+      "mage": "Strong if you are comfortable with fast melee mobs.",
+      "hunter": "Multi-Shot and Explosive Trap work on small groups; pair with Skinning.",
+      "druid": "Single pulls in Cat Form with Skinning."
+     },
+     "risks": "Raptors are fast – a missed Nova means melee hits. Screechers and crocolisks wander in.",
+     "forever": "Listed as Classic data, not yet confirmed in Forever."
+    },
+    "de": {
+     "how": "Blutsumpfraptoren auf dem trockenen Boden zwischen den Tümpeln der nördlichen Düstermarschen (etwa 49, 18). Schnelle Bestien, aber keine Zauberer, und Kürschner bekommen schweres Leder.",
+     "steps": [
+      "Raptoren im Laufen markieren, sodass sie dir folgen; Frostnova, sobald der letzte beim Pack ist.",
+      "Auf trockenem Boden zurücklaufen und Blizzard kanalisieren; Kältekegel auf Ausbrecher.",
+      "Alles kürschnern, bevor du neu pullst."
+     ],
+     "classes": {
+      "mage": "Stark, wenn du mit schnellen Nahkämpfern umgehen kannst.",
+      "hunter": "Mehrfachschuss und Sprengfalle funktionieren bei kleinen Gruppen; mit Kürschnerei kombinieren.",
+      "druid": "Einzelpulls in Katzengestalt mit Kürschnerei."
+     },
+     "risks": "Raptoren sind schnell – eine verpasste Nova bedeutet Treffer. Kreischer und Krokilisken wandern herein.",
+     "forever": "Als Classic-Daten gelistet, in Forever noch nicht bestätigt.",
+     "respawn": "~6 Min."
+    }
+   }
+  },
+  "xp-badlands-rock": {
+   "src": [
+    "wowcalc_aoe",
+    "timesaver_hyper",
+    "gamingcy_gold",
+    "cc_paladin_aoe"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 5,
+    "warrior": 3,
+    "warlock": 3
+   },
+   "guide": {
+    "levels": "37–42",
+    "pack": "3–5",
+    "respawn": "~5 min",
+    "gph": "Elemental Earth ~11% of kills",
+    "en": {
+     "how": "Slow, melee-only Rock Elementals in the southern Badlands (around 41, 80; other camps at 17, 40 and 55, 84). They hit hard but move slowly, so they are easy to stack.",
+     "steps": [
+      "Aggro 3–5 while running between them and let the slow mobs catch up into one pile.",
+      "Mage: Frost Nova, Blizzard, Cone of Cold. Paladin: Consecration under the pack with Holy Shield and Retribution Aura, kite at walking speed.",
+      "Loot Elemental Earth and Deeprock Salt; move on to the next camp if the current one is taken."
+     ],
+     "classes": {
+      "mage": "Top Frost spot at 37–42; frost damage is all you need.",
+      "paladin": "The Forever paladin guide rates rock elementals at 37–42 as good: they only melee, so Holy Shield and Retribution Aura do the work.",
+      "warrior": "Fine with Sweeping Strikes and Whirlwind if you can sustain; slow mobs let you bandage.",
+      "warlock": "Rain of Fire plus Voidwalker on small groups."
+     },
+     "risks": "Very crowded: one player report from Nov 9 counted about 40 players on one camp. Change layer or try the western camp.",
+     "forever": "Elemental Earth is in high demand from crafters in Forever, which makes the camp more contested than in Classic."
+    },
+    "de": {
+     "how": "Langsame, reine Nahkampf-Felselementare im Süden des Ödlands (etwa 41, 80; weitere Lager bei 17, 40 und 55, 84). Sie schlagen hart, bewegen sich aber langsam – leicht zu stapeln.",
+     "steps": [
+      "3–5 im Vorbeilaufen aggro ziehen und die langsamen Mobs zu einem Haufen aufholen lassen.",
+      "Magier: Frostnova, Blizzard, Kältekegel. Paladin: Weihe unter das Pack mit Heiligem Schild und Aura der Vergeltung, im Schritttempo kiten.",
+      "Elementarerde und Tiefensteinsalz looten; ist das Lager besetzt, zum nächsten wechseln."
+     ],
+     "classes": {
+      "mage": "Top-Frostspot mit 37–42; Frostschaden reicht völlig.",
+      "paladin": "Der Forever-Paladinguide bewertet Felselementare mit 37–42 als gut: Sie schlagen nur, also erledigen Heiliger Schild und Vergeltungsaura die Arbeit.",
+      "warrior": "Gut mit Weitreichenden Stößen und Wirbelwind, wenn du durchhältst; langsame Mobs lassen dich verbinden.",
+      "warlock": "Feuerregen plus Leerwandler auf kleine Gruppen."
+     },
+     "risks": "Sehr voll: Ein Spielerbericht vom 9. Nov. zählte rund 40 Spieler an einem Lager. Layer wechseln oder das westliche Lager probieren.",
+     "forever": "Elementarerde ist in Forever bei Handwerkern sehr gefragt, deshalb ist das Lager umkämpfter als in Classic.",
+     "respawn": "~5 Min.",
+     "gph": "Elementarerde bei ~11 % der Kills"
+    }
+   }
+  },
+  "mageweave-tanaris-wastewander": {
+   "src": [
+    "wowcalc_aoe",
+    "sheep_aoe",
+    "timesaver_hyper"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 3,
+    "warlock": 2,
+    "rogue": 2
+   },
+   "guide": {
+    "levels": "40–45",
+    "pack": "6–10",
+    "respawn": "~5 min",
+    "gph": "Mageweave on ~25–35% of kills",
+    "en": {
+     "how": "Wastewander Thieves and Bandits in the field northeast of the Gadgetzan wells (around 63, 31). Open sand, many spawns and Mageweave – the classic Frost mage spot of the 40s.",
+     "steps": [
+      "Loop through the field until 6–10 follow you; stay away from the southern camp.",
+      "Frost Nova, step out, Blizzard; kite in a wide circle on open sand and re-channel.",
+      "Cone of Cold on leaders, Arcane Explosion on low mobs; vendor in Gadgetzan when bags are full."
+     ],
+     "classes": {
+      "mage": "Excellent: open terrain, fast respawn, cloth and coin.",
+      "paladin": "Consecration on 3–4 bandits; the rogues in the south camp hit hard.",
+      "rogue": "Pick Pocket each target; good for single-target coin farming."
+     },
+     "risks": "Very busy spot. Shadow Mages and rogues in the south camp, Scorpid Hunters from the dunes. Some drops (e.g. the Tough Scorpid pattern) are carried over from Classic and unconfirmed.",
+     "forever": "Listed as Classic data on the AoE lists; no player respawn reports either way."
+    },
+    "de": {
+     "how": "Diebe und Banditen der Wüstenwanderer auf dem Feld nordöstlich der Brunnen von Gadgetzan (etwa 63, 31). Offener Sand, viele Spawns und Magiestoff – der klassische Frostmagier-Spot der 40er.",
+     "steps": [
+      "Durch das Feld laufen, bis 6–10 folgen; vom Südlager fernhalten.",
+      "Frostnova, raus, Blizzard; in weitem Kreis auf offenem Sand kiten und neu kanalisieren.",
+      "Kältekegel auf die vordersten, Arkane Explosion auf schwache Mobs; mit vollen Taschen in Gadgetzan verkaufen."
+     ],
+     "classes": {
+      "mage": "Exzellent: offenes Gelände, schneller Respawn, Stoff und Münzen.",
+      "paladin": "Weihe auf 3–4 Banditen; die Schurken im Südlager schlagen hart.",
+      "rogue": "Jedes Ziel bestehlen; gut zum Einzelziel-Münzfarmen."
+     },
+     "risks": "Sehr belebt. Schattenmagier und Schurken im Südlager, Skorpidjäger aus den Dünen. Manche Drops (z. B. das Muster für die Zähe Skorpidbrustplatte) stammen aus Classic und sind unbestätigt.",
+     "forever": "Auf den AoE-Listen als Classic-Daten geführt; keine Spielerberichte zum Respawn.",
+     "respawn": "~5 Min.",
+     "gph": "Magiestoff bei ~25–35 % der Kills"
+    }
+   }
+  },
+  "mageweave-tanaris-southsea": {
+   "src": [
+    "wowcalc_aoe",
+    "lep_mage",
+    "cc_paladin_aoe"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 4,
+    "warrior": 2
+   },
+   "guide": {
+    "levels": "44–49",
+    "pack": "6–8",
+    "respawn": "~5 min (100+ spawns)",
+    "gph": "Mageweave, coin, greens",
+    "en": {
+     "how": "Southsea pirates at Lost Rigger Cove (around 73, 46) – over a hundred spawns, very dense. Used as the first-week group route towards 60.",
+     "steps": [
+      "Work the outskirts first; identify ranged pirates and leave them out.",
+      "Lead the melee onto the open sand south of the huts before you turn.",
+      "Mage: Frost Nova, Blizzard, Cone of Cold. Paladin: let them come to you, Consecration, keep Holy Shield up."
+     ],
+     "classes": {
+      "mage": "Best Mageweave AoE spot at mid-40s.",
+      "paladin": "The Forever paladin guide rates pirates at 44–49 as good for Protection.",
+      "warrior": "Dense packs suit Whirlwind, but sustain is the limit without a healer."
+     },
+     "risks": "Docks and huts block Blizzard line of sight; kidnappers wander the cove; contested territory with PvP traffic.",
+     "forever": "Listed as Classic data on wowcalc; leprestore confirms it as a Forever group route."
+    },
+    "de": {
+     "how": "Südmeerpiraten in der Bucht der Verlorenen Takelage (etwa 73, 46) – über hundert Spawns, sehr dicht. In der ersten Woche die Gruppenroute Richtung 60.",
+     "steps": [
+      "Zuerst die Ränder bearbeiten; Fernkampf-Piraten erkennen und auslassen.",
+      "Die Nahkämpfer auf den offenen Sand südlich der Hütten führen, bevor du umdrehst.",
+      "Magier: Frostnova, Blizzard, Kältekegel. Paladin: kommen lassen, Weihe, Heiligen Schild aufrecht halten."
+     ],
+     "classes": {
+      "mage": "Bester Magiestoff-AoE-Spot Mitte 40.",
+      "paladin": "Der Forever-Paladinguide bewertet Piraten mit 44–49 als gut für Schutz.",
+      "warrior": "Dichte Packs passen zu Wirbelwind, aber ohne Heiler ist Durchhalten das Limit."
+     },
+     "risks": "Stege und Hütten blockieren die Sicht für Blizzard; Entführer streifen durch die Bucht; umkämpft, viel PvP-Verkehr.",
+     "forever": "Auf wowcalc als Classic-Daten geführt; Leprestore bestätigt ihn als Forever-Gruppenroute.",
+     "respawn": "~5 Min. (100+ Spawns)",
+     "gph": "Magiestoff, Münzen, grüne Items"
+    }
+   }
+  },
+  "aoe-swamp-marsh-murlocs": {
+   "src": [
+    "wowcalc_aoe",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "41–46",
+    "pack": "5–7",
+    "respawn": "~5–7 min",
+    "en": {
+     "how": "Marsh murlocs (Inkspewers, Flesheaters) on the southeast beach of the Swamp of Sorrows (around 88, 78; Misty Reed Strand). Quiet alternative to Tanaris.",
+     "steps": [
+      "Run along the coast to gather 5–7, lead them up the beach away from the water.",
+      "Frost Nova, Blizzard, then kite back along the beach.",
+      "Open clams for extra value."
+     ],
+     "classes": {
+      "mage": "Good when Tanaris is crowded.",
+      "paladin": "Consecration on small groups; watch the Oracles."
+     },
+     "risks": "Oracles further up the coast heal and cast; Silt Crawlers join stray pulls.",
+     "forever": "Pending on the Forever lists – Classic-sourced, untested."
+    },
+    "de": {
+     "how": "Sumpfmurlocs (Tintenspeier, Fleischfresser) am Südoststrand der Sümpfe des Elends (etwa 88, 78; Nebelschilfstrand). Ruhige Alternative zu Tanaris.",
+     "steps": [
+      "An der Küste entlanglaufen und 5–7 sammeln, dann den Strand hinauf weg vom Wasser führen.",
+      "Frostnova, Blizzard, dann am Strand zurückkiten.",
+      "Muscheln öffnen bringt Zusatzwert."
+     ],
+     "classes": {
+      "mage": "Gut, wenn Tanaris überfüllt ist.",
+      "paladin": "Weihe auf kleine Gruppen; auf die Orakel achten."
+     },
+     "risks": "Orakel weiter oben an der Küste heilen und zaubern; Schlickkrabbler schließen sich verirrten Pulls an.",
+     "forever": "Auf den Forever-Listen „ausstehend“ – aus Classic übernommen, ungetestet.",
+     "respawn": "~5–7 Min."
+    }
+   }
+  },
+  "leather-ungoro-ravasaur": {
+   "src": [
+    "wowcalc_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "hunter": 4,
+    "druid": 3
+   },
+   "guide": {
+    "levels": "48–50",
+    "pack": "4–6",
+    "respawn": "~5 min",
+    "gph": "Thick Leather",
+    "en": {
+     "how": "Ravasaurs and Ravasaur Runners at the edge of the southern ravasaur grounds (around 63, 74). Fast beasts, Thick Leather for skinners.",
+     "steps": [
+      "Aggro 4–6 while running past; Frost Nova when the last reaches the pack.",
+      "Blizzard, Cone of Cold on the leaders, then skin everything."
+     ],
+     "classes": {
+      "mage": "Good with Skinning as a second income.",
+      "hunter": "Explosive Trap plus Multi-Shot on small groups; skinning hunter classic.",
+      "druid": "Cat Form single pulls with Skinning."
+     },
+     "risks": "Venomhide Ravasaurs to the north poison – stay south.",
+     "forever": "Listed as Classic data, not yet confirmed in Forever."
+    },
+    "de": {
+     "how": "Ravasaurier und Ravasaurierläufer am Rand des südlichen Ravasauriergebiets (etwa 63, 74). Schnelle Bestien, dickes Leder für Kürschner.",
+     "steps": [
+      "4–6 im Vorbeilaufen aggro ziehen; Frostnova, sobald der letzte beim Pack ist.",
+      "Blizzard, Kältekegel auf die vordersten, dann alles kürschnern."
+     ],
+     "classes": {
+      "mage": "Gut mit Kürschnerei als zweitem Einkommen.",
+      "hunter": "Sprengfalle plus Mehrfachschuss auf kleine Gruppen; klassischer Kürschner-Jäger.",
+      "druid": "Einzelpulls in Katzengestalt mit Kürschnerei."
+     },
+     "risks": "Giftfell-Ravasaurier im Norden vergiften – im Süden bleiben.",
+     "forever": "Als Classic-Daten gelistet, in Forever noch nicht bestätigt.",
+     "respawn": "~5 Min.",
+     "gph": "Dickes Leder"
+    }
+   }
+  },
+  "aoe-felwood-oozes": {
+   "src": [
+    "wowcalc_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 4,
+    "warlock": 2
+   },
+   "guide": {
+    "levels": "49–52",
+    "pack": "5–8",
+    "respawn": "~5 min",
+    "en": {
+     "how": "Cursed Oozes at the edge of the ooze pools (around 40, 70) and Tainted Oozes by the road south of Jaedenar (around 41, 51). Slow, melee only – easy to stack.",
+     "steps": [
+      "Gather 5–8 slowly, walk back until they bunch, turn.",
+      "Mage: Frost Nova, Blizzard. Paladin: Consecration plus Holy Shield, kite at walking speed.",
+      "At the Tainted Oozes walk away from Jaedenar, never towards it."
+     ],
+     "classes": {
+      "mage": "Simple pulls with good vendor value per kill.",
+      "paladin": "Slow melee mobs are ideal for Consecration tanking."
+     },
+     "risks": "Only about two dozen spawns per pool; Angerclaw bears wander nearby; Jaedenar casters (53–54) stand close to the Tainted Oozes.",
+     "forever": "Listed as Classic data, not yet confirmed in Forever."
+    },
+    "de": {
+     "how": "Verfluchte Schlammbestien am Rand der Schlammtümpel (etwa 40, 70) und Verdorbene Schlammbestien an der Straße südlich von Jaedenar (etwa 41, 51). Langsam, nur Nahkampf – leicht zu stapeln.",
+     "steps": [
+      "Langsam 5–8 sammeln, zurücklaufen, bis sie zusammenstehen, umdrehen.",
+      "Magier: Frostnova, Blizzard. Paladin: Weihe plus Heiliger Schild, im Schritttempo kiten.",
+      "Bei den Verdorbenen von Jaedenar weg laufen, niemals darauf zu."
+     ],
+     "classes": {
+      "mage": "Einfache Pulls mit gutem Händlerwert pro Kill.",
+      "paladin": "Langsame Nahkämpfer sind ideal zum Tanken mit Weihe."
+     },
+     "risks": "Nur etwa zwei Dutzend Spawns pro Tümpel; Zornklauen-Bären streifen umher; Jaedenar-Zauberer (53–54) stehen nahe an den Verdorbenen.",
+     "forever": "Als Classic-Daten gelistet, in Forever noch nicht bestätigt.",
+     "respawn": "~5 Min."
+    }
+   }
+  },
+  "rune-wpl-sorrow-hill": {
+   "src": [
+    "wowcalc_aoe",
+    "sheep_aoe",
+    "cc_paladin_aoe",
+    "gamingcy_gold"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 5,
+    "priest": 3,
+    "warlock": 3
+   },
+   "guide": {
+    "levels": "50–54",
+    "pack": "5–7",
+    "respawn": "~5 min (50 spawns)",
+    "gph": "Runecloth on ~25% of kills",
+    "en": {
+     "how": "Skeletal Flayers and Slavering Ghouls on Sorrow Hill (around 51, 79). Undead, melee, lots of spawns – the best paladin spot of the low 50s.",
+     "steps": [
+      "Lead the pack off the hill onto open ground at the edge away from the graves.",
+      "Mage: Frost Nova, Blizzard, Cone of Cold. Paladin: Consecration, then Holy Wrath and Exorcism – both hit undead hard.",
+      "Pull Skeletal Sorcerers alone or not at all."
+     ],
+     "classes": {
+      "mage": "Many spawns, Runecloth and good vendor items.",
+      "paladin": "Rated great for Protection at 51–58 in the Forever paladin guide; undead make Exorcism and Holy Wrath shine.",
+      "priest": "Shadow priests do well single-target; Holy Nova groups are expensive.",
+      "warlock": "DoT-rotation through the hill works well, Seed-free AoE is weak."
+     },
+     "risks": "Skeletal Sorcerers (51–52, casters) stand among the graves.",
+     "forever": "Outdoor mobs reportedly hit about 20% harder since Dec 1 – start with smaller pulls than in Classic."
+    },
+    "de": {
+     "how": "Skelettschinder und geifernde Ghule auf dem Kummerhügel (etwa 51, 79). Untote, Nahkampf, viele Spawns – der beste Paladin-Spot der frühen 50er.",
+     "steps": [
+      "Das Pack vom Hügel auf freies Gelände am Rand weg von den Gräbern führen.",
+      "Magier: Frostnova, Blizzard, Kältekegel. Paladin: Weihe, dann Heiliger Zorn und Exorzismus – beides trifft Untote hart.",
+      "Skelettzauberer einzeln ziehen oder gar nicht."
+     ],
+     "classes": {
+      "mage": "Viele Spawns, Runenstoff und gute Händlerware.",
+      "paladin": "Im Forever-Paladinguide für Schutz mit 51–58 als „großartig“ bewertet; bei Untoten glänzen Exorzismus und Heiliger Zorn.",
+      "priest": "Schattenpriester sind im Einzelziel gut; Heilige Nova auf Gruppen ist teuer.",
+      "warlock": "DoT-Rotation über den Hügel funktioniert gut, Flächenschaden ist schwach."
+     },
+     "risks": "Skelettzauberer (51–52, Zauberer) stehen zwischen den Gräbern.",
+     "forever": "Mobs in der offenen Welt sollen seit 1. Dez. etwa 20 % härter zuschlagen – kleiner anfangen als in Classic.",
+     "respawn": "~5 Min. (50 Spawns)",
+     "gph": "Runenstoff bei ~25 % der Kills"
+    }
+   }
+  },
+  "aoe-wpl-hearthglen": {
+   "src": [
+    "wowcalc_aoe",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "55–60",
+    "pack": "4–6",
+    "respawn": "~5 min (56 spawns)",
+    "gph": "Runecloth, coin",
+    "en": {
+     "how": "Scarlet Workers around Hearthglen (around 45, 13). Normal workers in an area full of elites – high reward, zero margin for error.",
+     "steps": [
+      "Pull only from the camp edges and watch the guard patrols before every pull.",
+      "Lead the workers away from the camp before you turn; then Frost Nova and Blizzard.",
+      "If an elite joins, Blink and reset immediately."
+     ],
+     "classes": {
+      "mage": "Good Runecloth XP spot for careful Frost mages.",
+      "paladin": "Possible, but the elites make it worse than Sorrow Hill."
+     },
+     "risks": "Scarlet Paladins, Magi and Sentinels (elite) share the camp – one elite in a pull ends the run.",
+     "forever": "Pending on the Forever lists; outdoor damage increase since Dec 1 applies."
+    },
+    "de": {
+     "how": "Scharlachrote Arbeiter rund um Herdweiler (etwa 45, 13). Normale Arbeiter in einem Gebiet voller Elites – hoher Ertrag, null Fehlertoleranz.",
+     "steps": [
+      "Nur von den Lagerrändern ziehen und vor jedem Pull die Wachpatrouillen beobachten.",
+      "Die Arbeiter vom Lager wegführen, bevor du umdrehst; dann Frostnova und Blizzard.",
+      "Kommt ein Elite dazu: sofort Blinzeln und zurücksetzen."
+     ],
+     "classes": {
+      "mage": "Guter Runenstoff-EP-Spot für vorsichtige Frostmagier.",
+      "paladin": "Machbar, aber durch die Elites schlechter als der Kummerhügel."
+     },
+     "risks": "Scharlachrote Paladine, Magier und Wächter (Elite) teilen sich das Lager – ein Elite im Pull beendet den Run.",
+     "forever": "Auf den Forever-Listen „ausstehend“; die Schadenserhöhung in der offenen Welt seit 1. Dez. gilt.",
+     "respawn": "~5 Min. (56 Spawns)",
+     "gph": "Runenstoff, Münzen"
+    }
+   }
+  },
+  "aoe-wpl-northridge": {
+   "src": [
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "55–58",
+    "pack": "3–5",
+    "respawn": "normal",
+    "en": {
+     "how": "Scarlet lumberjacks and workers at Northridge Lumber Camp. Same approach as Hearthglen, slightly fewer elites.",
+     "steps": [
+      "Pull the outer workers, lead them out of the camp, then Frost Nova and Blizzard.",
+      "Avoid the camp centre where the Scarlet casters stand."
+     ],
+     "classes": {
+      "mage": "Good Runecloth stop on the way to Hearthglen.",
+      "paladin": "Consecration on small groups; Hammer of Justice on casters."
+     },
+     "risks": "Scarlet casters and patrols chain into pulls.",
+     "forever": "Pending on the Forever lists (Classic-sourced)."
+    },
+    "de": {
+     "how": "Scharlachrote Holzfäller und Arbeiter im Holzfällerlager Nordkamm. Gleiches Vorgehen wie in Herdweiler, etwas weniger Elites.",
+     "steps": [
+      "Die äußeren Arbeiter ziehen, aus dem Lager führen, dann Frostnova und Blizzard.",
+      "Die Lagermitte mit den scharlachroten Zauberern meiden."
+     ],
+     "classes": {
+      "mage": "Guter Runenstoff-Halt auf dem Weg nach Herdweiler.",
+      "paladin": "Weihe auf kleine Gruppen; Hammer der Gerechtigkeit auf Zauberer."
+     },
+     "risks": "Scharlachrote Zauberer und Patrouillen ketten sich in Pulls.",
+     "forever": "Auf den Forever-Listen „ausstehend“ (aus Classic)."
+    }
+   }
+  },
+  "rune-wpl-dalsons": {
+   "src": [
+    "lep_mage",
+    "cc_paladin_aoe",
+    "wm_farms"
+   ],
+   "classes": {
+    "paladin": 5,
+    "mage": 4,
+    "priest": 3,
+    "warlock": 3
+   },
+   "guide": {
+    "levels": "52–60",
+    "pack": "small packs",
+    "respawn": "normal",
+    "gph": "20–40 g/h (Protection Paladin, reported)",
+    "en": {
+     "how": "Undead and Scarlet mobs at Dalson's Tears and Gahrron's Withering (around 45, 53). A lane farm: pick one open lane with few patrols and repeat it.",
+     "steps": [
+      "Kill the Scarlet Invoker first in every pack – it is the dangerous caster.",
+      "Paladin: Consecration, Holy Wrath and Exorcism on the undead; bring mana potions.",
+      "Mage: small packs, Frost Nova and Blizzard, then check repair and drink costs before scaling up."
+     ],
+     "classes": {
+      "paladin": "Forever paladin guide: 60–110k XP reported and 20–40 g/h at 52–58; one of the named Protection routes at 60 too.",
+      "mage": "Good for small packs; the mixed casters make big pulls costly.",
+      "priest": "Shadow single-target on the undead lanes.",
+      "warlock": "DoT and Drain Life sustain works well on undead."
+     },
+     "risks": "Patrols chain pulls; some undead have unusual abilities; outdoor damage +20% since Dec 1.",
+     "forever": "Named in several Forever routes (leprestore, warcraftmaps) as an open-world paladin and mage lane."
+    },
+    "de": {
+     "how": "Untote und Scharlachrote bei Dalsons Tränen und Gahrrons Verdorrung (etwa 45, 53). Eine Bahn-Farm: eine offene Bahn mit wenigen Patrouillen wählen und wiederholen.",
+     "steps": [
+      "In jedem Pack zuerst den Scharlachroten Beschwörer töten – er ist der gefährliche Zauberer.",
+      "Paladin: Weihe, Heiliger Zorn und Exorzismus auf die Untoten; Manatränke mitnehmen.",
+      "Magier: kleine Packs, Frostnova und Blizzard, dann Reparatur- und Trinkkosten prüfen, bevor du größer ziehst."
+     ],
+     "classes": {
+      "paladin": "Forever-Paladinguide: 60–110k EP und 20–40 g/h mit 52–58 gemeldet; auch mit 60 eine der genannten Schutzrouten.",
+      "mage": "Gut für kleine Packs; die gemischten Zauberer machen große Pulls teuer.",
+      "priest": "Schatten im Einzelziel auf den Untoten-Bahnen.",
+      "warlock": "DoTs und Blutsauger halten gegen Untote gut durch."
+     },
+     "risks": "Patrouillen ketten Pulls; manche Untote haben ungewöhnliche Fähigkeiten; Schaden in der offenen Welt seit 1. Dez. +20 %.",
+     "forever": "In mehreren Forever-Routen (Leprestore, WarcraftMaps) als Paladin- und Magier-Bahn genannt.",
+     "pack": "kleine Packs",
+     "gph": "20–40 g/h (Schutzpaladin, gemeldet)"
+    }
+   }
+  },
+  "aoe-wetlands-mosshide": {
+   "src": [
+    "sheep_aoe",
+    "cc_paladin_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 3,
+    "warrior": 2
+   },
+   "guide": {
+    "levels": "20–30",
+    "pack": "4–6",
+    "respawn": "normal",
+    "en": {
+     "how": "Mosshide gnolls around 62, 60 in the Wetlands – the Alliance pick for first Blizzard pulls at 20–30.",
+     "steps": [
+      "Pull the melee gnolls in the open and leave the Mystics out.",
+      "Frost Nova, Blizzard (Rank 1 is enough at 20), Arcane Explosion.",
+      "From 27 a paladin can take the Unearthed Barrier reflect shield from Excavation Site trash."
+     ],
+     "classes": {
+      "mage": "Good first AoE camp once you have Blizzard at 20.",
+      "paladin": "The Forever paladin guide rates 20–28 as a weak band; pull mobs at or 2 below your level.",
+      "warrior": "Small groups with Thunder Clap; Mosshide mystics heal."
+     },
+     "risks": "Mystics heal the pack; patrols on the road.",
+     "forever": "Community-tested in Forever (sheephappens)."
+    },
+    "de": {
+     "how": "Moosfell-Gnolle um 62, 60 im Sumpfland – die Allianzwahl für die ersten Blizzard-Pulls mit 20–30.",
+     "steps": [
+      "Die Nahkampf-Gnolle im Freien ziehen, Mystiker auslassen.",
+      "Frostnova, Blizzard (Rang 1 reicht mit 20), Arkane Explosion.",
+      "Ab 27 kann ein Paladin den Reflexionsschild „Unearthed Barrier“ vom Trash an der Ausgrabungsstätte holen."
+     ],
+     "classes": {
+      "mage": "Gutes erstes AoE-Lager, sobald Blizzard mit 20 da ist.",
+      "paladin": "Der Forever-Paladinguide nennt 20–28 einen schwachen Abschnitt; Mobs auf deiner Stufe oder bis 2 darunter ziehen.",
+      "warrior": "Kleine Gruppen mit Donnerknall; Moosfell-Mystiker heilen."
+     },
+     "risks": "Mystiker heilen das Pack; Patrouillen auf der Straße.",
+     "forever": "In Forever von der Community getestet (Sheep Happens)."
+    }
+   }
+  },
+  "wool-hillsbrad-fields": {
+   "src": [
+    "lep_mage",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 5,
+    "paladin": 3,
+    "warlock": 2
+   },
+   "guide": {
+    "levels": "20–30",
+    "pack": "2–3 to start",
+    "respawn": "normal",
+    "gph": "cloth, coin (not measured)",
+    "en": {
+     "how": "Farmers and peasants in the Hillsbrad Fields (around 33, 43). The Horde starter Blizzard spot – flat, open, mostly melee.",
+     "steps": [
+      "Clear the field edges first, then pull 2–3 melee workers onto open ground.",
+      "Frost Nova, Blizzard, Arcane Explosion. Grow to 4–6 once your mana allows.",
+      "Drink between pulls – mana, not damage, is the limit at this level."
+     ],
+     "classes": {
+      "mage": "Recommended first AoE spot for Horde mages in all Forever mage guides.",
+      "paladin": "Alliance paladins can tank small groups with Consecration (level 20).",
+      "warlock": "DoTs and Voidwalker; Wool Cloth for bandages."
+     },
+     "risks": "Crowded at peak hours; guards from Southshore if you are Horde.",
+     "forever": "Community leveling route, not a measured gold record."
+    },
+    "de": {
+     "how": "Bauern und Feldarbeiter auf den Feldern von Hillsbrad (etwa 33, 43). Der Einstiegs-Blizzardspot der Horde – flach, offen, meist Nahkampf.",
+     "steps": [
+      "Zuerst die Feldränder räumen, dann 2–3 Nahkampf-Arbeiter auf freies Gelände ziehen.",
+      "Frostnova, Blizzard, Arkane Explosion. Auf 4–6 erhöhen, sobald das Mana reicht.",
+      "Zwischen den Pulls trinken – auf dieser Stufe ist Mana das Limit, nicht Schaden."
+     ],
+     "classes": {
+      "mage": "Von allen Forever-Magierguides als erster AoE-Spot für Horde-Magier empfohlen.",
+      "paladin": "Allianz-Paladine können kleine Gruppen mit Weihe (Stufe 20) tanken.",
+      "warlock": "DoTs und Leerwandler; Wollstoff für Verbände."
+     },
+     "risks": "Zu Stoßzeiten voll; Wachen aus Süderstade, wenn du Horde bist.",
+     "forever": "Community-Levelroute, kein gemessener Goldwert.",
+     "pack": "2–3 zum Start",
+     "gph": "Stoff, Münzen (nicht gemessen)"
+    }
+   }
+  },
+  "silk-hillsbrad-miners": {
+   "src": [
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "26–30",
+    "pack": "3–4",
+    "respawn": "normal",
+    "en": {
+     "how": "Miners and foremen inside and around the Azurelode Mine (around 27, 56).",
+     "steps": [
+      "Pull outside the mine where you can kite; inside there is almost no room.",
+      "Frost Nova, Blizzard, Cone of Cold; never pull deeper than one corridor."
+     ],
+     "classes": {
+      "mage": "Works, but leaves little room for mistakes.",
+      "paladin": "The tunnels help Consecration: mobs come to you."
+     },
+     "risks": "Cramped space; respawns inside can trap you.",
+     "forever": "Pending on the Forever lists (Classic-sourced)."
+    },
+    "de": {
+     "how": "Bergarbeiter und Vorarbeiter in und um die Azurmine (etwa 27, 56).",
+     "steps": [
+      "Außerhalb der Mine ziehen, wo du kiten kannst; drinnen ist kaum Platz.",
+      "Frostnova, Blizzard, Kältekegel; nie tiefer als einen Gang ziehen."
+     ],
+     "classes": {
+      "mage": "Geht, aber mit wenig Spielraum für Fehler.",
+      "paladin": "Die Gänge helfen der Weihe: Die Mobs kommen zu dir."
+     },
+     "risks": "Enger Raum; Respawns drinnen können dich einsperren.",
+     "forever": "Auf den Forever-Listen „ausstehend“ (aus Classic)."
+    }
+   }
+  },
+  "wool-duskwood-raven-hill": {
+   "src": [
+    "timesaver_hyper",
+    "cc_paladin_aoe",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "paladin": 5,
+    "mage": 4,
+    "priest": 3,
+    "warlock": 3
+   },
+   "guide": {
+    "levels": "25–31",
+    "pack": "3–5",
+    "respawn": "fast (player reports)",
+    "en": {
+     "how": "Undead (Rotted Ones, Plague Spreaders, skeletons) around Raven Hill Cemetery. Normal, non-elite undead with Wool and Silk – players report fast respawns and even five-mage AoE groups here.",
+     "steps": [
+      "Pull the stationary undead at the cemetery edge; leave the casters for single pulls.",
+      "Paladin: Consecration plus Exorcism, which hits undead extra hard.",
+      "Mage: Frost Nova and Blizzard on 3–5."
+     ],
+     "classes": {
+      "paladin": "Forever paladin guide rates Raven Hill 27–31 as fine; Exorcism makes undead quick.",
+      "mage": "Good Wool/Silk XP spot.",
+      "priest": "Shadow Word: Pain spread plus wand works, mana is the limit.",
+      "warlock": "Undead are fine for DoTs, Fear is less useful."
+     },
+     "risks": "Crowded on full layers.",
+     "forever": "Listed as a player-reported fast-respawn spot (r/wow thread) – not confirmed by Blizzard."
+    },
+    "de": {
+     "how": "Untote (Verrottete, Seuchenverbreiter, Skelette) rund um den Friedhof am Rabenhügel. Normale Untote mit Woll- und Seidenstoff – Spieler melden schnelle Respawns und sogar Fünf-Magier-AoE-Gruppen.",
+     "steps": [
+      "Die stehenden Untoten am Friedhofsrand ziehen; Zauberer einzeln.",
+      "Paladin: Weihe plus Exorzismus, der Untote besonders hart trifft.",
+      "Magier: Frostnova und Blizzard auf 3–5."
+     ],
+     "classes": {
+      "paladin": "Der Forever-Paladinguide bewertet den Rabenhügel mit 27–31 als gut; mit Exorzismus fallen Untote schnell.",
+      "mage": "Guter Woll-/Seiden-EP-Spot.",
+      "priest": "Schattenwort: Schmerz verteilen plus Zauberstab geht, Mana ist das Limit.",
+      "warlock": "Untote sind gut für DoTs, Furcht bringt weniger."
+     },
+     "risks": "Auf vollen Layern überlaufen.",
+     "forever": "Als von Spielern gemeldeter Schnell-Respawn-Spot gelistet (r/wow-Thread) – nicht von Blizzard bestätigt.",
+     "respawn": "schnell (Spielerberichte)"
+    }
+   }
+  },
+  "wool-duskwood-worgen": {
+   "src": [
+    "upskill_mage",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "hunter": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "26–32",
+    "pack": "4–6",
+    "respawn": "varies with population",
+    "gph": "10–15 g/h (estimate)",
+    "en": {
+     "how": "Nightbane worgen around the Rotting Orchard and Nightbane camps. Silk, Thick Hide and vendor loot.",
+     "steps": [
+      "Gather in the smaller terrain pockets; Blink to reset your position before the damage phase.",
+      "Frost Nova, Blizzard, then Cone of Cold; skin if you can."
+     ],
+     "classes": {
+      "mage": "One of the 2UpSkill mage AoE picks in the late 20s.",
+      "hunter": "Beasts-like humanoids, but Skinning on worgen works – good single pulls.",
+      "paladin": "Consecration on 3; worgen hit in bursts."
+     },
+     "risks": "Hyperspawn claims for this area are unverified.",
+     "forever": "2UpSkill warns respawn can vary with population."
+    },
+    "de": {
+     "how": "Nachtbann-Worgen rund um den Verrottenden Obsthain und die Nachtbann-Lager. Seide, dicke Bälge und Händlerware.",
+     "steps": [
+      "In den kleineren Geländetaschen sammeln; vor der Schadensphase mit Blinzeln neu positionieren.",
+      "Frostnova, Blizzard, dann Kältekegel; kürschnern, wenn möglich."
+     ],
+     "classes": {
+      "mage": "Einer der AoE-Tipps von 2UpSkill für Ende 20.",
+      "hunter": "Kürschnern an Worgen geht – gute Einzelpulls.",
+      "paladin": "Weihe auf 3; Worgen machen Schadensspitzen."
+     },
+     "risks": "Hyperspawn-Behauptungen für das Gebiet sind unbestätigt.",
+     "forever": "2UpSkill warnt, dass der Respawn mit der Bevölkerung schwankt.",
+     "respawn": "schwankt mit Bevölkerung",
+     "gph": "10–15 g/h (Schätzung)"
+    }
+   }
+  },
+  "aoe-dmn-hounds": {
+   "src": [
+    "cc_mage_aoe",
+    "cc_gold60",
+    "cc_solo_dungeon",
+    "gamingcy_gold"
+   ],
+   "classes": {
+    "mage": 5,
+    "hunter": 2
+   },
+   "guide": {
+    "levels": "60 (mobs 57–59)",
+    "pack": "whole courtyard",
+    "respawn": "instance reset",
+    "gph": "35–50 g/h with Skinning (reported 32–70)",
+    "en": {
+     "how": "Gordok Mastiffs in the Dire Maul North courtyard. The main Frost-mage dungeon farm at 60: rugged leather from skinning plus vendor drops.",
+     "steps": [
+      "From the wall top, pull from behind a pillar while a patrol passes other packs.",
+      "Rank 1 Blizzard on the front of the pack, Blink, run to a corner.",
+      "Ice Block facing away, Blink again, then channel max-rank Blizzard in the corner. Openers: Cone of Cold, Cold Snap, or Flamestrike plus Cone.",
+      "Guard Mol'dar: kite him with Frostbolt and Ice Lance; avoid the tree stump, it breaks the stack.",
+      "Skin all mastiffs (Skinning 285–295 recommended), reset the instance."
+     ],
+     "classes": {
+      "mage": "Deep Frost with Improved Blizzard, Permafrost and Ice Block. Plan about 12 minutes per run.",
+      "hunter": "Hunters do better with the Tribute run in the same instance (see Dire Maul tribute)."
+     },
+     "risks": "Hyena patrols chain other packs; scorpids and a spider caster form a second pull; Mol'dar knocks back and enrages.",
+     "forever": "5 entries per dungeon per hour (since Nov 20); players report that Dire Maul East and North count as one dungeon. Mastiff Jawbone (~1 in 5) and Chew Toy (~1 in 9) are the vendor drops."
+    },
+    "de": {
+     "how": "Gordok-Doggen im Hof von Düsterbruch Nord. Die Haupt-Dungeonfarm für Frostmagier mit 60: robustes Leder vom Kürschnern plus Händlerdrops.",
+     "steps": [
+      "Von der Mauer aus hinter einer Säule ziehen, während eine Patrouille an anderen Packs vorbeigeht.",
+      "Rang-1-Blizzard auf die Spitze des Packs, Blinzeln, in eine Ecke laufen.",
+      "Eisblock mit dem Rücken zu ihnen, erneut Blinzeln, dann Blizzard auf Maximalrang in der Ecke. Opener: Kältekegel, Kälteeinbruch oder Flammenstoß plus Kegel.",
+      "Wache Mol'dar: mit Frostblitz und Eislanze kiten; den Baumstumpf meiden, der zerreißt den Stapel.",
+      "Alle Doggen kürschnern (Kürschnerei 285–295 empfohlen), Instanz zurücksetzen."
+     ],
+     "classes": {
+      "mage": "Tiefer Frost mit Verbessertem Blizzard, Permafrost und Eisblock. Etwa 12 Minuten pro Run einplanen.",
+      "hunter": "Jäger fahren mit dem Tribut-Run in derselben Instanz besser (siehe Düsterbruch-Tribut)."
+     },
+     "risks": "Hyänen-Patrouillen ziehen andere Packs mit; Skorpide und ein Spinnenzauberer bilden einen zweiten Pull; Mol'dar stößt zurück und wird wütend.",
+     "forever": "5 Instanz-Betritte pro Stunde (seit 20. Nov.); laut Spielern zählen Düsterbruch Ost und Nord als eine Instanz. Doggenkieferknochen (~1 von 5) und Kauspielzeug (~1 von 9) sind die Händlerdrops.",
+     "levels": "60 (Mobs 57–59)",
+     "pack": "ganzer Hof",
+     "respawn": "Instanz-Reset",
+     "gph": "35–50 g/h mit Kürschnern (gemeldet 32–70)"
+    }
+   }
+  },
+  "aoe-sunken-temple-dragonkin": {
+   "src": [
+    "cc_mage_aoe",
+    "lep_mage",
+    "cc_solo_dungeon"
+   ],
+   "classes": {
+    "mage": 5
+   },
+   "guide": {
+    "levels": "52–60 (mobs 49–51)",
+    "pack": "dragonkin around the Shade",
+    "respawn": "instance reset",
+    "gph": "35–50 g/h with Skinning, ~30 without (reported)",
+    "en": {
+     "how": "Nightmare dragonkin around the Shade of Eranikus in the lower Sunken Temple. Gold from coin, greens and skinning the large dragons.",
+     "steps": [
+      "Enter by the left entrance, descend with Slow Fall or Blink, keep Ice Barrier up and walk the ledge.",
+      "Tag a patrolling dragonkin with Ice Lance or Rank 1 Frostbolt, Counterspell the other, drag both to the Shade.",
+      "Once stacked: Rank 1 Blizzard, Blink out, lead them to the ledge, Ice Block facing away; repeat after Cold Snap.",
+      "Stay behind the line between the two pillars; kill whelps first and skip skinning them (only Thick Leather)."
+     ],
+     "classes": {
+      "mage": "Mages from ~52 get XP too; at 60 it is a pure gold run, about 4 runs per hour."
+     },
+     "risks": "Casters hit hard; dragonkin patrols follow; mobs path around walls and can hit through them.",
+     "forever": "A Nov 17 video reported ~71 g in one hour with Skinning, but that was before the Revelation change of Nov 24/25 – later reports are lower and more variable. 5 entries per hour."
+    },
+    "de": {
+     "how": "Alptraum-Drachkin rund um den Schemen von Eranikus im unteren Versunkenen Tempel. Gold aus Münzen, grünen Items und dem Kürschnern der großen Drachen.",
+     "steps": [
+      "Durch den linken Eingang, mit Langsamem Fall oder Blinzeln hinunter, Eisbarriere aufrecht halten und den Sims entlanggehen.",
+      "Einen patrouillierenden Drachkin mit Eislanze oder Rang-1-Frostblitz markieren, den anderen mit Gegenzauber unterbrechen, beide zum Schemen ziehen.",
+      "Gestapelt: Rang-1-Blizzard, Blinzeln, zum Sims führen, Eisblock mit dem Rücken zu ihnen; nach Kälteeinbruch wiederholen.",
+      "Hinter der Linie zwischen den beiden Säulen bleiben; Welpen zuerst töten und nicht kürschnern (nur dickes Leder)."
+     ],
+     "classes": {
+      "mage": "Ab etwa 52 gibt es auch EP; mit 60 reiner Goldrun, etwa 4 Runs pro Stunde."
+     },
+     "risks": "Zauberer schlagen hart zu; Drachkin-Patrouillen folgen; Mobs laufen um Wände und treffen durch sie hindurch.",
+     "forever": "Ein Video vom 17. Nov. zeigte ~71 g in einer Stunde mit Kürschnern, allerdings vor der Offenbarung-Änderung vom 24./25. Nov. – spätere Berichte sind niedriger und schwankender. 5 Betritte pro Stunde.",
+     "levels": "52–60 (Mobs 49–51)",
+     "pack": "Drachkin um den Schemen",
+     "respawn": "Instanz-Reset",
+     "gph": "35–50 g/h mit Kürschnern, ~30 ohne (gemeldet)"
+    }
+   }
+  },
+  "aoe-maraudon": {
+   "src": [
+    "cc_solo_dungeon",
+    "cc_gold60",
+    "cc_paladin_aoe",
+    "wm_farms",
+    "mmonster_gold",
+    "gamingcy_gold"
+   ],
+   "classes": {
+    "warlock": 5,
+    "priest": 5,
+    "hunter": 4,
+    "paladin": 4,
+    "warrior": 4,
+    "druid": 4,
+    "mage": 4,
+    "shaman": 2
+   },
+   "guide": {
+    "levels": "58–60",
+    "pack": "bosses only / larva packs",
+    "respawn": "instance reset",
+    "gph": "~45 g/h, 50–55 with gathering (reported)",
+    "en": {
+     "how": "Solo boss runs to the last bosses with the Scepter of Celebras (from the quest chain after one run to Celebras the Cursed). Almost every class has a Maraudon route in Forever.",
+     "steps": [
+      "Get the Scepter of Celebras once – it ports you straight to the end bosses.",
+      "Kill Rotgrip, Landslide (optional) and Princess Theradras; each run takes about 9–17 minutes depending on class.",
+      "Pick herbs and ore on the way for the 50–55 g/h figure.",
+      "Mage alternative: enter by the orange portal and AoE the 8-mob larva packs in Noxious Hollow, exit via the purple portal (no Scepter needed)."
+     ],
+     "classes": {
+      "warlock": "Wrack and Felhunter-sacrifice build with a kite plan per boss; ~45 g/h, ~11 min runs.",
+      "priest": "Shadow with boss kites; ~45 g/h, 9–11 min runs.",
+      "hunter": "Pet tank and kite; one of the easiest Princess routes.",
+      "paladin": "Protection: Templar's Bulwark or Divine Shield for Rotgrip's stacking bleed, save the other cooldown for the next boss. 20–45 g/h.",
+      "warrior": "Fury or Protection, four bosses in ~10 min; 50–55 g/h reported.",
+      "druid": "Feral, four bosses including Landslide; 45–50 g/h, 15–17 min.",
+      "mage": "Larva-pack AoE in Noxious Hollow with herbs and ore on the way.",
+      "shaman": "Princess Theradras solo is possible, no full route published."
+     },
+     "risks": "Rotgrip's stacking bleed; resetting in the water reportedly ports you to Orgrimmar; 5 entries per hour.",
+     "forever": "The larva and several dungeon routes were nerfed on Nov 20 according to warcraftmaps; boss runs still work."
+    },
+    "de": {
+     "how": "Solo-Bossruns zu den letzten Bossen mit dem Szepter von Celebras (aus der Questreihe nach einem Run zu Celebras dem Verfluchten). In Forever hat fast jede Klasse eine Maraudon-Route.",
+     "steps": [
+      "Einmal das Szepter von Celebras holen – es teleportiert dich direkt zu den Endbossen.",
+      "Faulgriff, Erdrutsch (optional) und Prinzessin Theradras töten; je nach Klasse 9–17 Minuten pro Run.",
+      "Unterwegs Kräuter und Erz sammeln für die 50–55 g/h.",
+      "Magier-Alternative: durch das orange Portal hinein, die 8er-Larvenpacks in der Giftigen Senke per AoE töten, durch das lila Portal hinaus (kein Szepter nötig)."
+     ],
+     "classes": {
+      "warlock": "Wrack- und Teufelsjäger-Opfer-Build mit Kiteplan pro Boss; ~45 g/h, ~11 Min. pro Run.",
+      "priest": "Schatten mit Boss-Kites; ~45 g/h, 9–11 Min. pro Run.",
+      "hunter": "Begleiter tankt, du kitest; eine der einfachsten Prinzessinnen-Routen.",
+      "paladin": "Schutz: Templerbollwerk oder Gottesschild gegen Faulgriffs stapelnde Blutung, den anderen Cooldown für den nächsten Boss. 20–45 g/h.",
+      "warrior": "Furor oder Schutz, vier Bosse in ~10 Min.; 50–55 g/h gemeldet.",
+      "druid": "Wilder Kampf, vier Bosse inkl. Erdrutsch; 45–50 g/h, 15–17 Min.",
+      "mage": "Larvenpack-AoE in der Giftigen Senke mit Kräutern und Erz unterwegs.",
+      "shaman": "Prinzessin Theradras solo ist möglich, keine vollständige Route veröffentlicht."
+     },
+     "risks": "Faulgriffs stapelnde Blutung; ein Reset im Wasser soll dich nach Orgrimmar porten; 5 Betritte pro Stunde.",
+     "forever": "Die Larvenroute und einige andere Dungeonrouten wurden laut WarcraftMaps am 20. Nov. generft; Bossruns funktionieren weiter.",
+     "pack": "nur Bosse / Larvenpacks",
+     "respawn": "Instanz-Reset",
+     "gph": "~45 g/h, 50–55 mit Sammeln (gemeldet)"
+    }
+   }
+  },
+  "aoe-dme-lashers": {
+   "src": [
+    "wm_farms",
+    "rb_gold"
+   ],
+   "classes": {
+    "mage": 4,
+    "druid": 4,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "58–60 (mobs 54)",
+    "pack": "one pack at a time",
+    "respawn": "instance reset",
+    "gph": "~15 g/h vendor value + herbs (estimate)",
+    "en": {
+     "how": "The eight normal Whip Lasher packs in the Dire Maul East conservatory. Lasher Root, Thorny Vine and herbs; quick runs between the elite patrols.",
+     "steps": [
+      "Burn the packs between the elite patrols one at a time; pick herbs as you go.",
+      "Mage: start with single packs – Blizzard slows weaker in Forever. Druid: hold a pack in Dire Bear Form and Swipe it down.",
+      "Paladin: one bubble on the drop and one for Zevrim's Sacrifice, small lasher pulls in between."
+     ],
+     "classes": {
+      "mage": "Frost AoE with herbs on the side.",
+      "druid": "Bear Swipe works; Hurricane does not – Whip Lashers resist Nature.",
+      "paladin": "Four-target Consecration limits pull size."
+     },
+     "risks": "Elite patrols; 5 entries per hour shared with Dire Maul North (player reports).",
+     "forever": "Lasher routes were nerfed on Nov 20 according to warcraftmaps."
+    },
+    "de": {
+     "how": "Die acht normalen Peitscherpacks im Wintergarten von Düsterbruch Ost. Peitscherwurzeln, Dornenranken und Kräuter; schnelle Runs zwischen den Elite-Patrouillen.",
+     "steps": [
+      "Die Packs zwischen den Elite-Patrouillen einzeln verbrennen; nebenbei Kräuter sammeln.",
+      "Magier: mit Einzelpacks anfangen – Blizzard verlangsamt in Forever schwächer. Druide: ein Pack in Terrorbärgestalt halten und mit Prankenhieb erledigen.",
+      "Paladin: eine Blase beim Sprung nach unten, eine für Zevrims Opfer, dazwischen kleine Peitscherpulls."
+     ],
+     "classes": {
+      "mage": "Frost-AoE mit Kräutern nebenbei.",
+      "druid": "Bären-Prankenhieb funktioniert; Hurrikan nicht – Peitscher widerstehen Natur.",
+      "paladin": "Weihe mit vier Zielen begrenzt die Pullgröße."
+     },
+     "risks": "Elite-Patrouillen; 5 Betritte pro Stunde, laut Spielern geteilt mit Düsterbruch Nord.",
+     "forever": "Peitscherrouten wurden laut WarcraftMaps am 20. Nov. generft.",
+     "levels": "58–60 (Mobs 54)",
+     "pack": "ein Pack nach dem anderen",
+     "respawn": "Instanz-Reset",
+     "gph": "~15 g/h Händlerwert + Kräuter (Schätzung)"
+    }
+   }
+  },
+  "silk-scarlet-monastery": {
+   "src": [
+    "cc_paladin_aoe",
+    "cc_solo",
+    "mmonster_gold",
+    "wm_farms"
+   ],
+   "classes": {
+    "paladin": 5,
+    "mage": 4,
+    "hunter": 3,
+    "rogue": 3,
+    "warrior": 3
+   },
+   "guide": {
+    "levels": "60 (mobs 33–40)",
+    "pack": "whole Armory wing",
+    "respawn": "instance reset",
+    "gph": "45–70 g/h, 80–100 in good gear (Prot Paladin, reported)",
+    "en": {
+     "how": "Protection paladins pull the whole Armory wing and later the Cathedral courtyard and burn it down with reflect damage. Other classes farm the Graveyard rares or clear wings for Silk and BoE greens.",
+     "steps": [
+      "Paladin: Seal of Light, Retribution Aura, Thorium Shield Spike. Pull the whole Armory wing and finish the packs in one spot.",
+      "Consecration on cooldown once gathered, Holy Strike on cooldown, keep Holy Shield for later in the pull.",
+      "Defenders flee at low health – tab to the next target; sorcerers do not melee, wait until they run out of mana and come in.",
+      "Loot the weapon crate and the chest, skip the armor crate. Enter the Cathedral only with near-perfect gear."
+     ],
+     "classes": {
+      "paladin": "The best-documented Forever paladin farm at 60.",
+      "mage": "Cathedral nave mega-pull (open on Mograine, Ice Block to stack, burn down the nave) is listed as hard – and was nerfed Nov 20.",
+      "hunter": "Graveyard to Thalnos with pet tank and Freezing Trap on the second mob (leveling).",
+      "rogue": "Graveyard Mausoleum rares at ~30 (Fallen Champion, Azshir, Ironspine).",
+      "warrior": "Armory clear with Sweeping Strikes at 60 is possible but slower than a paladin."
+     },
+     "risks": "Cathedral is much harder; dungeon entry cap 5 per hour.",
+     "forever": "Consecration hits only 4 targets at full damage in Forever; the rest take a small flat amount, so reflect (Retribution Aura, shield spike) carries big pulls."
+    },
+    "de": {
+     "how": "Schutzpaladine ziehen den ganzen Waffenkammer-Flügel und später den Kathedralenhof und verbrennen ihn mit Reflexionsschaden. Andere Klassen farmen die Friedhof-Rares oder räumen Flügel für Seide und grüne BoE-Items.",
+     "steps": [
+      "Paladin: Siegel des Lichts, Aura der Vergeltung, Thoriumschildstachel. Den ganzen Waffenkammer-Flügel ziehen und die Packs an einer Stelle erledigen.",
+      "Weihe auf Cooldown, sobald gesammelt, Heiliger Stoß auf Cooldown, Heiligen Schild für später im Pull aufheben.",
+      "Verteidiger fliehen bei wenig Leben – zum nächsten Ziel wechseln; Hexer schlagen nicht zu, warten bis ihr Mana leer ist.",
+      "Waffenkiste und Truhe looten, Rüstungskiste auslassen. Die Kathedrale nur mit nahezu perfekter Ausrüstung betreten."
+     ],
+     "classes": {
+      "paladin": "Die am besten dokumentierte Forever-Paladinfarm mit 60.",
+      "mage": "Der Mega-Pull im Kathedralenschiff (Mograine anziehen, Eisblock zum Stapeln, das Schiff hinunter verbrennen) gilt als schwer – und wurde am 20. Nov. generft.",
+      "hunter": "Friedhof bis Thalnos mit Begleiter als Tank und Eiskältefalle auf das zweite Ziel (Leveln).",
+      "rogue": "Friedhof-Mausoleum-Rares mit ~30 (Gefallener Champion, Azshir, Eisenstachel).",
+      "warrior": "Waffenkammer mit Weitreichenden Stößen mit 60 machbar, aber langsamer als ein Paladin."
+     },
+     "risks": "Kathedrale deutlich schwerer; Instanzlimit 5 pro Stunde.",
+     "forever": "Weihe trifft in Forever nur 4 Ziele mit vollem Schaden; der Rest bekommt einen kleinen Festwert – große Pulls tragen Reflexion (Vergeltungsaura, Schildstachel).",
+     "levels": "60 (Mobs 33–40)",
+     "pack": "ganzer Waffenkammer-Flügel",
+     "respawn": "Instanz-Reset",
+     "gph": "45–70 g/h, 80–100 mit guter Ausrüstung (Schutzpaladin, gemeldet)"
+    }
+   }
+  },
+  "silk-uldaman": {
+   "src": [
+    "cc_hunter_aoe",
+    "cc_solo_dungeon",
+    "cc_gold60"
+   ],
+   "classes": {
+    "hunter": 5,
+    "mage": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "60 (beasts 35–39, troggs ~44)",
+    "pack": "beast area split into 2–3 pulls",
+    "respawn": "instance reset",
+    "gph": "40–50 g/h (Hunter, reported)",
+    "en": {
+     "how": "Hunter trap farm in the back half of Uldaman: Eyes of the Beast to aggro the beast area through the pet, then Frost Trap, Explosive Trap and Volley.",
+     "steps": [
+      "Enter by the back entrance. Use Eyes of the Beast to run the pet through the beast area (bats, scorpids, basilisks) and pull it back to you.",
+      "Frost Trap on the stairs, Explosive Trap behind a pillar, Volley once the pack is deep in the traps; re-trap as Frost Trap expires.",
+      "Feign Death if it goes wrong. Clear trogg and grimlock packs in 2–3 smaller pulls.",
+      "Plan ~14–16 minutes and ~11–13 g per run, about 4 runs per hour."
+     ],
+     "classes": {
+      "hunter": "Marksmanship or Survival with Clever Traps; Explosive Trap at 18 s cooldown with Survivalist's Discipline.",
+      "mage": "Troggs and beasts are fine for Blizzard, but the layout is narrow.",
+      "paladin": "Armory-style pulls work less well because of casters (Geomancers)."
+     },
+     "risks": "Stonevault Geomancers cast Fireball; 5 entries per hour.",
+     "forever": "In Forever, Multi-Shot does not make the pet an AoE tank – traps and Volley carry the damage."
+    },
+    "de": {
+     "how": "Jäger-Fallenfarm im hinteren Teil von Uldaman: Mit Augen des Wildtiers über den Begleiter das Bestiengebiet aggro ziehen, dann Frostfalle, Sprengfalle und Salve.",
+     "steps": [
+      "Durch den Hintereingang. Mit Augen des Wildtiers den Begleiter durch das Bestiengebiet (Fledermäuse, Skorpide, Basilisken) laufen lassen und zu dir zurückziehen.",
+      "Frostfalle auf der Treppe, Sprengfalle hinter einer Säule, Salve, sobald das Pack tief in den Fallen steht; Frostfalle erneuern, wenn sie ausläuft.",
+      "Bei Problemen Totstellen. Troggs und Grimlocks in 2–3 kleineren Pulls.",
+      "~14–16 Minuten und ~11–13 g pro Run, etwa 4 Runs pro Stunde."
+     ],
+     "classes": {
+      "hunter": "Treffsicherheit oder Überleben mit Geschickten Fallen; Sprengfalle mit Disziplin des Überlebenskünstlers alle 18 s.",
+      "mage": "Troggs und Bestien gehen mit Blizzard, aber das Layout ist eng.",
+      "paladin": "Waffenkammer-Pulls klappen wegen der Zauberer (Geomanten) schlechter."
+     },
+     "risks": "Steingewölbe-Geomanten wirken Feuerball; 5 Betritte pro Stunde.",
+     "forever": "In Forever macht Mehrfachschuss den Begleiter nicht zum AoE-Tank – Fallen und Salve tragen den Schaden.",
+     "levels": "60 (Bestien 35–39, Troggs ~44)",
+     "pack": "Bestiengebiet in 2–3 Pulls",
+     "respawn": "Instanz-Reset",
+     "gph": "40–50 g/h (Jäger, gemeldet)"
+    }
+   }
+  },
+  "wool-stockade": {
+   "src": [
+    "cc_paladin_aoe"
+   ],
+   "classes": {
+    "paladin": 5,
+    "warrior": 3,
+    "mage": 3
+   },
+   "guide": {
+    "levels": "40–60 (mobs 22–30)",
+    "pack": "whole wings",
+    "respawn": "instance reset",
+    "gph": "60–70 g/h on a good run (Prot Paladin, Alliance)",
+    "en": {
+     "how": "Alliance-only paladin farm in Stormwind: pull whole wings of Defias prisoners, collect boss weapons, cloth, recipes and craftsman's writs.",
+     "steps": [
+      "Pull the west wing first; the east wing is the hardest because prisoners stun – save Chained Essence of Eranikus for it.",
+      "Rotate trinkets every pull; Consecration plus Retribution Aura do the killing.",
+      "Vendor after every second run, repair after each batch of 5 entries."
+     ],
+     "classes": {
+      "paladin": "The top Alliance Prot paladin farm from level 40 on.",
+      "warrior": "Possible at 60 with Whirlwind and Sweeping Strikes, slower.",
+      "mage": "Corridors are narrow, but low-level prisoners die to Arcane Explosion at 60."
+     },
+     "risks": "Stuns in the east wing; 5 entries per hour.",
+     "forever": "Consecration's 4-target cap makes reflect gear essential for whole-wing pulls."
+    },
+    "de": {
+     "how": "Paladinfarm nur für die Allianz in Sturmwind: ganze Flügel der Defias-Gefangenen ziehen, Bosswaffen, Stoff, Rezepte und Handwerkerschreiben sammeln.",
+     "steps": [
+      "Zuerst den Westflügel; der Ostflügel ist am schwersten, weil Gefangene betäuben – dafür die Angekettete Essenz des Eranikus aufheben.",
+      "Schmuckstücke bei jedem Pull rotieren; Weihe plus Vergeltungsaura erledigen das Töten.",
+      "Nach jedem zweiten Run verkaufen, nach jedem 5er-Block reparieren."
+     ],
+     "classes": {
+      "paladin": "Die Top-Schutzpaladinfarm der Allianz ab Stufe 40.",
+      "warrior": "Mit 60 mit Wirbelwind und Weitreichenden Stößen möglich, aber langsamer.",
+      "mage": "Gänge sind eng, aber niedrigstufige Gefangene sterben mit 60 an Arkaner Explosion."
+     },
+     "risks": "Betäubungen im Ostflügel; 5 Betritte pro Stunde.",
+     "forever": "Durch das 4-Ziel-Limit der Weihe ist Reflexionsausrüstung für ganze Flügel Pflicht.",
+     "levels": "40–60 (Mobs 22–30)",
+     "pack": "ganze Flügel",
+     "respawn": "Instanz-Reset",
+     "gph": "60–70 g/h bei gutem Run (Schutzpaladin, Allianz)"
+    }
+   }
+  },
+  "rune-brd": {
+   "src": [
+    "cc_solo_dungeon",
+    "cc_solo",
+    "cc_gold60",
+    "wm_farms",
+    "gamingcy_gold",
+    "mmonster_gold"
+   ],
+   "classes": {
+    "rogue": 5,
+    "druid": 4,
+    "warrior": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "55–60",
+    "pack": "pickpocket / 5 bosses",
+    "respawn": "instance reset",
+    "gph": "Rogue 45–80 g/h; Feral Druid 50–60 g/h with Enchanting (reported)",
+    "en": {
+     "how": "Two solo routes: the rogue pickpocket lap and the feral druid five-boss run. Both live from coin, junkboxes and disenchanted blues rather than AoE.",
+     "steps": [
+      "Rogue: stealth lap through the Detention Block, Ring of Law hall, Dark Iron Highway and the Grim Guzzler; Pick Pocket every humanoid (a macro helps).",
+      "Two easy boss kills add about 10 g/h; Relic Coffers in the Black Vault push the rate further.",
+      "Druid: Prowl past the packs, tank five bosses in Bear Form, self-heal between them; about 15 minutes per run.",
+      "Disenchant the blues (Enchanting) instead of vendoring."
+     ],
+     "classes": {
+      "rogue": "Subtlety with improved stealth; 45–55 g/h pickpocketing alone, up to 70–100 with coffers (reported). Star Ruby ~55 s.",
+      "druid": "Feral bear route: 50–60 g/h with Enchanting, 35–40 without.",
+      "warrior": "Trash clears drop Runecloth and Dark Iron ore at 40–50%, solo needs the quest key.",
+      "paladin": "Runecloth trash clears are possible, but no paladin route is published."
+     },
+     "risks": "Solo play needs the Shadowforge Key; 5 entries per hour.",
+     "forever": "Dec 7 hotfix: you must be present at the kill for BoP loot. Several BRD routes were nerfed on Nov 20 (warcraftmaps)."
+    },
+    "de": {
+     "how": "Zwei Solorouten: die Taschendieb-Runde des Schurken und der Fünf-Boss-Run des wilden Druiden. Beide leben von Münzen, Schließkassetten und entzauberten blauen Items statt von AoE.",
+     "steps": [
+      "Schurke: verstohlene Runde durch den Gefängnisblock, die Halle am Ring des Gesetzes, die Schwarzeisenstraße und den Grimmigen Säufer; jeden Humanoiden bestehlen (ein Makro hilft).",
+      "Zwei leichte Bosskills bringen ~10 g/h extra; Reliktkassetten im Schwarzen Gewölbe steigern die Rate weiter.",
+      "Druide: an den Packs vorbeischleichen, fünf Bosse in Bärengestalt tanken, dazwischen selbst heilen; etwa 15 Minuten pro Run.",
+      "Blaue Items entzaubern statt verkaufen."
+     ],
+     "classes": {
+      "rogue": "Täuschung mit verbesserter Verstohlenheit; 45–55 g/h nur mit Taschendiebstahl, mit Kassetten bis 70–100 (gemeldet). Sternrubin ~55 s.",
+      "druid": "Wilde Bärenroute: 50–60 g/h mit Verzauberkunst, 35–40 ohne.",
+      "warrior": "Trash-Clears bringen Runenstoff und Dunkeleisenerz zu 40–50 %, solo braucht man den Questschlüssel.",
+      "paladin": "Runenstoff-Trashclears sind möglich, aber keine Paladinroute veröffentlicht."
+     },
+     "risks": "Solo braucht den Schattenschmiedeschlüssel; 5 Betritte pro Stunde.",
+     "forever": "Hotfix 7. Dez.: Für BoP-Beute musst du beim Kill anwesend sein. Mehrere BRD-Routen wurden am 20. Nov. generft (WarcraftMaps).",
+     "pack": "Taschendiebstahl / 5 Bosse",
+     "respawn": "Instanz-Reset",
+     "gph": "Schurke 45–80 g/h; Wilder Druide 50–60 g/h mit Verzauberkunst (gemeldet)"
+    }
+   }
+  },
+  "rune-scholomance": {
+   "src": [
+    "wm_farms",
+    "gamingcy_gold"
+   ],
+   "classes": {
+    "shaman": 4,
+    "mage": 3,
+    "warlock": 3,
+    "priest": 3
+   },
+   "guide": {
+    "levels": "58–60",
+    "pack": "two rooms",
+    "respawn": "instance reset",
+    "gph": "Dark Runes, recipes (group runs)",
+    "en": {
+     "how": "Elemental Shaman solo route through the Chamber of Summoning and the hall beside it for Dark Runes; groups do full clears for the valuable recipes.",
+     "steps": [
+      "Shaman: clear only the two rooms with Dark Summoners and Necromancers, then reset.",
+      "Groups: full clear – Ras Frostwhisper, Gandling and the Spectral Researchers carry the recipe drops (Flask of Supreme Power around 1 in 9 kills on one report)."
+     ],
+     "classes": {
+      "shaman": "One of the few published Elemental shaman solo farms; rated hard.",
+      "mage": "Group AoE on the Spectral Researchers.",
+      "warlock": "Group role; curse management on the necromancers.",
+      "priest": "Group healer or Shadow; no solo route."
+     },
+     "risks": "Solo route rated hard; Dark Rune prices fell after launch.",
+     "forever": "Several dungeon solo routes were nerfed on Nov 20 (warcraftmaps); 5 entries per hour."
+    },
+    "de": {
+     "how": "Solo-Route für Elementar-Schamanen durch die Beschwörungskammer und die Halle daneben für Dunkle Runen; Gruppen machen Full Clears für die wertvollen Rezepte.",
+     "steps": [
+      "Schamane: nur die beiden Räume mit Dunklen Beschwörern und Nekromanten räumen, dann zurücksetzen.",
+      "Gruppen: Full Clear – Ras Frostraunen, Gandling und die Spektralen Forscher tragen die Rezeptdrops (Fläschchen der Obersten Macht laut einem Bericht etwa 1 von 9 Kills)."
+     ],
+     "classes": {
+      "shaman": "Eine der wenigen veröffentlichten Elementar-Solofarmen; als schwer eingestuft.",
+      "mage": "Gruppen-AoE auf die Spektralen Forscher.",
+      "warlock": "Gruppenrolle; Flüche gegen die Nekromanten.",
+      "priest": "Heiler oder Schatten in der Gruppe; keine Soloroute."
+     },
+     "risks": "Soloroute als schwer eingestuft; Dunkle Runen sind nach dem Start im Preis gefallen.",
+     "forever": "Mehrere Solo-Dungeonrouten wurden am 20. Nov. generft (WarcraftMaps); 5 Betritte pro Stunde.",
+     "pack": "zwei Räume",
+     "respawn": "Instanz-Reset",
+     "gph": "Dunkle Runen, Rezepte (Gruppenruns)"
+    }
+   }
+  },
+  "rune-stratholme": {
+   "src": [
+    "wm_farms",
+    "rb_gold",
+    "gamingcy_gold",
+    "mmonster_gold"
+   ],
+   "classes": {
+    "paladin": 4,
+    "warrior": 3,
+    "mage": 3,
+    "priest": 3
+   },
+   "guide": {
+    "levels": "58–60",
+    "pack": "one pack at a time",
+    "respawn": "instance reset",
+    "gph": "Runecloth, Righteous Orbs (group)",
+    "en": {
+     "how": "Protection paladins clear Elders' Square, Festival Lane and King's Square solo for Runecloth; groups run the Scarlet side for Righteous Orbs.",
+     "steps": [
+      "Paladin: one pack at a time with four-target Consecration, Holy Wrath and Exorcism; skip the elite-only Gauntlet.",
+      "Group: Scarlet side full clear – Archivist Galford dropped Righteous Orbs very often in one report; the undead side pays less."
+     ],
+     "classes": {
+      "paladin": "Undead side solo route; Holy Wrath and Exorcism are strong.",
+      "warrior": "Protection tank in Righteous Orb group runs.",
+      "mage": "Group AoE on Scarlet trash.",
+      "priest": "Group healer; Shackle Undead helps on the undead side."
+     },
+     "risks": "Elite-heavy; solo pulls only one pack at a time.",
+     "forever": "Stratholme routes were nerfed on Nov 20 according to warcraftmaps."
+    },
+    "de": {
+     "how": "Schutzpaladine räumen solo den Ältestenplatz, die Feststraße und den Königsplatz für Runenstoff; Gruppen laufen die scharlachrote Seite für Rechtschaffene Kugeln.",
+     "steps": [
+      "Paladin: ein Pack nach dem anderen mit Weihe (vier Ziele), Heiligem Zorn und Exorzismus; den Elite-Spießrutenlauf auslassen.",
+      "Gruppe: Full Clear der scharlachroten Seite – Archivar Galford ließ laut einem Bericht sehr oft Rechtschaffene Kugeln fallen; die Untotenseite bringt weniger."
+     ],
+     "classes": {
+      "paladin": "Soloroute auf der Untotenseite; Heiliger Zorn und Exorzismus sind stark.",
+      "warrior": "Schutztank in Gruppen für Rechtschaffene Kugeln.",
+      "mage": "Gruppen-AoE auf scharlachroten Trash.",
+      "priest": "Gruppenheiler; Untote fesseln hilft auf der Untotenseite."
+     },
+     "risks": "Viele Elites; solo nur ein Pack zur Zeit.",
+     "forever": "Stratholme-Routen wurden laut WarcraftMaps am 20. Nov. generft.",
+     "pack": "ein Pack nach dem anderen",
+     "respawn": "Instanz-Reset",
+     "gph": "Runenstoff, Rechtschaffene Kugeln (Gruppe)"
+    }
+   }
+  },
+  "mageweave-stv-skullsplitter": {
+   "src": [
+    "lep_mage",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 3,
+    "hunter": 3
+   },
+   "guide": {
+    "levels": "39–44",
+    "pack": "small packs",
+    "respawn": "normal",
+    "en": {
+     "how": "Skullsplitter trolls in the Ruins of Zul'Mamwe. First-week group XP route with humanoid cloth and coin.",
+     "steps": [
+      "Use a flat edge of the ruins; avoid stairs and uneven ground that break Blizzard.",
+      "Identify casters (Witch Doctors, Mystics) and runners first, pull the melee.",
+      "Frost Nova, Blizzard, Cone of Cold."
+     ],
+     "classes": {
+      "mage": "Good if you control the casters.",
+      "paladin": "Small groups with Consecration; Hammer of Justice on Witch Doctors.",
+      "hunter": "Single pulls with the pet; panthers nearby for Skinning."
+     },
+     "risks": "Mixed abilities, casters and runners; contested area on PvP realms.",
+     "forever": "Used as a first-week group XP route in Forever."
+    },
+    "de": {
+     "how": "Schädelspalter-Trolle in den Ruinen von Zul'Mamwe. In der ersten Woche eine Gruppen-EP-Route mit Humanoiden-Stoff und Münzen.",
+     "steps": [
+      "Eine flache Kante der Ruinen nutzen; Treppen und unebenen Boden meiden, die Blizzard stören.",
+      "Zuerst Zauberer (Hexendoktoren, Mystiker) und Flüchtende erkennen, die Nahkämpfer ziehen.",
+      "Frostnova, Blizzard, Kältekegel."
+     ],
+     "classes": {
+      "mage": "Gut, wenn du die Zauberer kontrollierst.",
+      "paladin": "Kleine Gruppen mit Weihe; Hammer der Gerechtigkeit auf Hexendoktoren.",
+      "hunter": "Einzelpulls mit Begleiter; Panther in der Nähe zum Kürschnern."
+     },
+     "risks": "Gemischte Fähigkeiten, Zauberer und Flüchtende; auf PvP-Realms umkämpft.",
+     "forever": "In Forever in der ersten Woche als Gruppen-EP-Route genutzt.",
+     "pack": "kleine Packs"
+    }
+   }
+  },
+  "mat-ungoro-stone-guardian": {
+   "src": [
+    "gamingcy_gold",
+    "cc_gold60"
+   ],
+   "classes": {
+    "hunter": 5,
+    "warlock": 4,
+    "mage": 3,
+    "druid": 2
+   },
+   "guide": {
+    "levels": "60",
+    "pack": "single elites on a patrol",
+    "respawn": "patrol route",
+    "gph": "Guardian Stones (~1 g vendor), Essence of Earth",
+    "en": {
+     "how": "Seven elite Stone Guardians patrol the Un'Goro river. Follow the route and kill each one on the way: Guardian Stones vendor for about 1 g, plus Essence of Earth, Solid Stone and Deeprock Salt.",
+     "steps": [
+      "Start at 30, 21 and follow the river via 53, 37 and 71, 39 to 76, 54.",
+      "Hunter: kite with Concussive Shot, pet tanks. Warlock: DoTs and Fear or Voidwalker tank.",
+      "Loop back when you reach the end – the first ones will have respawned."
+     ],
+     "classes": {
+      "hunter": "Easiest class for elites that only melee.",
+      "warlock": "Recommended by gamingcy along with hunters.",
+      "mage": "Frostbolt kiting works, but slower.",
+      "druid": "Bear plus self-heal is possible, slow."
+     },
+     "risks": "Elites; other players follow the same route.",
+     "forever": "Listed in two Forever gold guides as a no-competition-needed earth farm."
+    },
+    "de": {
+     "how": "Sieben elitäre Steinwächter patrouillieren am Fluss in Un'Goro. Der Route folgen und jeden unterwegs töten: Wächtersteine bringen beim Händler etwa 1 g, dazu Essenz der Erde, Massiver Stein und Tiefensteinsalz.",
+     "steps": [
+      "Bei 30, 21 starten und dem Fluss über 53, 37 und 71, 39 bis 76, 54 folgen.",
+      "Jäger: mit Erschütternder Schuss kiten, der Begleiter tankt. Hexenmeister: DoTs und Furcht oder Leerwandler als Tank.",
+      "Am Ende umkehren – die ersten sind dann wieder da."
+     ],
+     "classes": {
+      "hunter": "Einfachste Klasse gegen Elites, die nur zuschlagen.",
+      "warlock": "Von Gamingcy zusammen mit Jägern empfohlen.",
+      "mage": "Frostblitz-Kiten geht, aber langsamer.",
+      "druid": "Bär mit Selbstheilung möglich, langsam."
+     },
+     "risks": "Elites; andere Spieler laufen dieselbe Route.",
+     "forever": "In zwei Forever-Goldguides als Erd-Farm gelistet.",
+     "pack": "einzelne Elites auf Patrouille",
+     "respawn": "Patrouillenroute",
+     "gph": "Wächtersteine (~1 g beim Händler), Essenz der Erde"
+    }
+   }
+  },
+  "leather-ungoro-devilsaur": {
+   "src": [
+    "cc_gold60",
+    "gamingcy_gold",
+    "mmonster_gold"
+   ],
+   "classes": {
+    "hunter": 5,
+    "warlock": 4,
+    "druid": 3,
+    "rogue": 3
+   },
+   "guide": {
+    "levels": "55–60",
+    "pack": "single elite",
+    "respawn": "roaming",
+    "gph": "24–40 g/h when the spot is free (reported)",
+    "en": {
+     "how": "Elite Devilsaurs roam the crater paths (around 50–56, 60–74). Devilsaur Leather is a level-55+ crafting staple, so whoever can solo them and skin them earns well.",
+     "steps": [
+      "Find a Devilsaur on the crater path and check for other farmers first.",
+      "Hunter: Concussive Shot and kite, pet tanks; Feign Death if it goes wrong. Warlock: Fear plus DoTs.",
+      "Skin (about 270 Skinning needed) and move on."
+     ],
+     "classes": {
+      "hunter": "The classic Devilsaur farmer.",
+      "warlock": "Fear-kite with DoTs.",
+      "druid": "Feral kiting is possible, slower.",
+      "rogue": "Mentioned by MMonster; needs strong gear and cooldowns."
+     },
+     "risks": "Elite, dangerous; heavy competition; PvP on PvP realms.",
+     "forever": "Only worth it when the spot is free (Conquest Capped)."
+    },
+    "de": {
+     "how": "Elitäre Teufelssaurier streifen über die Kraterpfade (etwa 50–56, 60–74). Teufelssaurierleder ist ein Handwerks-Grundstoff ab 55 – wer sie solo legen und kürschnern kann, verdient gut.",
+     "steps": [
+      "Einen Teufelssaurier auf dem Kraterpfad suchen und zuerst nach anderen Farmern schauen.",
+      "Jäger: Erschütternder Schuss und kiten, der Begleiter tankt; bei Problemen Totstellen. Hexenmeister: Furcht plus DoTs.",
+      "Kürschnern (etwa 270 Kürschnerei nötig) und weiter."
+     ],
+     "classes": {
+      "hunter": "Der klassische Teufelssaurier-Farmer.",
+      "warlock": "Furcht-Kiten mit DoTs.",
+      "druid": "Wildes Kiten möglich, langsamer.",
+      "rogue": "Von MMonster genannt; braucht starke Ausrüstung und Cooldowns."
+     },
+     "risks": "Elite, gefährlich; viel Konkurrenz; PvP auf PvP-Realms.",
+     "forever": "Lohnt sich nur, wenn der Spot frei ist (Conquest Capped).",
+     "pack": "einzelner Elite",
+     "respawn": "wandernd",
+     "gph": "24–40 g/h, wenn der Spot frei ist (gemeldet)"
+    }
+   }
+  },
+  "rune-azshara-legashi": {
+   "src": [
+    "gamingcy_gold"
+   ],
+   "classes": {
+    "mage": 4,
+    "warlock": 4,
+    "paladin": 3,
+    "rogue": 3
+   },
+   "guide": {
+    "levels": "51–55",
+    "pack": "2–4",
+    "respawn": "normal",
+    "gph": "Felcloth + Runecloth",
+    "en": {
+     "how": "Legashi satyrs at the Legash Encampment (around 51, 19) and the camp east of it (around 65, 21). Felcloth without needing a profession, and Azshara is less crowded than Felwood.",
+     "steps": [
+      "Clear the camp edges; kill Hellcallers first.",
+      "Mage: small Blizzard pulls of 3–4. Others: single pulls, moving between the two camps."
+     ],
+     "classes": {
+      "mage": "Small AoE pulls.",
+      "warlock": "Satyrs are humanoid – Fear and DoTs work; Felcloth for your own tailoring.",
+      "paladin": "Consecration on 2–3.",
+      "rogue": "Pick Pocket plus Felcloth."
+     },
+     "risks": "Hellcallers cast; rogues stealth around the camp.",
+     "forever": "Gamingcy calls Azshara the quieter Felcloth alternative."
+    },
+    "de": {
+     "how": "Legashi-Satyrn im Legashlager (etwa 51, 19) und im Lager östlich davon (etwa 65, 21). Teufelsstoff ohne Beruf, und Azshara ist ruhiger als der Teufelswald.",
+     "steps": [
+      "Lagerränder räumen; Höllenrufer zuerst töten.",
+      "Magier: kleine Blizzard-Pulls mit 3–4. Andere: Einzelpulls im Wechsel zwischen beiden Lagern."
+     ],
+     "classes": {
+      "mage": "Kleine AoE-Pulls.",
+      "warlock": "Satyrn sind Humanoide – Furcht und DoTs wirken; Teufelsstoff für die eigene Schneiderei.",
+      "paladin": "Weihe auf 2–3.",
+      "rogue": "Taschendiebstahl plus Teufelsstoff."
+     },
+     "risks": "Höllenrufer zaubern; Schurken schleichen ums Lager.",
+     "forever": "Gamingcy nennt Azshara die ruhigere Teufelsstoff-Alternative.",
+     "gph": "Teufelsstoff + Runenstoff"
+    }
+   }
+  },
+  "mageweave-tanaris-dunemaul": {
+   "src": [
+    "gamingcy_gold"
+   ],
+   "classes": {
+    "mage": 4,
+    "warrior": 3,
+    "paladin": 3,
+    "warlock": 3
+   },
+   "guide": {
+    "levels": "45–50",
+    "pack": "2–4",
+    "respawn": "normal",
+    "gph": "Mageweave",
+    "en": {
+     "how": "Dunemaul ogres at the Dunemaul Compound (around 40, 55) and the Eastmoon and Southmoon ruins (47, 66 / 41, 73). Ogres drop Mageweave often.",
+     "steps": [
+      "Pull brutes and enforcers; kill warlocks and ogre mages first.",
+      "Loop the three ruins so each has respawned when you return."
+     ],
+     "classes": {
+      "mage": "Ogres hit hard but are slow – small Blizzard pulls.",
+      "warrior": "Good single-target grind with good cloth.",
+      "paladin": "Consecration on 2–3.",
+      "warlock": "Fear and DoTs."
+     },
+     "risks": "Ogres hit very hard at range of level.",
+     "forever": "Listed by Gamingcy as a Mageweave farm."
+    },
+    "de": {
+     "how": "Dünenwalker-Oger im Dünenwalkergelände (etwa 40, 55) und in den Ruinen von Ostmond und Südmond (47, 66 / 41, 73). Oger lassen oft Magiestoff fallen.",
+     "steps": [
+      "Schläger und Vollstrecker ziehen; Hexenmeister und Ogermagier zuerst töten.",
+      "Die drei Ruinen im Kreis ablaufen, damit beim Zurückkommen alles respawnt ist."
+     ],
+     "classes": {
+      "mage": "Oger schlagen hart, sind aber langsam – kleine Blizzard-Pulls.",
+      "warrior": "Gutes Einzelziel-Grinden mit gutem Stoff.",
+      "paladin": "Weihe auf 2–3.",
+      "warlock": "Furcht und DoTs."
+     },
+     "risks": "Oger schlagen auf Augenhöhe sehr hart zu.",
+     "forever": "Von Gamingcy als Magiestoff-Farm gelistet.",
+     "gph": "Magiestoff"
+    }
+   }
+  },
+  "mat-epl-water": {
+   "src": [
+    "cc_gold60"
+   ],
+   "classes": {
+    "mage": 4,
+    "hunter": 4,
+    "warlock": 3,
+    "warrior": 2
+   },
+   "guide": {
+    "levels": "56–60",
+    "pack": "1–3",
+    "respawn": "normal",
+    "gph": "25–60 g/h depending on Essence of Water price (reported)",
+    "en": {
+     "how": "Water elementals in Eastern Plaguelands for Essence of Water.",
+     "steps": [
+      "Pull elementals singly or in pairs; Frost is weak against water elementals, use Fire or Arcane.",
+      "Check the auction price first – the rate swings with the essence price."
+     ],
+     "classes": {
+      "mage": "Switch to Fire spells; Frost is resisted.",
+      "hunter": "Easy single pulls with the pet.",
+      "warlock": "Shadow damage and Drain Life sustain.",
+      "warrior": "Fine single-target."
+     },
+     "risks": "Price-dependent; others farm the same lakes.",
+     "forever": "Conquest Capped lists 25–60 g/h depending on prices."
+    },
+    "de": {
+     "how": "Wasserelementare in den Östlichen Pestländern für Essenz des Wassers.",
+     "steps": [
+      "Elementare einzeln oder zu zweit ziehen; Frost ist gegen Wasserelementare schwach, Feuer oder Arkan nutzen.",
+      "Zuerst den Auktionspreis prüfen – die Rate schwankt mit dem Essenzpreis."
+     ],
+     "classes": {
+      "mage": "Auf Feuerzauber wechseln; Frost wird widerstanden.",
+      "hunter": "Einfache Einzelpulls mit Begleiter.",
+      "warlock": "Schattenschaden und Blutsauger zum Durchhalten.",
+      "warrior": "Gut im Einzelziel."
+     },
+     "risks": "Preisabhängig; andere farmen dieselben Seen.",
+     "forever": "Conquest Capped nennt 25–60 g/h je nach Preis.",
+     "gph": "25–60 g/h je nach Preis der Essenz des Wassers (gemeldet)"
+    }
+   }
+  },
+  "mat-ungoro-fire": {
+   "src": [
+    "gamingcy_gold",
+    "bm_gold"
+   ],
+   "classes": {
+    "mage": 3,
+    "hunter": 4,
+    "warlock": 4,
+    "priest": 3
+   },
+   "guide": {
+    "levels": "48–55",
+    "pack": "1–3",
+    "respawn": "normal",
+    "gph": "Elemental Fire, Heart of Fire",
+    "en": {
+     "how": "Scorching Elementals and Living Blazes around Fire Plume Ridge (around 49, 50) for Elemental Fire and Heart of Fire.",
+     "steps": [
+      "Pull singly or in pairs around the volcano base.",
+      "Mages: Frost only – Fire spells are resisted."
+     ],
+     "classes": {
+      "mage": "Frost works, Fire does not.",
+      "hunter": "Easy pet pulls.",
+      "warlock": "Shadow damage, no fire immunities to worry about.",
+      "priest": "Shadow single-target."
+     },
+     "risks": "Crowded; some elementals only spawn during the Elemental Invasion event.",
+     "forever": "Gamingcy calls elemental essences the best mid-level essence farm."
+    },
+    "de": {
+     "how": "Sengende Elementare und Lebende Flammen am Feuerfedergrat (etwa 49, 50) für Elementarfeuer und Herz des Feuers.",
+     "steps": [
+      "Am Fuß des Vulkans einzeln oder zu zweit ziehen.",
+      "Magier: nur Frost – Feuerzauber werden widerstanden."
+     ],
+     "classes": {
+      "mage": "Frost geht, Feuer nicht.",
+      "hunter": "Einfache Pulls mit Begleiter.",
+      "warlock": "Schattenschaden, keine Feuer-Immunitäten.",
+      "priest": "Schatten im Einzelziel."
+     },
+     "risks": "Voll; manche Elementare spawnen nur während des Elementar-Invasions-Events.",
+     "forever": "Gamingcy nennt Elementar-Essenzen die beste Essenzfarm im mittleren Level.",
+     "gph": "Elementarfeuer, Herz des Feuers"
+    }
+   }
+  },
+  "aoe-zf-graveyard": {
+   "src": [
+    "mmonster_gold",
+    "bm_gold"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 4,
+    "warrior": 3
+   },
+   "guide": {
+    "levels": "50–60",
+    "pack": "graveyard waves",
+    "respawn": "instance reset",
+    "gph": "up to ~60 g/h (reported), ~85 g/h for a warrior route (video)",
+    "en": {
+     "how": "The Zul'Farrak graveyard zombies come in waves – a classic AoE farm. Warriors also run a melee route through the dungeon.",
+     "steps": [
+      "Pull the graveyard in waves and keep them stacked.",
+      "Mage: Frost Nova, Blizzard, Cone of Cold – but the slows are weaker in Forever, so start smaller.",
+      "Paladin: Consecration and reflect gear; undead take Exorcism."
+     ],
+     "classes": {
+      "mage": "Worked at launch; Blizzard slow changes made it harder.",
+      "paladin": "Zombies are undead – Consecration plus Exorcism.",
+      "warrior": "A Dec 7 video showed ~85 g/h with a 25-minute melee route."
+     },
+     "risks": "Needs strong AoE; no tested Forever mage route according to Conquest Capped.",
+     "forever": "Blizzard weakened the slows mages relied on here (MMonster)."
+    },
+    "de": {
+     "how": "Die Zombies auf dem Friedhof von Zul'Farrak kommen in Wellen – eine klassische AoE-Farm. Krieger laufen außerdem eine Nahkampfroute durch die Instanz.",
+     "steps": [
+      "Den Friedhof in Wellen ziehen und gestapelt halten.",
+      "Magier: Frostnova, Blizzard, Kältekegel – die Verlangsamungen sind in Forever schwächer, also kleiner anfangen.",
+      "Paladin: Weihe und Reflexionsausrüstung; Untote nehmen Exorzismus."
+     ],
+     "classes": {
+      "mage": "Lief zum Start; die Blizzard-Änderungen machen es schwerer.",
+      "paladin": "Zombies sind Untote – Weihe plus Exorzismus.",
+      "warrior": "Ein Video vom 7. Dez. zeigte ~85 g/h mit einer 25-Minuten-Nahkampfroute."
+     },
+     "risks": "Braucht starkes AoE; laut Conquest Capped keine getestete Forever-Magierroute.",
+     "forever": "Blizzard hat die Verlangsamungen abgeschwächt, auf die sich Magier hier verlassen haben (MMonster).",
+     "pack": "Friedhofswellen",
+     "respawn": "Instanz-Reset",
+     "gph": "bis ~60 g/h (gemeldet), ~85 g/h Krieger-Route (Video)"
+    }
+   }
+  },
+  "rune-dire-maul": {
+   "src": [
+    "cc_solo_dungeon",
+    "cc_gold60",
+    "rb_gold",
+    "wm_farms",
+    "mmonster_gold",
+    "bm_gold"
+   ],
+   "classes": {
+    "priest": 5,
+    "warlock": 4,
+    "mage": 4,
+    "rogue": 3,
+    "druid": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "58–60",
+    "pack": "bosses / satyr packs",
+    "respawn": "instance reset",
+    "gph": "Shadow Priest 60–90 g/h (reported)",
+    "en": {
+     "how": "Dire Maul East solo runs: Shadow priests kite the three bosses and use book spawns; warlocks enslave Wildspawn Hellcallers; rogues and druids stealth for herbs and the chest.",
+     "steps": [
+      "Shadow Priest: boss kites through Alzzin's wing plus book spawns; 15–20 min per run.",
+      "Warlock: Subjugate Demon on a Wildspawn Hellcaller, DoTs on Hydrospawn and Zevrim (jump route).",
+      "Rogue/Druid: stealth through the wing, take only herbs, Ghost Mushrooms and the chest.",
+      "Satyrs drop Felcloth – keep it, it sells well."
+     ],
+     "classes": {
+      "priest": "Best Shadow priest farm at 60 per Conquest Capped (60–90 g/h).",
+      "warlock": "Affliction jump route, rated hard.",
+      "mage": "Lasher packs (see Whip Lashers) or satyr pulls.",
+      "rogue": "Herb and chest stealth run without bosses.",
+      "druid": "Stealth herb run or Bear Swipe on lashers.",
+      "paladin": "Bubble-assisted lasher pulls."
+     },
+     "risks": "East and North reportedly share the 5-per-hour limit.",
+     "forever": "Several DME routes were nerfed Nov 20 (warcraftmaps); one creator reports over 3,000 gold total from DME sessions."
+    },
+    "de": {
+     "how": "Solo-Runs in Düsterbruch Ost: Schattenpriester kiten die drei Bosse und nutzen Buch-Spawns; Hexenmeister unterwerfen Wildbrut-Höllenrufer; Schurken und Druiden schleichen für Kräuter und die Truhe.",
+     "steps": [
+      "Schattenpriester: Boss-Kites durch Alzzins Flügel plus Buch-Spawns; 15–20 Min. pro Run.",
+      "Hexenmeister: Dämonensklave auf einen Wildbrut-Höllenrufer, DoTs auf Hydrobrut und Zevrim (Sprungroute).",
+      "Schurke/Druide: durch den Flügel schleichen, nur Kräuter, Geisterpilze und die Truhe mitnehmen.",
+      "Satyrn lassen Teufelsstoff fallen – behalten, verkauft sich gut."
+     ],
+     "classes": {
+      "priest": "Laut Conquest Capped die beste Schattenpriester-Farm mit 60 (60–90 g/h).",
+      "warlock": "Gebrechen-Sprungroute, als schwer eingestuft.",
+      "mage": "Peitscherpacks (siehe Peitscher) oder Satyr-Pulls.",
+      "rogue": "Kräuter- und Truhen-Schleichrun ohne Bosse.",
+      "druid": "Schleich-Kräuterrun oder Bären-Prankenhieb auf Peitscher.",
+      "paladin": "Peitscherpulls mit Blasen-Unterstützung."
+     },
+     "risks": "Ost und Nord teilen sich laut Spielern das 5-pro-Stunde-Limit.",
+     "forever": "Mehrere DME-Routen wurden am 20. Nov. generft (WarcraftMaps); ein Creator meldet insgesamt über 3.000 Gold aus DME-Sessions.",
+     "pack": "Bosse / Satyrpacks",
+     "respawn": "Instanz-Reset",
+     "gph": "Schattenpriester 60–90 g/h (gemeldet)"
+    }
+   }
+  },
+  "linen-durotar-burning-blade": {
+   "src": [
+    "timesaver_hyper"
+   ],
+   "classes": {
+    "mage": 3,
+    "warrior": 3,
+    "warlock": 3
+   },
+   "guide": {
+    "levels": "9–12",
+    "pack": "2–3",
+    "respawn": "very fast (player reports)",
+    "gph": "Linen ~41% of kills",
+    "en": {
+     "how": "Burning Blade cultists at Skull Rock – one of the most named hyperspawn camps in Forever player reports, good for XP and Linen before 12.",
+     "steps": [
+      "Stand at the cave entrance and pull the camp continuously; groups report mobs respawn almost instantly.",
+      "At this level AoE is limited – Arcane Explosion at 14, Thunder Clap for warriors; otherwise fast single kills."
+     ],
+     "classes": {
+      "mage": "Arcane Explosion from 14 makes the cave a mini-AoE spot.",
+      "warrior": "Thunder Clap on 2–3.",
+      "warlock": "Imp plus DoTs."
+     },
+     "risks": "Crowded; respawn can trap you in the cave.",
+     "forever": "Reported as fast on Reddit; not confirmed by Blizzard. Blizzard plans to bring launch respawns back to normal later."
+    },
+    "de": {
+     "how": "Kultisten der Brennenden Klinge am Totenkopffels – einer der am häufigsten genannten Hyperspawn-Lager in Forever-Spielerberichten, gut für EP und Leinen vor Stufe 12.",
+     "steps": [
+      "Am Höhleneingang stehen und das Lager durchgehend ziehen; Gruppen berichten von fast sofortigem Respawn.",
+      "AoE ist auf diesem Level begrenzt – Arkane Explosion mit 14, Donnerknall für Krieger; sonst schnelle Einzelkills."
+     ],
+     "classes": {
+      "mage": "Arkane Explosion ab 14 macht die Höhle zum Mini-AoE-Spot.",
+      "warrior": "Donnerknall auf 2–3.",
+      "warlock": "Wichtel plus DoTs."
+     },
+     "risks": "Voll; Respawns können dich in der Höhle einschließen.",
+     "forever": "Auf Reddit als schnell gemeldet, nicht von Blizzard bestätigt. Blizzard will die Start-Respawns später normalisieren.",
+     "respawn": "sehr schnell (Spielerberichte)",
+     "gph": "Leinen bei ~41 % der Kills"
+    }
+   }
+  },
+  "wool-westfall-riverpaw": {
+   "src": [
+    "timesaver_hyper",
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 3,
+    "warrior": 3,
+    "paladin": 3,
+    "hunter": 3
+   },
+   "guide": {
+    "levels": "13–20",
+    "pack": "2–4",
+    "respawn": "fast (player reports)",
+    "gph": "Linen, Wool",
+    "en": {
+     "how": "Riverpaw gnoll camps in Westfall: Mongrels on the west coast, Brutes further south (around 60, 72). Solo-friendly hyperspawn reports.",
+     "steps": [
+      "Pull the gnolls without their Mystics and Herbalists.",
+      "Mage at 16+: Frost Nova plus Arcane Explosion on 3–4; Flamestrike at 16 helps."
+     ],
+     "classes": {
+      "mage": "First AoE pulls before Blizzard.",
+      "warrior": "Thunder Clap camps.",
+      "paladin": "Seal of Righteousness and Retribution Aura; Consecration only at 20.",
+      "hunter": "Pet plus Multi-Shot on pairs."
+     },
+     "risks": "Casters; overpulling at low level is deadly.",
+     "forever": "Listed as reported-fast respawn; pending on the AoE lists."
+    },
+    "de": {
+     "how": "Flusspfoten-Gnolllager in Westfall: Bastarde an der Westküste, Schläger weiter südlich (etwa 60, 72). Solo-freundlich laut Hyperspawn-Berichten.",
+     "steps": [
+      "Die Gnolle ohne ihre Mystiker und Kräutersammler ziehen.",
+      "Magier ab 16: Frostnova plus Arkane Explosion auf 3–4; Flammenstoß mit 16 hilft."
+     ],
+     "classes": {
+      "mage": "Erste AoE-Pulls vor Blizzard.",
+      "warrior": "Lager mit Donnerknall.",
+      "paladin": "Siegel der Rechtschaffenheit und Vergeltungsaura; Weihe erst mit 20.",
+      "hunter": "Begleiter plus Mehrfachschuss auf Paare."
+     },
+     "risks": "Zauberer; Überpullen auf niedrigem Level ist tödlich.",
+     "forever": "Als schnell respawnend gemeldet; auf den AoE-Listen „ausstehend“.",
+     "respawn": "schnell (Spielerberichte)",
+     "gph": "Leinen, Wolle"
+    }
+   }
+  },
+  "wool-wetlands-dragonmaw": {
+   "src": [
+    "timesaver_hyper"
+   ],
+   "classes": {
+    "mage": 3,
+    "warrior": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "26–29",
+    "pack": "2–3",
+    "respawn": "faster (beta note)",
+    "gph": "Silk ~39% of kills",
+    "en": {
+     "how": "Dragonmaw orc camps in the Wetlands. Silk Cloth and steady XP; a beta note said respawns were sped up.",
+     "steps": [
+      "Clear camp by camp; Dragonmaw Shadowcasters first.",
+      "Mage: small Blizzard pulls on the melee orcs."
+     ],
+     "classes": {
+      "mage": "Small pulls.",
+      "warrior": "Good single-target grind with Silk.",
+      "paladin": "Consecration on 2–3."
+     },
+     "risks": "Casters and patrols.",
+     "forever": "Beta note (Oct 15): faster respawns; no live report yet."
+    },
+    "de": {
+     "how": "Drachenmal-Orclager im Sumpfland. Seidenstoff und stetige EP; laut einer Beta-Notiz wurden die Respawns beschleunigt.",
+     "steps": [
+      "Lager für Lager räumen; Drachenmal-Schattenzauberer zuerst.",
+      "Magier: kleine Blizzard-Pulls auf die Nahkampf-Orcs."
+     ],
+     "classes": {
+      "mage": "Kleine Pulls.",
+      "warrior": "Gutes Einzelziel-Grinden mit Seide.",
+      "paladin": "Weihe auf 2–3."
+     },
+     "risks": "Zauberer und Patrouillen.",
+     "forever": "Beta-Notiz (15. Okt.): schnellere Respawns; noch kein Live-Bericht.",
+     "respawn": "schneller (Beta-Notiz)",
+     "gph": "Seide bei ~39 % der Kills"
+    }
+   }
+  },
+  "rune-felwood-deadwood-north": {
+   "src": [
+    "timesaver_hyper"
+   ],
+   "classes": {
+    "mage": 4,
+    "paladin": 4,
+    "warrior": 3
+   },
+   "guide": {
+    "levels": "48–55",
+    "pack": "3–5",
+    "respawn": "normal",
+    "gph": "Mageweave ~59% (stacks of 1–3), Runecloth",
+    "en": {
+     "how": "Deadwood furbolg camps in northern Felwood. Very high cloth drop rate; also the Timbermaw reputation farm.",
+     "steps": [
+      "Pull warriors and gardeners; kill shamans first.",
+      "Rotate camps; turn in Deadwood headdress feathers for Timbermaw rep."
+     ],
+     "classes": {
+      "mage": "Small Blizzard pulls with lots of cloth.",
+      "paladin": "Consecration on 3; furbolgs melee.",
+      "warrior": "Good single-target cloth grind."
+     },
+     "risks": "Shamans heal; Den Watchers are tougher.",
+     "forever": "Normal respawn rates expected; drop data Classic-derived."
+    },
+    "de": {
+     "how": "Totenwald-Furbolglager im nördlichen Teufelswald. Sehr hohe Stoffrate; außerdem die Holzschlundfeste-Rufschiene.",
+     "steps": [
+      "Krieger und Gärtner ziehen; Schamanen zuerst töten.",
+      "Lager wechseln; Totenwald-Kopfschmuckfedern für Holzschlund-Ruf abgeben."
+     ],
+     "classes": {
+      "mage": "Kleine Blizzard-Pulls mit viel Stoff.",
+      "paladin": "Weihe auf 3; Furbolgs schlagen nur.",
+      "warrior": "Gutes Einzelziel-Stofffarmen."
+     },
+     "risks": "Schamanen heilen; Höhlenwächter sind zäher.",
+     "forever": "Normale Respawns erwartet; Dropdaten aus Classic.",
+     "gph": "Magiestoff ~59 % (1–3 pro Drop), Runenstoff"
+    }
+   }
+  },
+  "mageweave-badlands-dustbelcher": {
+   "src": [
+    "timesaver_hyper"
+   ],
+   "classes": {
+    "mage": 4,
+    "warrior": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "39–45",
+    "pack": "3–4",
+    "respawn": "faster in Dustbelch Grotto",
+    "gph": "Mageweave ~44% + Silk",
+    "en": {
+     "how": "Dustbelcher ogres in Dustbelch Grotto and the surrounding camps. A beta note said the grotto respawns faster than the smaller camps.",
+     "steps": [
+      "Farm the grotto entrance; ogre mages and shamans first.",
+      "Mage: Blizzard on 3–4 brutes – ogres are slow."
+     ],
+     "classes": {
+      "mage": "Good cloth with slow mobs.",
+      "warrior": "Single-target with high cloth rate.",
+      "paladin": "Consecration on 2–3."
+     },
+     "risks": "Crowded.",
+     "forever": "Beta note: Dustbelch Grotto respawns faster; smaller camps do not."
+    },
+    "de": {
+     "how": "Staubspeier-Oger in der Staubspeiergrotte und den umliegenden Lagern. Laut Beta-Notiz respawnt die Grotte schneller als die kleineren Lager.",
+     "steps": [
+      "Am Grotteneingang farmen; Ogermagier und Schamanen zuerst.",
+      "Magier: Blizzard auf 3–4 Schläger – Oger sind langsam."
+     ],
+     "classes": {
+      "mage": "Guter Stoff mit langsamen Mobs.",
+      "warrior": "Einzelziel mit hoher Stoffrate.",
+      "paladin": "Weihe auf 2–3."
+     },
+     "risks": "Voll.",
+     "forever": "Beta-Notiz: Die Staubspeiergrotte respawnt schneller, die kleineren Lager nicht.",
+     "respawn": "schneller in der Staubspeiergrotte",
+     "gph": "Magiestoff ~44 % + Seide"
+    }
+   }
+  },
+  "aoe-darkshore-blackwood": {
+   "src": [
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 3,
+    "druid": 3,
+    "warrior": 3
+   },
+   "guide": {
+    "levels": "15–20",
+    "pack": "2–4",
+    "respawn": "normal",
+    "en": {
+     "how": "Blackwood furbolgs around 40, 55 in Darkshore – an early Alliance pull spot with lots of linen.",
+     "steps": [
+      "Pull pathfinders and warriors, leave shamans for single pulls.",
+      "Mage: Frost Nova plus Arcane Explosion at 14+."
+     ],
+     "classes": {
+      "mage": "Pre-Blizzard AoE practice.",
+      "druid": "Night elf druids level well here; Bear Form plus Demoralizing Roar.",
+      "warrior": "Thunder Clap groups."
+     },
+     "risks": "Shamans heal.",
+     "forever": "Community-tested in Forever (sheephappens)."
+    },
+    "de": {
+     "how": "Schwarzholz-Furbolgs um 40, 55 an der Dunkelküste – ein früher Allianz-Pullspot mit viel Leinen.",
+     "steps": [
+      "Pfadfinder und Krieger ziehen, Schamanen einzeln.",
+      "Magier: Frostnova plus Arkane Explosion ab 14."
+     ],
+     "classes": {
+      "mage": "AoE-Übung vor Blizzard.",
+      "druid": "Nachtelfen-Druiden leveln hier gut; Bärengestalt plus Demoralisierendes Gebrüll.",
+      "warrior": "Gruppen mit Donnerknall."
+     },
+     "risks": "Schamanen heilen.",
+     "forever": "In Forever von der Community getestet (Sheep Happens)."
+    }
+   }
+  },
+  "aoe-westfall-defias": {
+   "src": [
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 3,
+    "warrior": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "14–20",
+    "pack": "2–4",
+    "respawn": "normal",
+    "en": {
+     "how": "Defias camps in Westfall – linen, coin and quest items; the first Alliance AoE practice.",
+     "steps": [
+      "Pull melee Defias in the open; Renegade Mages are dangerous.",
+      "Mage: Frost Nova and Arcane Explosion; Flamestrike from 16."
+     ],
+     "classes": {
+      "mage": "Low-level AoE practice.",
+      "warrior": "Thunder Clap on small camps.",
+      "paladin": "Retribution Aura and Seal of Righteousness."
+     },
+     "risks": "Renegade Mages and Pathstalkers.",
+     "forever": "Community label in Forever (sheephappens)."
+    },
+    "de": {
+     "how": "Defiaslager in Westfall – Leinen, Münzen und Questitems; die erste AoE-Übung der Allianz.",
+     "steps": [
+      "Nahkampf-Defias im Freien ziehen; Abtrünnige Magier sind gefährlich.",
+      "Magier: Frostnova und Arkane Explosion; Flammenstoß ab 16."
+     ],
+     "classes": {
+      "mage": "AoE-Übung auf niedrigem Level.",
+      "warrior": "Donnerknall auf kleine Lager.",
+      "paladin": "Vergeltungsaura und Siegel der Rechtschaffenheit."
+     },
+     "risks": "Abtrünnige Magier und Pfadpirscher.",
+     "forever": "In Forever als Community-Spot geführt (Sheep Happens)."
+    }
+   }
+  },
+  "aoe-barrens-lions-plainstriders": {
+   "src": [
+    "sheep_aoe"
+   ],
+   "classes": {
+    "hunter": 3,
+    "mage": 3,
+    "druid": 3
+   },
+   "guide": {
+    "levels": "10–20",
+    "pack": "2–3",
+    "respawn": "normal",
+    "en": {
+     "how": "Savannah lions and plainstriders around 53, 30 in the Barrens – beasts for skinning while leveling.",
+     "steps": [
+      "Pull beasts in pairs; skin everything.",
+      "Mage at 14+: Frost Nova plus Arcane Explosion."
+     ],
+     "classes": {
+      "hunter": "Pet plus Skinning, classic early leveling.",
+      "mage": "Small AoE practice.",
+      "druid": "Cat Form plus Skinning."
+     },
+     "risks": "Patriarchs hit hard for the level.",
+     "forever": "Community label in Forever (sheephappens)."
+    },
+    "de": {
+     "how": "Savannenlöwen und Ebenenschreiter um 53, 30 im Brachland – Bestien zum Kürschnern beim Leveln.",
+     "steps": [
+      "Bestien paarweise ziehen; alles kürschnern.",
+      "Magier ab 14: Frostnova plus Arkane Explosion."
+     ],
+     "classes": {
+      "hunter": "Begleiter plus Kürschnerei, klassisches frühes Leveln.",
+      "mage": "Kleine AoE-Übung.",
+      "druid": "Katzengestalt plus Kürschnerei."
+     },
+     "risks": "Patriarchen schlagen für ihr Level hart zu.",
+     "forever": "In Forever als Community-Spot geführt (Sheep Happens)."
+    }
+   }
+  },
+  "linen-barrens-venture": {
+   "src": [
+    "sheep_aoe"
+   ],
+   "classes": {
+    "mage": 3,
+    "warrior": 3,
+    "warlock": 2
+   },
+   "guide": {
+    "levels": "16–19",
+    "pack": "2–4",
+    "respawn": "normal",
+    "en": {
+     "how": "Venture Co. workers outside Boulder Lode Mine – Horde AoE practice before 20.",
+     "steps": [
+      "Stay outside the mine and pull the workers around the entrance.",
+      "Mage: Frost Nova plus Flamestrike and Arcane Explosion."
+     ],
+     "classes": {
+      "mage": "Good pre-Blizzard pulls.",
+      "warrior": "Thunder Clap groups.",
+      "warlock": "DoTs and Voidwalker."
+     },
+     "risks": "Inside the mine there is no room to kite.",
+     "forever": "Pending in Forever (Classic-sourced)."
+    },
+    "de": {
+     "how": "Arbeiter der Venture Co. vor der Felsbrocken-Mine – AoE-Übung der Horde vor 20.",
+     "steps": [
+      "Außerhalb der Mine bleiben und die Arbeiter am Eingang ziehen.",
+      "Magier: Frostnova plus Flammenstoß und Arkane Explosion."
+     ],
+     "classes": {
+      "mage": "Gute Pulls vor Blizzard.",
+      "warrior": "Gruppen mit Donnerknall.",
+      "warlock": "DoTs und Leerwandler."
+     },
+     "risks": "In der Mine ist kein Platz zum Kiten.",
+     "forever": "In Forever „ausstehend“ (aus Classic)."
+    }
+   }
+  }
+ },
+ "spots": [
+  {
+   "id": "aoe-alterac-syndicate-south",
+   "zone": "Alterac Mountains",
+   "mobs": [
+    "Syndicate Thief",
+    "Syndicate Footpad"
+   ],
+   "exact": true,
+   "at": [
+    56,
+    72
+   ],
+   "r": 7,
+   "objectives": [
+    "xp",
+    "cloth"
+   ],
+   "aoe": true,
+   "src": [
+    "wowcalc_aoe"
+   ],
+   "en": "Southern Syndicate tents: body-pull tent by tent onto open ground, then Blizzard.",
+   "de": "Südliche Syndikatszelte: Zelt für Zelt aufs freie Gelände ziehen, dann Blizzard.",
+   "classes": {
+    "mage": 4,
+    "paladin": 4,
+    "rogue": 2
+   },
+   "guide": {
+    "levels": "32–34",
+    "pack": "4–6",
+    "respawn": "~5 min (~13 spawns)",
+    "en": {
+     "how": "Syndicate Thieves and Footpads in the southern camp (around 58, 68). Few spawns, so it works best as a loop between tents.",
+     "steps": [
+      "Body-pull one tent, lead the group onto the open ground beside the camp.",
+      "Frost Nova, step out, Blizzard; Cone of Cold on runners.",
+      "Keep away from the next tents until the group is dead."
+     ],
+     "classes": {
+      "mage": "Silk and copper, short loop.",
+      "paladin": "Consecration on a tent's worth of footpads.",
+      "rogue": "Pick Pocket before each kill."
+     },
+     "risks": "Drunken Footpads wander in and join pulls.",
+     "forever": "Listed as Classic data on wowcalc, not yet confirmed in Forever."
+    },
+    "de": {
+     "how": "Syndikatsdiebe und -strauchdiebe im Südlager (etwa 58, 68). Wenige Spawns, am besten als Runde zwischen den Zelten.",
+     "steps": [
+      "Ein Zelt per Körperpull ziehen, die Gruppe auf das freie Gelände neben dem Lager führen.",
+      "Frostnova, raus, Blizzard; Kältekegel auf Flüchtende.",
+      "Von den nächsten Zelten fernhalten, bis die Gruppe tot ist."
+     ],
+     "classes": {
+      "mage": "Seide und Kupfer, kurze Runde.",
+      "paladin": "Weihe auf die Strauchdiebe eines Zelts.",
+      "rogue": "Vor jedem Kill Taschendiebstahl."
+     },
+     "risks": "Betrunkene Strauchdiebe wandern herein und schließen sich an.",
+     "forever": "Auf wowcalc als Classic-Daten geführt, in Forever noch nicht bestätigt.",
+     "respawn": "~5 Min. (~13 Spawns)"
+    }
+   }
+  },
+  {
+   "id": "aoe-silithus-crystal-vale",
+   "zone": "Silithus",
+   "mobs": [
+    "Dust Stormer",
+    "Desert Rumbler"
+   ],
+   "exact": true,
+   "at": [
+    24,
+    19
+   ],
+   "r": 9,
+   "objectives": [
+    "xp",
+    "gold",
+    "materials"
+   ],
+   "aoe": true,
+   "src": [
+    "cc_mage_aoe",
+    "wowcalc_aoe",
+    "wm_farms",
+    "gamingcy_gold"
+   ],
+   "en": "Crystal Vale elementals: 6–8 per pull, 25–35 g/h reported, no dungeon lockout.",
+   "de": "Elementare im Kristalltal: 6–8 pro Pull, 25–35 g/h gemeldet, kein Instanzlimit.",
+   "classes": {
+    "mage": 5,
+    "warrior": 3,
+    "hunter": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "55–60",
+    "pack": "6–8",
+    "respawn": "~5 min",
+    "gph": "25–35 g/h (~200 kills/h, reported)",
+    "en": {
+     "how": "Dust Stormers (55–57) and Desert Rumblers (56–58) in the northwest of Silithus (Crystal Vale, around 19–33, 14–28). The open-world mage farm at 60 that does not run into the 5-entries limit.",
+     "steps": [
+      "Pull with Ice Lance or wand and let them gather on you; Arcane Explosion to stack them.",
+      "Frost Nova, step away, start Blizzard in the last second of the Nova so the root lasts longer.",
+      "Finish with Cone of Cold and Arcane Explosion; loot Essence of Air (~7%) and Elemental Air (~11%).",
+      "Non-mages: ride a small circle around the Rumblers – they respawn behind you (Essence of Earth)."
+     ],
+     "classes": {
+      "mage": "Best open-world Frost farm at 60; about 15 s per kill in essences and materials.",
+      "warrior": "Warcraftmaps lists small-group warrior runs here.",
+      "hunter": "Rumbler circle with the pet for Essence of Earth.",
+      "paladin": "Consecration on 3–4; elementals only melee."
+     },
+     "risks": "Elite Silithid Flayers, Anubisath Warbringers and Resonating Crystals guard the hives – kite away from them. A mistimed Blizzard breaks the Nova.",
+     "forever": "Frost Nova breaks on Blizzard damage in Forever – that is why the Blizzard starts only as the Nova ends."
+    },
+    "de": {
+     "how": "Staubstürmer (55–57) und Wüstengrollers (56–58) im Nordwesten von Silithus (Kristalltal, etwa 19–33, 14–28). Die Magier-Farm in der offenen Welt mit 60, die nicht ans 5-Betritte-Limit stößt.",
+     "steps": [
+      "Mit Eislanze oder Zauberstab ziehen und auf dich sammeln lassen; mit Arkaner Explosion stapeln.",
+      "Frostnova, wegtreten, Blizzard erst in der letzten Sekunde der Nova starten, damit die Wurzel länger hält.",
+      "Mit Kältekegel und Arkaner Explosion abschließen; Essenz der Luft (~7 %) und Elementarluft (~11 %) looten.",
+      "Nicht-Magier: einen kleinen Kreis um die Grollers reiten – sie respawnen hinter dir (Essenz der Erde)."
+     ],
+     "classes": {
+      "mage": "Beste Frostfarm der offenen Welt mit 60; etwa 15 s pro Kill in Essenzen und Material.",
+      "warrior": "WarcraftMaps nennt Krieger-Runs in kleinen Gruppen hier.",
+      "hunter": "Grollerkreis mit Begleiter für Essenz der Erde.",
+      "paladin": "Weihe auf 3–4; Elementare schlagen nur."
+     },
+     "risks": "Elitäre Silithidenschinder, Anubisath-Kriegsbringer und Resonanzkristalle bewachen die Stöcke – von ihnen weg kiten. Ein falsch getimter Blizzard bricht die Nova.",
+     "forever": "Frostnova bricht in Forever durch Blizzard-Schaden – deshalb startet Blizzard erst am Ende der Nova.",
+     "respawn": "~5 Min.",
+     "gph": "25–35 g/h (~200 Kills/h, gemeldet)"
+    }
+   }
+  },
+  {
+   "id": "gold-epl-zulmashar",
+   "zone": "Eastern Plaguelands",
+   "mobs": [
+    "Mossflayer Scout",
+    "Mossflayer Shadowhunter",
+    "Mossflayer Cannibal"
+   ],
+   "exact": true,
+   "at": [
+    60,
+    13
+   ],
+   "r": 8,
+   "items": [
+    "Runecloth"
+   ],
+   "objectives": [
+    "gold",
+    "cloth",
+    "xp"
+   ],
+   "aoe": true,
+   "src": [
+    "cc_gold60",
+    "bm_gold"
+   ],
+   "en": "Zul'Mashar trolls: Runecloth and Mojo, 50–95 g/h reported.",
+   "de": "Trolle in Zul'Mashar: Runenstoff und Mojo, 50–95 g/h gemeldet.",
+   "classes": {
+    "mage": 4,
+    "warlock": 4,
+    "priest": 4,
+    "paladin": 3,
+    "hunter": 3
+   },
+   "guide": {
+    "levels": "57–60",
+    "pack": "one pack at a time",
+    "respawn": "normal",
+    "gph": "50–95 g/h (reported)",
+    "en": {
+     "how": "Mossflayer trolls in Zul'Mashar, northeast Eastern Plaguelands. Runecloth (about 1 g per stack of 20), Powerful Mojo and coin – one of the highest open-world gold figures in the Forever guides.",
+     "steps": [
+      "Pull one worthwhile pack at a time; skip the zombies in the centre.",
+      "Kill Scouts quickly – they call for help; Cannibals hex.",
+      "Casters do best here: kite, DoT or AoE small groups."
+     ],
+     "classes": {
+      "mage": "Small Blizzard pulls; watch the hexes.",
+      "warlock": "Fear plus DoTs; trolls are humanoid.",
+      "priest": "Shadow single-target with Mind Flay kiting.",
+      "paladin": "Consecration on 2–3 with Hammer of Justice on Scouts.",
+      "hunter": "Pet plus Concussive kiting."
+     },
+     "risks": "Scouts call help; Cannibal hexes; outdoor damage +20% since Dec 1.",
+     "forever": "Boostingmarket describes it as a caster farm; Conquest Capped lists 50–95 g/h."
+    },
+    "de": {
+     "how": "Mooshäuter-Trolle in Zul'Mashar im Nordosten der Östlichen Pestländer. Runenstoff (etwa 1 g pro 20er-Stapel), Mächtiges Mojo und Münzen – einer der höchsten Goldwerte der offenen Welt in den Forever-Guides.",
+     "steps": [
+      "Ein lohnendes Pack nach dem anderen ziehen; die Zombies in der Mitte auslassen.",
+      "Späher schnell töten – sie rufen Hilfe; Kannibalen verhexen.",
+      "Zauberer sind hier am besten: kiten, DoTs oder kleine AoE-Gruppen."
+     ],
+     "classes": {
+      "mage": "Kleine Blizzard-Pulls; auf Verhexungen achten.",
+      "warlock": "Furcht plus DoTs; Trolle sind Humanoide.",
+      "priest": "Schatten im Einzelziel mit Gedankenschinden-Kiten.",
+      "paladin": "Weihe auf 2–3, Hammer der Gerechtigkeit auf Späher.",
+      "hunter": "Begleiter plus Erschütterungs-Kiten."
+     },
+     "risks": "Späher rufen Hilfe; Kannibalen verhexen; Schaden in der offenen Welt seit 1. Dez. +20 %.",
+     "forever": "BoostingMarket beschreibt es als Zauberer-Farm; Conquest Capped nennt 50–95 g/h.",
+     "pack": "ein Pack nach dem anderen",
+     "gph": "50–95 g/h (gemeldet)"
+    }
+   }
+  },
+  {
+   "id": "gold-blasted-scorpok",
+   "zone": "Blasted Lands",
+   "mobs": [
+    "Scorpok Stinger"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold",
+    "skinning"
+   ],
+   "src": [
+    "cc_gold60",
+    "gamingcy_gold"
+   ],
+   "en": "Scorpok Stingers for skinning and Blasted Lands buff parts, 43–65 g/h reported with Skinning.",
+   "de": "Skorpokstacheln zum Kürschnern und für die Buff-Teile der Verwüsteten Lande, 43–65 g/h mit Kürschnerei gemeldet.",
+   "classes": {
+    "hunter": 4,
+    "mage": 3,
+    "warrior": 3,
+    "druid": 3
+   },
+   "guide": {
+    "levels": "50–51",
+    "pack": "1–3",
+    "respawn": "normal",
+    "gph": "43–65 g/h with Skinning (reported)",
+    "en": {
+     "how": "Scorpok Stingers in the north of the Blasted Lands (around 50, 22). They drop Scorpok Pincers for the buff-part turn-ins at the north entrance (around 51, 14) and are skinnable.",
+     "steps": [
+      "Clear the scorpid field in a loop, skinning everything.",
+      "Combine with Snickerfangs, boars and basilisks on the same route to complete full buff-part sets.",
+      "Turn in the parts or sell them to players who want the buffs."
+     ],
+     "classes": {
+      "hunter": "Pet plus Skinning; fast single kills.",
+      "mage": "Small pulls with Frost Nova.",
+      "warrior": "Fine single-target.",
+      "druid": "Cat Form plus Skinning."
+     },
+     "risks": "Scorpids poison; other buff-part farmers.",
+     "forever": "Conquest Capped: about 43 g/h from quest items alone, 43–65 g/h with Skinning."
+    },
+    "de": {
+     "how": "Skorpokstacheln im Norden der Verwüsteten Lande (etwa 50, 22). Sie lassen Skorpokzangen für die Buff-Abgaben am Nordeingang (etwa 51, 14) fallen und sind kürschnerbar.",
+     "steps": [
+      "Das Skorpidfeld in einer Runde räumen und alles kürschnern.",
+      "Mit Schnüffelzähnen, Ebern und Basilisken auf derselben Route kombinieren, um ganze Buff-Sets zu sammeln.",
+      "Teile abgeben oder an Spieler verkaufen, die die Buffs wollen."
+     ],
+     "classes": {
+      "hunter": "Begleiter plus Kürschnerei; schnelle Einzelkills.",
+      "mage": "Kleine Pulls mit Frostnova.",
+      "warrior": "Gut im Einzelziel.",
+      "druid": "Katzengestalt plus Kürschnerei."
+     },
+     "risks": "Skorpide vergiften; andere Buff-Farmer.",
+     "forever": "Conquest Capped: etwa 43 g/h nur aus Questitems, 43–65 g/h mit Kürschnerei.",
+     "gph": "43–65 g/h mit Kürschnern (gemeldet)"
+    }
+   }
+  },
+  {
+   "id": "gold-blasted-felguard",
+   "zone": "Blasted Lands",
+   "mobs": [
+    "Felguard Sentry"
+   ],
+   "exact": true,
+   "items": [
+    "Felcloth",
+    "Runecloth"
+   ],
+   "objectives": [
+    "gold",
+    "cloth"
+   ],
+   "src": [
+    "cc_gold60"
+   ],
+   "en": "Felguard Sentries: Felcloth and Runecloth, 20–33 g/h reported.",
+   "de": "Teufelswachen-Posten: Teufelsstoff und Runenstoff, 20–33 g/h gemeldet.",
+   "classes": {
+    "warlock": 4,
+    "mage": 3,
+    "hunter": 3,
+    "warrior": 3
+   },
+   "guide": {
+    "levels": "54–55",
+    "pack": "single",
+    "respawn": "normal (~5 spawns)",
+    "gph": "20–33 g/h (reported)",
+    "en": {
+     "how": "Felguard Sentries around 58, 51 in the Blasted Lands. Few spawns, but Felcloth and Runecloth on demons.",
+     "steps": [
+      "Kill the sentries in a loop.",
+      "Warlocks can Banish one while fighting another."
+     ],
+     "classes": {
+      "warlock": "Banish and Fear make it safe.",
+      "mage": "Frostbolt kiting.",
+      "hunter": "Pet tank.",
+      "warrior": "Single-target."
+     },
+     "risks": "Only about five spawns – share or move on.",
+     "forever": "Listed in Conquest Capped's level-60 gold hub."
+    },
+    "de": {
+     "how": "Teufelswachen-Posten um 58, 51 in den Verwüsteten Landen. Wenige Spawns, aber Teufels- und Runenstoff von Dämonen.",
+     "steps": [
+      "Die Posten in einer Runde töten.",
+      "Hexenmeister können einen verbannen, während sie den anderen bekämpfen."
+     ],
+     "classes": {
+      "warlock": "Verbannen und Furcht machen es sicher.",
+      "mage": "Frostblitz-Kiten.",
+      "hunter": "Begleiter tankt.",
+      "warrior": "Einzelziel."
+     },
+     "risks": "Nur etwa fünf Spawns – teilen oder weiterziehen.",
+     "forever": "Im Level-60-Goldüberblick von Conquest Capped gelistet.",
+     "pack": "einzeln",
+     "respawn": "normal (~5 Spawns)",
+     "gph": "20–33 g/h (gemeldet)"
+    }
+   }
+  },
+  {
+   "id": "gold-burning-steppes-firetail",
+   "zone": "Burning Steppes",
+   "mobs": [
+    "Firetail Scorpid"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold",
+    "skinning"
+   ],
+   "src": [
+    "cc_gold60"
+   ],
+   "en": "Firetail Scorpids for skinning (285), 27–41 g/h reported.",
+   "de": "Feuerschwanz-Skorpide zum Kürschnern (285), 27–41 g/h gemeldet.",
+   "classes": {
+    "hunter": 4,
+    "druid": 3,
+    "warrior": 3,
+    "mage": 3
+   },
+   "guide": {
+    "levels": "56–57",
+    "pack": "1–2",
+    "respawn": "normal",
+    "gph": "27–41 g/h (reported)",
+    "en": {
+     "how": "Firetail Scorpids around 29, 57 in the Burning Steppes. Skinning 285 needed.",
+     "steps": [
+      "Loop the scorpid area and skin every kill."
+     ],
+     "classes": {
+      "hunter": "Pet plus Skinning.",
+      "druid": "Cat Form plus Skinning.",
+      "warrior": "Single-target.",
+      "mage": "Frost single pulls."
+     },
+     "risks": "Few spawns (~7).",
+     "forever": "Listed in Conquest Capped's level-60 gold hub."
+    },
+    "de": {
+     "how": "Feuerschwanz-Skorpide um 29, 57 in der Brennenden Steppe. Kürschnerei 285 nötig.",
+     "steps": [
+      "Das Skorpidgebiet ablaufen und jeden Kill kürschnern."
+     ],
+     "classes": {
+      "hunter": "Begleiter plus Kürschnerei.",
+      "druid": "Katzengestalt plus Kürschnerei.",
+      "warrior": "Einzelziel.",
+      "mage": "Frost-Einzelpulls."
+     },
+     "risks": "Wenige Spawns (~7).",
+     "forever": "Im Level-60-Goldüberblick von Conquest Capped gelistet.",
+     "gph": "27–41 g/h (gemeldet)"
+    }
+   }
+  },
+  {
+   "id": "gold-wpl-spiders-bears",
+   "zone": "Western Plaguelands",
+   "mobs": [
+    "Venom Mist Lurker",
+    "Diseased Black Bear"
+   ],
+   "exact": true,
+   "at": [
+    34,
+    59
+   ],
+   "r": 7,
+   "objectives": [
+    "gold",
+    "skinning"
+   ],
+   "src": [
+    "gamingcy_gold",
+    "cc_gold60"
+   ],
+   "en": "Spiders and bears between the Bulwark and Andorhal: spider silk plus Rugged/Thick Leather.",
+   "de": "Spinnen und Bären zwischen Bollwerk und Andorhal: Spinnenseide plus robustes/dickes Leder.",
+   "classes": {
+    "hunter": 4,
+    "mage": 3,
+    "druid": 3,
+    "warrior": 3
+   },
+   "guide": {
+    "levels": "51–56",
+    "pack": "1–3",
+    "respawn": "normal",
+    "gph": "24–37 g/h with Skinning (reported)",
+    "en": {
+     "how": "Venom Mist Lurkers (around 34, 62) and Diseased Black Bears (35, 63 and 32, 55) in one loop. Spiders drop Ironweb Spider Silk (vendor ~25 s), Shadow Silk and Thick Spider's Silk; bears give Rugged and Thick Leather.",
+     "steps": [
+      "Kill spiders and bears in one loop; skin all beasts.",
+      "Sell spider silk to tailors – it is a crafting reagent."
+     ],
+     "classes": {
+      "hunter": "Pet plus Skinning.",
+      "mage": "Small pulls.",
+      "druid": "Cat Form plus Skinning.",
+      "warrior": "Single-target."
+     },
+     "risks": "Lurkers poison.",
+     "forever": "Gamingcy and Conquest Capped both list the field."
+    },
+    "de": {
+     "how": "Giftnebellauerer (etwa 34, 62) und Kranke Schwarzbären (35, 63 und 32, 55) in einer Runde. Spinnen lassen Eisenwebspinnenseide (~25 s beim Händler), Schattenseide und Dicke Spinnenseide fallen; Bären geben robustes und dickes Leder.",
+     "steps": [
+      "Spinnen und Bären in einer Runde töten; alle Bestien kürschnern.",
+      "Spinnenseide an Schneider verkaufen – sie ist ein Handwerksreagenz."
+     ],
+     "classes": {
+      "hunter": "Begleiter plus Kürschnerei.",
+      "mage": "Kleine Pulls.",
+      "druid": "Katzengestalt plus Kürschnerei.",
+      "warrior": "Einzelziel."
+     },
+     "risks": "Lauerer vergiften.",
+     "forever": "Gamingcy und Conquest Capped listen beide das Feld.",
+     "gph": "24–37 g/h mit Kürschnern (gemeldet)"
+    }
+   }
+  },
+  {
+   "id": "gold-winterspring-frostsabers",
+   "zone": "Winterspring",
+   "mobs": [
+    "Frostsaber",
+    "Frostsaber Huntress",
+    "Frostsaber Stalker"
+   ],
+   "exact": true,
+   "at": [
+    54,
+    16
+   ],
+   "r": 9,
+   "objectives": [
+    "gold",
+    "skinning"
+   ],
+   "src": [
+    "cc_gold60"
+   ],
+   "en": "Frostsabers for Rugged Leather, 27–40 g/h (players report 50–60).",
+   "de": "Frostsäbler für robustes Leder, 27–40 g/h (Spieler melden 50–60).",
+   "classes": {
+    "hunter": 4,
+    "druid": 4,
+    "warrior": 3,
+    "mage": 3
+   },
+   "guide": {
+    "levels": "55–60",
+    "pack": "1–2",
+    "respawn": "normal",
+    "gph": "27–40 g/h, players report 50–60",
+    "en": {
+     "how": "Frostsabers in the north of Winterspring (around 54, 16) – a skinning loop for Rugged Leather.",
+     "steps": [
+      "Loop the cat area, skin every kill.",
+      "Combine with Thorium veins in the zone if you mine."
+     ],
+     "classes": {
+      "hunter": "Pet plus Skinning.",
+      "druid": "Cat Form, stealth between pulls.",
+      "warrior": "Single-target.",
+      "mage": "Frost single pulls."
+     },
+     "risks": "Stalkers and Huntresses hit harder; PvP traffic around Everlook.",
+     "forever": "Conquest Capped: 27–40 g/h listed, players report 50–60."
+    },
+    "de": {
+     "how": "Frostsäbler im Norden von Winterquell (etwa 54, 16) – eine Kürschner-Runde für robustes Leder.",
+     "steps": [
+      "Das Katzengebiet ablaufen, jeden Kill kürschnern.",
+      "Mit Thoriumadern in der Zone kombinieren, wenn du Bergbau hast."
+     ],
+     "classes": {
+      "hunter": "Begleiter plus Kürschnerei.",
+      "druid": "Katzengestalt, zwischen Pulls schleichen.",
+      "warrior": "Einzelziel.",
+      "mage": "Frost-Einzelpulls."
+     },
+     "risks": "Pirscher und Jägerinnen schlagen härter zu; PvP-Verkehr um Ewige Warte.",
+     "forever": "Conquest Capped: 27–40 g/h gelistet, Spieler melden 50–60.",
+     "gph": "27–40 g/h, Spieler melden 50–60"
+    }
+   }
+  },
+  {
+   "id": "gold-tanaris-surf-gliders",
+   "zone": "Tanaris",
+   "mobs": [
+    "Surf Glider"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold",
+    "skinning"
+   ],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": "Beach turtles: Speckled Shell Fragments (~9 s vendor), turtle scales for skinners.",
+   "de": "Strandschildkröten: Gesprenkelte Panzerfragmente (~9 s), Schildkrötenschuppen für Kürschner.",
+   "classes": {
+    "hunter": 4,
+    "mage": 3,
+    "warrior": 3,
+    "druid": 3
+   },
+   "guide": {
+    "levels": "48–50",
+    "pack": "1–3",
+    "respawn": "normal",
+    "gph": "vendor + scales",
+    "en": {
+     "how": "Surf Gliders along the Tanaris coast (67, 60; 61, 84; biggest group 54, 92). Gadgetzan is close for emptying bags.",
+     "steps": [
+      "Run the beach groups in order, skinning every turtle.",
+      "Vendor Speckled Shell Fragments in Gadgetzan."
+     ],
+     "classes": {
+      "hunter": "Pet plus Skinning.",
+      "mage": "Small pulls.",
+      "warrior": "Single-target.",
+      "druid": "Cat plus Skinning."
+     },
+     "risks": "Low gold per kill without Skinning.",
+     "forever": "Gamingcy lists it as an early level-48 gold farm."
+    },
+    "de": {
+     "how": "Brandungsgleiter entlang der Küste von Tanaris (67, 60; 61, 84; größte Gruppe 54, 92). Gadgetzan ist nah zum Leeren der Taschen.",
+     "steps": [
+      "Die Strandgruppen der Reihe nach ablaufen, jede Schildkröte kürschnern.",
+      "Gesprenkelte Panzerfragmente in Gadgetzan verkaufen."
+     ],
+     "classes": {
+      "hunter": "Begleiter plus Kürschnerei.",
+      "mage": "Kleine Pulls.",
+      "warrior": "Einzelziel.",
+      "druid": "Katze plus Kürschnerei."
+     },
+     "risks": "Ohne Kürschnerei wenig Gold pro Kill.",
+     "forever": "Von Gamingcy als frühe Goldfarm ab Stufe 48 gelistet.",
+     "gph": "Händlerware + Schuppen"
+    }
+   }
+  },
+  {
+   "id": "gold-felwood-entropic",
+   "zone": "Felwood",
+   "mobs": [
+    "Entropic Horror",
+    "Entropic Beast"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold",
+    "materials"
+   ],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": "Entropic Horrors in the craters west of the road (43, 40): Essence of Fire.",
+   "de": "Entropische Schrecken in den Kratern westlich der Straße (43, 40): Essenz des Feuers.",
+   "classes": {
+    "mage": 3,
+    "hunter": 4,
+    "warlock": 4,
+    "priest": 3
+   },
+   "guide": {
+    "levels": "54–60",
+    "pack": "1–2",
+    "respawn": "normal",
+    "gph": "Essence of Fire (~4 s vendor, AH price)",
+    "en": {
+     "how": "Entropic oozes in the craters west of the Felwood road. Combine with the herb road (Arthas' Tears, Plaguebloom, Gromsblood).",
+     "steps": [
+      "Clear the crater, then ride the herb road and come back.",
+      "Check the Essence of Fire auction price first."
+     ],
+     "classes": {
+      "mage": "Frost singles.",
+      "hunter": "Pet pulls.",
+      "warlock": "DoTs.",
+      "priest": "Shadow singles."
+     },
+     "risks": "Small area with competition.",
+     "forever": "Gamingcy pairs it with the Felwood herb route."
+    },
+    "de": {
+     "how": "Entropische Schlammbestien in den Kratern westlich der Teufelswaldstraße. Mit der Kräuterstraße kombinieren (Arthas' Tränen, Pestblüte, Gromsblut).",
+     "steps": [
+      "Den Krater räumen, dann die Kräuterstraße abreiten und zurückkommen.",
+      "Zuerst den Auktionspreis der Essenz des Feuers prüfen."
+     ],
+     "classes": {
+      "mage": "Frost-Einzelziele.",
+      "hunter": "Pulls mit Begleiter.",
+      "warlock": "DoTs.",
+      "priest": "Schatten-Einzelziele."
+     },
+     "risks": "Kleines Gebiet mit Konkurrenz.",
+     "forever": "Gamingcy kombiniert es mit der Teufelswald-Kräuterroute.",
+     "gph": "Essenz des Feuers (~4 s Händler, AH-Preis)"
+    }
+   }
+  },
+  {
+   "id": "gold-arathi-exiles",
+   "zone": "Arathi Highlands",
+   "mobs": [
+    "Burning Exile",
+    "Cresting Exile",
+    "Thundering Exile",
+    "Rumbling Exile"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold",
+    "materials"
+   ],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": "Elemental exiles at the four binding circles: Elemental Fire, Water, Air and Earth.",
+   "de": "Elementar-Verbannte an den vier Bindungskreisen: Elementarfeuer, -wasser, -luft und -erde.",
+   "classes": {
+    "mage": 3,
+    "hunter": 4,
+    "warlock": 4,
+    "warrior": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "30–40",
+    "pack": "1–3",
+    "respawn": "normal",
+    "gph": "elemental reagents (AH price)",
+    "en": {
+     "how": "Each of the four binding circles holds one exile type: Burning (West, 26, 30 – Elemental Fire), Cresting (East, 67, 30 – Water), Thundering (Outer, 52, 51 – Air), Rumbling (Inner, 36, 58 – Earth).",
+     "steps": [
+      "Pick the circle whose element sells best on your realm.",
+      "Mages: no Fire on Burning Exiles, no Frost on Cresting Exiles."
+     ],
+     "classes": {
+      "mage": "Use the opposite school for each circle.",
+      "hunter": "Easy pet pulls.",
+      "warlock": "Shadow works on all four.",
+      "warrior": "Single-target.",
+      "paladin": "Consecration on 2–3."
+     },
+     "risks": "Few exiles per circle.",
+     "forever": "Gamingcy lists all four circles for the 30–40 bracket."
+    },
+    "de": {
+     "how": "Jeder der vier Bindungskreise hat einen Verbanntentyp: Brennend (West, 26, 30 – Elementarfeuer), Wogend (Ost, 67, 30 – Wasser), Donnernd (Äußerer, 52, 51 – Luft), Grollend (Innerer, 36, 58 – Erde).",
+     "steps": [
+      "Den Kreis wählen, dessen Element sich auf deinem Realm am besten verkauft.",
+      "Magier: kein Feuer auf Brennende, kein Frost auf Wogende Verbannte."
+     ],
+     "classes": {
+      "mage": "Je Kreis die passende Gegenschule nutzen.",
+      "hunter": "Einfache Pulls mit Begleiter.",
+      "warlock": "Schatten wirkt bei allen vier.",
+      "warrior": "Einzelziel.",
+      "paladin": "Weihe auf 2–3."
+     },
+     "risks": "Wenige Verbannte pro Kreis.",
+     "forever": "Gamingcy listet alle vier Kreise für 30–40.",
+     "gph": "Elementar-Reagenzien (AH-Preis)"
+    }
+   }
+  },
+  {
+   "id": "gold-dmn-tribute",
+   "zone": "Dire Maul",
+   "mobs": [
+    "King Gordok"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold"
+   ],
+   "src": [
+    "cc_gold60",
+    "cc_solo_dungeon",
+    "cc_solo",
+    "wm_farms",
+    "gamingcy_gold",
+    "mmonster_gold"
+   ],
+   "en": "Dire Maul North tribute run: kill only King Gordok, open the tribute chest. Hunter 55–90 g/h reported.",
+   "de": "Tribut-Run in Düsterbruch Nord: nur König Gordok töten, Tributtruhe öffnen. Jäger 55–90 g/h gemeldet.",
+   "classes": {
+    "hunter": 5,
+    "rogue": 3,
+    "druid": 3,
+    "mage": 2
+   },
+   "guide": {
+    "levels": "60",
+    "pack": "boss only",
+    "respawn": "instance reset",
+    "gph": "Hunter 55–90 g/h (reported; ~20–25 g per 10–15 min run)",
+    "en": {
+     "how": "Sneak through the ogre wing, kill only King Gordok while his guards stay alive, and open the Gordok Tribute chest. The best-paying solo hunter farm at 60 in the Forever guides.",
+     "steps": [
+      "Park the pet, use Feign Death and traps to sneak past the guard packs.",
+      "Use the pet as bait and yo-yo Gordok between you and the parked pet; Feign Death resets bad fights.",
+      "Open the tribute chest; each reset of Gordok or a guard reduces the loot.",
+      "Reset the instance and repeat; 10–15 minutes per run."
+     ],
+     "classes": {
+      "hunter": "Marksmanship; the reference route at 60.",
+      "rogue": "Stealth helps with the sneak, but the Gordok kill is harder.",
+      "druid": "Prowl for the sneak, Bear for the fight.",
+      "mage": "Mages farm the courtyard mastiffs instead."
+     },
+     "risks": "Every reset costs loot; 5 entries per hour, reportedly shared with DM East.",
+     "forever": "Several Forever sites call it the top solo gold farm at 60."
+    },
+    "de": {
+     "how": "Durch den Ogerflügel schleichen, nur König Gordok töten, während seine Wachen leben, und die Gordok-Tributtruhe öffnen. Laut den Forever-Guides die bestbezahlte Solofarm für Jäger mit 60.",
+     "steps": [
+      "Begleiter parken, mit Totstellen und Fallen an den Wachpacks vorbeischleichen.",
+      "Den Begleiter als Köder nutzen und Gordok zwischen dir und dem geparkten Begleiter hin- und herziehen; Totstellen setzt schlechte Kämpfe zurück.",
+      "Die Tributtruhe öffnen; jeder Reset von Gordok oder einer Wache verringert die Beute.",
+      "Instanz zurücksetzen und wiederholen; 10–15 Minuten pro Run."
+     ],
+     "classes": {
+      "hunter": "Treffsicherheit; die Referenzroute mit 60.",
+      "rogue": "Verstohlenheit hilft beim Schleichen, der Gordok-Kill ist aber schwerer.",
+      "druid": "Schleichen zum Durchkommen, Bär für den Kampf.",
+      "mage": "Magier farmen stattdessen die Doggen im Hof."
+     },
+     "risks": "Jeder Reset kostet Beute; 5 Betritte pro Stunde, laut Spielern mit DM Ost geteilt.",
+     "forever": "Mehrere Forever-Seiten nennen es die beste Solo-Goldfarm mit 60.",
+     "pack": "nur Boss",
+     "respawn": "Instanz-Reset",
+     "gph": "Jäger 55–90 g/h (gemeldet; ~20–25 g pro 10–15-Min.-Run)"
+    }
+   }
+  },
+  {
+   "id": "rare-sm-graveyard",
+   "zone": "Scarlet Monastery",
+   "mobs": [
+    "Fallen Champion",
+    "Azshir the Sleepless",
+    "Ironspine"
+   ],
+   "exact": true,
+   "objectives": [
+    "gold",
+    "rare"
+   ],
+   "src": [
+    "cc_solo",
+    "wm_farms"
+   ],
+   "en": "Graveyard Mausoleum rares around level 30: Ebon Vise, Ghostshard Talisman, Ironspine's Eye.",
+   "de": "Rares im Friedhofs-Mausoleum um Stufe 30: Ebenholzzwinge, Geistersplittertalisman, Eisenstachels Auge.",
+   "classes": {
+    "rogue": 5,
+    "hunter": 4,
+    "druid": 4,
+    "warrior": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "~30",
+    "pack": "single rare",
+    "respawn": "instance reset (one of three spawns)",
+    "gph": "blue BoEs",
+    "en": {
+     "how": "Only one of three rares spawns in the Graveyard Mausoleum per reset – check, kill, reset. Each has a good BoE blue (around 34–39% drop).",
+     "steps": [
+      "Fallen Champion (easy): open with Distract inside the mausoleum.",
+      "Azshir the Sleepless (medium): clear the trash behind his spawn first; Kidney Shot when he flees at low health. Instant Fear.",
+      "Ironspine (hard): kite around the mausoleum or the low wall with Crippling Poison; save Kick, Gouge or Kidney Shot for Poison Cloud.",
+      "If none is up, reset the instance."
+     ],
+     "classes": {
+      "rogue": "The rare route is written for rogues.",
+      "hunter": "Freezing Trap and line of sight; pet tank.",
+      "druid": "Cat stealth; the Fallen Champion is an easy kill.",
+      "warrior": "Possible with potions.",
+      "paladin": "Possible, slower."
+     },
+     "risks": "Only one rare per reset; 5 entries per hour.",
+     "forever": "Graveyard routes were nerfed Nov 20 (warcraftmaps) – check before relying on it."
+    },
+    "de": {
+     "how": "Pro Reset spawnt nur einer von drei Rares im Friedhofs-Mausoleum – prüfen, töten, zurücksetzen. Jeder hat ein gutes blaues BoE-Item (etwa 34–39 %).",
+     "steps": [
+      "Gefallener Champion (leicht): mit Ablenken im Mausoleum eröffnen.",
+      "Azshir der Schlaflose (mittel): zuerst den Trash hinter seinem Spawn räumen; Nierenhieb, wenn er bei wenig Leben flieht. Sofort-Furcht.",
+      "Eisenstachel (schwer): mit Verkrüppelndem Gift um das Mausoleum oder die niedrige Mauer kiten; Tritt, Solarplexus oder Nierenhieb für die Giftwolke aufheben.",
+      "Ist keiner da, Instanz zurücksetzen."
+     ],
+     "classes": {
+      "rogue": "Die Rare-Route ist für Schurken geschrieben.",
+      "hunter": "Eiskältefalle und Sichtlinie; Begleiter tankt.",
+      "druid": "Katzen-Schleichen; der Gefallene Champion ist leicht.",
+      "warrior": "Mit Tränken machbar.",
+      "paladin": "Machbar, langsamer."
+     },
+     "risks": "Nur ein Rare pro Reset; 5 Betritte pro Stunde.",
+     "forever": "Friedhofsrouten wurden am 20. Nov. generft (WarcraftMaps) – vorher prüfen.",
+     "pack": "einzelner Rare",
+     "respawn": "Instanz-Reset (einer von drei spawnt)",
+     "gph": "blaue BoEs"
+    }
+   }
+  },
+  {
+   "id": "xp-elwynn-crystal-lake",
+   "zone": "Elwynn Forest",
+   "mobs": [
+    "Murloc Streamrunner"
+   ],
+   "exact": true,
+   "objectives": [
+    "xp"
+   ],
+   "src": [
+    "timesaver_hyper"
+   ],
+   "en": "Crystal Lake murlocs: named fast-respawn XP camp for level 6–7.",
+   "de": "Murlocs am Kristallsee: genanntes Schnell-Respawn-EP-Lager für Stufe 6–7.",
+   "guide": {
+    "levels": "6–8",
+    "pack": "1–2",
+    "respawn": "fast (beta note)",
+    "en": {
+     "how": "Murloc Streamrunners at Crystal Lake (around 54, 66). A beta note said respawns here were made faster.",
+     "steps": [
+      "Stand at the camp and pull continuously; loot Crystal Kelp Fronds for the quest."
+     ],
+     "risks": "Crowded on full layers.",
+     "forever": "Beta note (Sep 24 – Oct 15): faster respawn."
+    },
+    "de": {
+     "how": "Murloc-Bachläufer am Kristallsee (etwa 54, 66). Laut Beta-Notiz wurden die Respawns hier beschleunigt.",
+     "steps": [
+      "Am Lager stehen und durchgehend ziehen; Kristalltangwedel für die Quest looten."
+     ],
+     "risks": "Auf vollen Layern überlaufen.",
+     "forever": "Beta-Notiz (24. Sep. – 15. Okt.): schnellerer Respawn.",
+     "respawn": "schnell (Beta-Notiz)"
+    }
+   }
+  },
+  {
+   "id": "xp-loch-modan-stonesplinter",
+   "zone": "Loch Modan",
+   "mobs": [
+    "Stonesplinter"
+   ],
+   "items": [
+    "Linen Cloth"
+   ],
+   "objectives": [
+    "xp",
+    "cloth"
+   ],
+   "src": [
+    "timesaver_hyper"
+   ],
+   "en": "Stonesplinter trogg caves: reported fast respawn, Linen ~52%.",
+   "de": "Steinsplitter-Trogghöhlen: schneller Respawn gemeldet, Leinen ~52 %.",
+   "classes": {
+    "warrior": 3,
+    "mage": 3,
+    "paladin": 3,
+    "hunter": 3
+   },
+   "guide": {
+    "levels": "11–19",
+    "pack": "2–3",
+    "respawn": "fast (player reports)",
+    "gph": "Linen ~52% of kills",
+    "en": {
+     "how": "Stonesplinter troggs in the caves of western Loch Modan. Caves recur in Forever hyperspawn reports.",
+     "steps": [
+      "Farm the cave entrance and the first room; Geomancers and Seers first.",
+      "Warriors: Thunder Clap from 6; mages: Arcane Explosion from 14."
+     ],
+     "classes": {
+      "warrior": "Thunder Clap pulls.",
+      "mage": "Arcane Explosion at the cave mouth.",
+      "paladin": "Retribution Aura.",
+      "hunter": "Pet plus Arcane Shot."
+     },
+     "risks": "Respawns inside the cave can surround you.",
+     "forever": "Reported fast on Reddit; not confirmed by Blizzard."
+    },
+    "de": {
+     "how": "Steinsplitter-Troggs in den Höhlen im Westen von Loch Modan. Höhlen tauchen in Forever-Hyperspawn-Berichten immer wieder auf.",
+     "steps": [
+      "Den Höhleneingang und den ersten Raum farmen; Geomanten und Seher zuerst.",
+      "Krieger: Donnerknall ab 6; Magier: Arkane Explosion ab 14."
+     ],
+     "classes": {
+      "warrior": "Pulls mit Donnerknall.",
+      "mage": "Arkane Explosion am Höhleneingang.",
+      "paladin": "Vergeltungsaura.",
+      "hunter": "Begleiter plus Arkaner Schuss."
+     },
+     "risks": "Respawns in der Höhle können dich umzingeln.",
+     "forever": "Auf Reddit als schnell gemeldet; nicht von Blizzard bestätigt.",
+     "respawn": "schnell (Spielerberichte)",
+     "gph": "Leinen bei ~52 % der Kills"
+    }
+   }
+  },
+  {
+   "id": "gold-needles-roguefeather",
+   "zone": "Thousand Needles",
+   "mobs": [
+    "Screeching Roguefeather",
+    "Screeching Harpy",
+    "Screeching Windcaller"
+   ],
+   "exact": true,
+   "items": [
+    "Silk Cloth"
+   ],
+   "objectives": [
+    "xp",
+    "cloth",
+    "gold"
+   ],
+   "src": [
+    "timesaver_hyper"
+   ],
+   "en": "Roguefeather Den harpies: Silk ~35%, Vibrant Plume ~18% – the first gold spot on the hyperspawn list.",
+   "de": "Harpyien im Schurkenfederbau: Seide ~35 %, Leuchtende Feder ~18 % – der erste Goldspot der Hyperspawn-Liste.",
+   "classes": {
+    "mage": 3,
+    "warrior": 3,
+    "hunter": 3,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "28–30",
+    "pack": "2–3",
+    "respawn": "faster (beta note)",
+    "gph": "~3.5 g per 100 kills in materials (estimate)",
+    "en": {
+     "how": "Screeching harpies in the Roguefeather Den cave in Thousand Needles. Silk and Vibrant Plumes.",
+     "steps": [
+      "Stand inside the den and pull the harpies; Windcallers first."
+     ],
+     "classes": {
+      "mage": "Small pulls inside the cave.",
+      "warrior": "Single-target.",
+      "hunter": "Pet pulls.",
+      "paladin": "Consecration on 2–3."
+     },
+     "risks": "Layer crowding.",
+     "forever": "Faster respawn per beta note."
+    },
+    "de": {
+     "how": "Kreischende Harpyien in der Höhle Schurkenfederbau in Tausend Nadeln. Seide und Leuchtende Federn.",
+     "steps": [
+      "In der Höhle stehen und die Harpyien ziehen; Windrufer zuerst."
+     ],
+     "classes": {
+      "mage": "Kleine Pulls in der Höhle.",
+      "warrior": "Einzelziel.",
+      "hunter": "Pulls mit Begleiter.",
+      "paladin": "Weihe auf 2–3."
+     },
+     "risks": "Überfüllte Layer.",
+     "forever": "Schnellerer Respawn laut Beta-Notiz.",
+     "respawn": "schneller (Beta-Notiz)",
+     "gph": "~3,5 g pro 100 Kills an Material (Schätzung)"
+    }
+   }
+  },
+  {
+   "id": "aoe-badlands-coyotes-basilisks",
+   "zone": "Badlands",
+   "mobs": [
+    "Crag Coyote",
+    "Feral Crag Coyote",
+    "Elder Crag Coyote",
+    "Crystal Spine Basilisk",
+    "Cold Eye Basilisk"
+   ],
+   "exact": true,
+   "objectives": [
+    "xp",
+    "skinning",
+    "gold"
+   ],
+   "aoe": true,
+   "src": [
+    "upskill_mage"
+   ],
+   "en": "Badlands coyotes and basilisks: start with 6, Thick Leather and vendor parts, 20+ g/h estimate.",
+   "de": "Kojoten und Basilisken im Ödland: mit 6 anfangen, dickes Leder und Händlerteile, 20+ g/h geschätzt.",
+   "classes": {
+    "mage": 4,
+    "hunter": 3,
+    "druid": 3
+   },
+   "guide": {
+    "levels": "36–42",
+    "pack": "6 to start",
+    "respawn": "normal",
+    "gph": "20+ g/h (estimate)",
+    "en": {
+     "how": "Coyotes and basilisks on the southern and eastern ridges of the Badlands – open terrain, beasts for skinning and vendor parts (Large Fangs, Bushy Tails).",
+     "steps": [
+      "Start with around six; increase only if the rotation is comfortable.",
+      "Frost Nova, Blizzard, Cone of Cold; skin everything.",
+      "Move west to less contested ground if others farm the same mobs."
+     ],
+     "classes": {
+      "mage": "Open terrain makes kiting easy.",
+      "hunter": "Multi-Shot plus Explosive Trap on small groups.",
+      "druid": "Cat plus Skinning."
+     },
+     "risks": "Competition; basilisks' stone gaze slows casts.",
+     "forever": "Listed by 2UpSkill as a mid-30s AoE route."
+    },
+    "de": {
+     "how": "Kojoten und Basilisken auf den südlichen und östlichen Graten des Ödlands – offenes Gelände, Bestien zum Kürschnern und Händlerteile (Große Fänge, Buschige Schwänze).",
+     "steps": [
+      "Mit etwa sechs anfangen; nur erhöhen, wenn die Rotation sitzt.",
+      "Frostnova, Blizzard, Kältekegel; alles kürschnern.",
+      "Bei Konkurrenz nach Westen auf ruhigeres Gelände ausweichen."
+     ],
+     "classes": {
+      "mage": "Offenes Gelände macht Kiten leicht.",
+      "hunter": "Mehrfachschuss plus Sprengfalle auf kleine Gruppen.",
+      "druid": "Katze plus Kürschnerei."
+     },
+     "risks": "Konkurrenz; der Steinblick der Basilisken verlangsamt Zauber.",
+     "forever": "Von 2UpSkill als AoE-Route Mitte 30 gelistet.",
+     "pack": "6 zum Start",
+     "gph": "20+ g/h (Schätzung)"
+    }
+   }
+  },
+  {
+   "id": "aoe-wetlands-bluegill",
+   "zone": "Wetlands",
+   "mobs": [
+    "Bluegill Murloc",
+    "Bluegill Puddlejumper",
+    "Bluegill Forager",
+    "Bluegill Warrior",
+    "Bluegill Muckdweller"
+   ],
+   "exact": true,
+   "objectives": [
+    "xp",
+    "cloth"
+   ],
+   "aoe": true,
+   "src": [
+    "upskill_mage"
+   ],
+   "en": "Bluegill murlocs on the Wetlands coast: 4–5 per pull, Giant Clams on the side.",
+   "de": "Blaukiemen-Murlocs an der Sumpfland-Küste: 4–5 pro Pull, Riesenmuscheln nebenbei.",
+   "classes": {
+    "mage": 4,
+    "paladin": 3
+   },
+   "guide": {
+    "levels": "20–25",
+    "pack": "4–5",
+    "respawn": "normal",
+    "gph": "4–6 g/h (estimate)",
+    "en": {
+     "how": "Bluegill murlocs on the western Wetlands shore. Avoid the Oracles; loot Giant Clams between pulls for pearls.",
+     "steps": [
+      "Pull 4–5 shoreline warriors, Frost Nova, finish with Arcane Explosion.",
+      "Open Giant Clams for Small Lustrous and Iridescent Pearls."
+     ],
+     "classes": {
+      "mage": "Early AoE practice with Wool and pearls.",
+      "paladin": "Consecration at 20 on 3."
+     },
+     "risks": "Oracles heal; crocolisks nearby.",
+     "forever": "2UpSkill estimate, not measured."
+    },
+    "de": {
+     "how": "Blaukiemen-Murlocs am Westufer des Sumpflands. Orakel meiden; zwischen den Pulls Riesenmuscheln für Perlen öffnen.",
+     "steps": [
+      "4–5 Uferkrieger ziehen, Frostnova, mit Arkaner Explosion abschließen.",
+      "Riesenmuscheln für Kleine schimmernde und Irisierende Perlen öffnen."
+     ],
+     "classes": {
+      "mage": "Frühe AoE-Übung mit Wolle und Perlen.",
+      "paladin": "Weihe mit 20 auf 3."
+     },
+     "risks": "Orakel heilen; Krokilisken in der Nähe.",
+     "forever": "Schätzung von 2UpSkill, nicht gemessen.",
+     "gph": "4–6 g/h (Schätzung)"
+    }
+   }
+  }
+ ]
+}

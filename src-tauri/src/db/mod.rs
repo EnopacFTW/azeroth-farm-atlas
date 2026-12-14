@@ -3,6 +3,7 @@
 //!   user.db         – profiles, sessions, favorites, settings, manual prices (never touched by seed updates)
 //!   market_cache.db – third-party price cache with expiry (see market::cache)
 
+pub mod custom_spots;
 pub mod game;
 pub mod maps;
 pub mod user;
@@ -20,6 +21,9 @@ pub struct DataPaths {
     pub cache_db: PathBuf,
     pub backups_dir: PathBuf,
     pub maps_dir: PathBuf,
+    /// creature models (JSON) and aerial views (PNG) read from the local WoW client
+    pub models_dir: PathBuf,
+    pub aerial_dir: PathBuf,
 }
 
 impl DataPaths {
@@ -30,6 +34,8 @@ impl DataPaths {
             cache_db: data_dir.join("market_cache.db"),
             backups_dir: data_dir.join("backups"),
             maps_dir: data_dir.join("maps"),
+            models_dir: data_dir.join("models"),
+            aerial_dir: data_dir.join("aerial"),
             data_dir,
         }
     }
@@ -82,6 +88,15 @@ pub fn install_seed(seed: &Path, manifest: &Path, paths: &DataPaths) -> AppResul
 
 pub fn open_game(path: &Path) -> AppResult<Connection> {
     let c = Connection::open_with_flags(path, OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX)?;
+    c.execute_batch("PRAGMA query_only = ON;")?;
+    Ok(c)
+}
+
+/// game.db plus the user's own spots: user.db is attached read-only and merged into the spot tables (see custom_spots).
+/// user.db must already be migrated.
+pub fn open_game_with_user(path: &Path, user_db: &Path) -> AppResult<Connection> {
+    let c = Connection::open_with_flags(path, OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX)?;
+    custom_spots::attach_views(&c, user_db)?;
     c.execute_batch("PRAGMA query_only = ON;")?;
     Ok(c)
 }

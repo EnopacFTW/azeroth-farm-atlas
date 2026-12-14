@@ -18,6 +18,7 @@ export function SettingsPage() {
         <Profiles />
         <Providers />
         <PriceRules />
+        <ClientModels />
         <UpdatePanel />
         <DataManagement />
       </div>
@@ -200,6 +201,50 @@ function PriceRules() {
         </div>
       </div>
       <p className="mt-3 text-[11.5px] text-faint">{tr('Anbieter-Reihenfolge', 'Provider order')}: {settings.providerPriority.join(' → ')}. {tr('Preise verschiedener Märkte werden nie gemittelt.', 'Prices from different markets are never averaged.')}</p>
+    </Panel>
+  );
+}
+
+function ClientModels() {
+  const { settings } = useActiveProfile();
+  const saveSettings = useSaveSettings();
+  const qc = useQueryClient();
+  const status = useQuery({ queryKey: ['clientStatus', settings?.clientCdn], queryFn: api.clientStatus, staleTime: 60_000 });
+  const [msg, setMsg] = useState<string | null>(null);
+  if (!settings) return null;
+  const s = status.data;
+  const reset = async (clear: boolean) => {
+    await api.resetClient(clear);
+    qc.invalidateQueries({ queryKey: ['clientStatus'] });
+    qc.invalidateQueries({ queryKey: ['creatureModel'] });
+    qc.invalidateQueries({ queryKey: ['aerial'] });
+    setMsg(clear ? tr('Modell- und Luftbild-Cache gelöscht.', 'Model and aerial cache cleared.') : tr('WoW-Client neu eingelesen.', 'WoW client re-read.'));
+  };
+  return (
+    <Panel title={tr('3D-Modelle & Luftbilder (lokaler WoW-Client)', '3D models & aerial views (local WoW client)')}>
+      <div className="space-y-2 text-[12.5px]">
+        {status.isLoading ? <p className="text-faint">{tr('Prüfe WoW-Client…', 'Checking WoW client…')}</p> : s?.install ? (
+          <p>
+            <Badge tone="ok">{s.install.label} {s.install.version}</Badge>{' '}
+            <span className="text-muted">{s.install.root}</span>{' · '}
+            <span className="text-muted">{s.displays.toLocaleString()} {tr('Kreatur-Modelle', 'creature models')}, {s.aerialZones} {tr('Zonen mit Luftbild', 'zones with aerial view')}</span>
+          </p>
+        ) : (
+          <p className="text-warn">{s?.error ?? tr('Kein WoW-Client gefunden – Modelle und Luftbilder sind nicht verfügbar.', 'No WoW client found – models and aerial views are unavailable.')}</p>
+        )}
+        <label className="flex cursor-pointer items-start gap-2">
+          <input type="checkbox" checked={settings.clientCdn} onChange={(e) => saveSettings.mutate({ ...settings, clientCdn: e.target.checked })} className="mt-0.5 accent-[var(--color-gold)]" />
+          <span>
+            {tr('Fehlende Client-Dateien von Blizzards CDN nachladen', "Fetch missing client files from Blizzard's CDN")}
+            <span className="block text-[11.5px] text-faint">{tr('Gestreamte Installationen haben viele Texturen noch nicht lokal. Dann werden genau diese Dateien (per Byte-Bereich) von den offiziellen Blizzard-CDN-Servern geladen und lokal zwischengespeichert. Es werden keine Kontodaten gesendet.', 'Streamed installs do not have many textures locally yet. Only those files are then fetched (by byte range) from the official Blizzard CDN servers and cached locally. No account data is sent.')}</span>
+          </span>
+        </label>
+        <div className="flex gap-2 pt-1">
+          <Button size="sm" onClick={() => reset(false)}>{tr('Client neu einlesen', 'Re-read client')}</Button>
+          <Button size="sm" variant="ghost" onClick={() => reset(true)}>{tr('Modell-/Luftbild-Cache löschen', 'Clear model/aerial cache')}</Button>
+        </div>
+        {msg && <p className="text-[12px] text-ok">{msg}</p>}
+      </div>
     </Panel>
   );
 }

@@ -43,6 +43,7 @@ function sourceInfo(source: string): { label: string; tone: 'ok' | 'warn' | 'inf
     case 'classic_rules': return { label: tr('Classic-Regel', 'Classic rule'), tone: 'warn', title: tr('Classic-Formel/Skillgrenze (Wowpedia/cmangos), nicht Forever-geprüft', 'Classic formula/skill threshold (Wowpedia/cmangos), not checked on Forever') };
     case 'manual_zone_meta': return { label: tr('Manuell', 'Manual'), tone: 'neutral', title: tr('Manuell kuratierte Zonen-Metadaten (manual_unverified)', 'Manually curated zone metadata (manual_unverified)') };
     case 'community_guides': return { label: 'Community', tone: 'info', title: tr('Empfehlung aus recherchierten Farmguides, gegen Forever-Spawndaten aufgelöst', 'Recommendation from researched farming guides, resolved against Forever spawn data') };
+    case 'user_defined': return { label: tr('Eigener Spot', 'Own spot'), tone: 'info', title: tr('Von dir aus Datenbank-Mobs zusammengestellt; Werte aus den Spieldaten berechnet', 'Built by you from database mobs; values computed from the game data') };
     case 'atlas_clustering': return { label: tr('Auto-gruppiert', 'Auto-grouped'), tone: 'info', title: tr('Spot automatisch aus Forever-Spawnpunkten gruppiert', 'Spot grouped automatically from Forever spawn points') };
     case 'forever_client_data': return { label: 'Forever', tone: 'ok', title: 'forever_client_data' };
     case 'classic_fallback': return { label: tr('Classic-Fallback', 'Classic fallback'), tone: 'warn', title: 'classic_fallback' };

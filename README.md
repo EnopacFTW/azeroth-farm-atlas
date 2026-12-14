@@ -29,14 +29,18 @@ Voraussetzungen und Details: [docs/windows-build.md](docs/windows-build.md).
 
 | Ansicht | Funktion |
 |---|---|
-| Farmfinder | Level-Regler 1–60, Klasse, Fraktion, 2 Primärberufe + Skill, Angeln, Farmziele, Filter (solo, Elites, Instanzen, PvP-Risiko, noch XP, verwertbar, Forever-only, nur Community-Tipps, nur AoE-Spots), Ergebnisliste mit Eignung, XP/Kill und Kills bis Levelaufstieg, Hauptdrops mit Item-Tooltips, Skill-Status, Karte, „Warum / Warum nicht / Welche Daten fehlen“ |
-| Community-Spots | 198 recherchierte Farmspots aus öffentlichen Guides (Stoff, Leder, XP, AoE-Grinding, Essenzen, Perlen, Erz/Kräuter, Instanz-Runs), gegen Forever-Spawns aufgelöst, mit Quellenlinks |
+| Farmfinder | Level-Regler 1–60, Klasse, Fraktion, 2 Primärberufe + Skill, Angeln, Farmziele, Filter (solo, Elites, Instanzen, PvP-Risiko, noch XP, verwertbar, Forever-only, nur Community-Tipps, nur AoE-Spots, für meine Klasse), Ergebnisliste mit Eignung, XP/Kill und Kills bis Levelaufstieg, Hauptdrops mit Item-Tooltips, Skill-Status, Karte, „Warum / Warum nicht / Welche Daten fehlen“ |
+| Community-Spots | 216 recherchierte Farmspots, davon 67 mit ausführlichem Farm-Guide (Pull-Technik, Packgröße, Respawn, gemeldetes Gold/h, Hinweise je Klasse, Forever-Besonderheiten) und Klassen-Eignung 1–5; aus öffentlichen Guides (Stoff, Leder, XP, AoE-Grinding, Essenzen, Perlen, Erz/Kräuter, Instanz-Runs), gegen Forever-Spawns aufgelöst, mit Quellenlinks |
+| Klassenguides | Je Klasse: AoE- und Solo-Stärke, wichtige Zauber mit Stufe, Skillung, Ausrüstung, Forever-Änderungen, Gold-Farmen mit 60 und AoE-Spots nach Stufe (verlinkt); dazu „AoE in Forever – was anders ist als in Classic“ |
+| 3D & Luftbild | Mobs als drehbares 3D-Modell (Spot, NPC-Seite, Porträts auf Karte und Finder-Karten), Luftbild jedes Spots aus den Minimap-Kacheln des lokalen Clients mit Spawnpunkten |
 | XP | XP pro Kill je Mob und Spot (Classic-Formel, Elite/Ausgeruht), Kills bis zum nächsten Level, Grau-ab-Level |
-| Spot-Detail | Mobs mit NPC-ID/Level/Klasse/Kürschnerbarkeit, Loot getrennt nach Kill/Kürschnern/Knoten/Angeln/Quest mit Chance, Händler- und AH-Preis, Ertragsmodell (gemessen vs. modelliert), `/way`-Kopie, Rare-Drop-Rechner, Session starten |
-| Weltatlas | Kontinent → Zone, Ebenen Spots/Erz/Kräuter/Fischschwärme, Marker nach Skill gefiltert, Zonenkarten mit einem Klick aus der lokalen WoW-Forever-/Classic-Era-Installation übernehmen, alternativ eigene Bilder importieren und ausrichten; ohne Bild Spawndichte als Grundkarte |
+| Spot-Detail | Nächster Flugmeister/Reparatur/Gastwirt/Händler deiner Fraktion in der Zone, Mobs mit NPC-ID/Level/Klasse/Kürschnerbarkeit, Loot getrennt nach Kill/Kürschnern/Knoten/Angeln/Quest mit Chance, Händler- und AH-Preis, Ertragsmodell (gemessen vs. modelliert), `/way`-Kopie, Rare-Drop-Rechner, Session starten |
+| Weltatlas | Kontinent → Zone, Ebenen Spots/Erz/Kräuter/Fischschwärme sowie Flugmeister/Reparatur/Gasthaus/Händler deiner Fraktion, Marker nach Skill gefiltert, Zonenkarten mit einem Klick aus der lokalen WoW-Forever-/Classic-Era-Installation übernehmen, alternativ eigene Bilder importieren und ausrichten; ohne Bild Spawndichte als Grundkarte |
 | Item / NPC | alle belegten Quellen inkl. Händler, passende Spots, Live-Preis mit Verlauf, Watchlist |
 | Berufe | Sammelknoten nach Skillfarbe, Forever-Rezepte bis Zielskill mit Reagenzien und Preisen (AHledger) |
 | Auktionshaus | Markt/Anbieter-Wahl, Providerstatus, Itempreis + Verlauf, Bulk-Sync mit ETag/304, Watchlist, manuelle Preise |
+| Dungeonfarmen | Alle 19 recherchierten Dungeonfarmen in einer Liste (nicht nach Level getrennt), filterbar nach Solo/Gruppe, Ziel (Gold, Stoff, Leder, Kräuter, AoE) und Eignung deiner Klasse; je Farm Erklärung, Route Station für Station durch die Instanz, „Was du tun musst“, Klassenhinweise, Risiken, Forever-Besonderheiten, Hauptdrops, Quellen, Session-Start |
+| Eigene Spots | Spots aus Datenbank-Mobs zusammenstellen: Zone wählen, Mobs anhaken, optional Kreis auf der Karte, Notiz, AoE-Markierung; Level, Hauptdrops, Ertragsmodell und Fraktion werden aus den Spieldaten berechnet. Erscheinen in Farmfinder, Weltatlas, Vergleich und Farmtracker; Vorlage aus jedem Spot oder Mob („Als eigenen Spot anpassen“) |
 | Vergleich | 2–4 Spots nebeneinander |
 | Farmtracker | Timer mit Pause, Kills/XP/Gold/Kosten/Loot, Gold/h gemessen, CSV/JSON-Export |
 | Datenquellen | Quellen, Lizenzen, Build-Stand, Coverage-Matrix mit Lücken, Providertests |

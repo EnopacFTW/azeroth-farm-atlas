@@ -101,3 +101,12 @@ h1.font-display { letter-spacing: .02em; color: var(--color-gold-2); text-shadow
 .ff-fade-up { animation: ff-fade-up .25s ease-out both; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* creature portraits on the Leaflet map (WorldMap portraits) */
+/* service NPC badges on the map (flight master, repair, vendor, inn) */
+.ff-svc { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 5px; border: 1.5px solid var(--c); background: rgb(14 17 23 / .88); color: var(--c); font: 700 11px/1 "Segoe UI Symbol", "Segoe UI", sans-serif; box-shadow: 0 1px 4px rgb(0 0 0 / .6); }
+.ff-svc.is-dim { opacity: .45; }
+.ff-map-pick .leaflet-container, .ff-map-pick.leaflet-container { cursor: crosshair; }
+.ff-portrait { display: flex; flex-direction: column; align-items: center; width: 52px; pointer-events: auto; }
+.ff-portrait img { width: 46px; height: 46px; border-radius: 9999px; border: 2px solid var(--c); background: radial-gradient(circle at 50% 35%, #3a4356, #161b24); box-shadow: 0 2px 8px rgb(0 0 0 / .6); }
+.ff-portrait span { margin-top: 1px; max-width: 90px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 600 10px/1.3 Inter, sans-serif; color: var(--c); background: rgb(0 0 0 / .7); border-radius: 3px; padding: 0 3px; }

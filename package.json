@@ -1,7 +1,7 @@
 {
   "name": "azeroth-farm-atlas",
   "private": true,
-  "version": "0.5.0",
+  "version": "0.6.0",
   "type": "module",
   "license": "GPL-3.0-or-later",
   "scripts": {
@@ -30,6 +30,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.5",
+    "three": "^0.180.0",
     "zod": "^3.25.76",
     "zustand": "^5.1.0"
   },
@@ -42,6 +43,7 @@
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
     "@vitejs/plugin-react": "^4.7.0",
     "jsdom": "^31.0.1",
     "playwright-core": "^1.65.1",

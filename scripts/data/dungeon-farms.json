@@ -1,0 +1,596 @@
+{
+  "_doc": "Dungeon farms page (researched 2026-12, own wording). Each entry extends a resolved community spot (`spot` = community-spots/spot-guides id): run name, solo/group, time per run, a station-by-station route through the dungeon and, where the spot has no farm guide, a todo list and risks. Routes follow the Classic dungeon layout (no spawn coordinates inside instances); Forever changes are noted in the spot guides. Times are what guides report, not measured.",
+  "farms": [
+    {
+      "spot": "wool-shadowfang",
+      "mode": "both",
+      "run": "25–35 min",
+      "en": {
+        "title": "Shadowfang Keep – full clear for Wool",
+        "about": "Worgen and the keep's humanoids drop Wool Cloth and early greens. Few players farm it, so it is a calm wool and XP run for a group at 18–25 and solo once you clearly outlevel it.",
+        "route": [
+          "Entrance in Silverpine Forest, south of the Sepulcher: clear the courtyard packs.",
+          "Cells next to the courtyard: Rethilgore and the cell guards.",
+          "Kitchen: Razorclaw the Butcher.",
+          "Dining hall: Baron Silverlaine.",
+          "Courtyard and chapel stairs: Commander Springvale with his guards.",
+          "Ramparts: Odo the Blindwatcher, then Fenrus the Devourer and Wolf Master Nandos.",
+          "Top of the keep: Archmage Arugal – walk out and reset."
+        ],
+        "todo": [
+          "Solo: pull a whole room at a time; the worgen packs are the main Wool source.",
+          "Loot every humanoid – keep the Wool for Tailoring/First Aid or sell it in full stacks.",
+          "Sell greys at a vendor, list the BoE greens on the auction house.",
+          "Reset at the entrance – the instance limit is 5 entries per hour."
+        ],
+        "risks": "At level the worgen hit hard and Arugal blinks around his room; solo only well above the mob levels."
+      },
+      "de": {
+        "title": "Burg Schattenfang – kompletter Durchlauf für Wolle",
+        "about": "Worgen und die Humanoiden der Burg droppen Wollstoff und frühe grüne Items. Kaum jemand farmt hier – ein ruhiger Woll- und XP-Run für Gruppen mit 18–25 und solo, sobald du deutlich darüber bist.",
+        "route": [
+          "Eingang im Silberwald, südlich des Grabmals: die Packs im Innenhof räumen.",
+          "Zellen am Innenhof: Rethilgore und die Zellenwachen.",
+          "Küche: Klingenklaue der Metzger.",
+          "Speisesaal: Baron Silverlaine.",
+          "Innenhof und Kapellentreppe: Kommandant Springvale mit Wachen.",
+          "Wehrgang: Odo der Blindseher, danach Fenrus der Verschlinger und Wolfmeister Nandos.",
+          "Oben in der Burg: Erzmagier Arugal – hinauslaufen und zurücksetzen."
+        ],
+        "todo": [
+          "Solo: jeweils einen ganzen Raum ziehen; die Worgen-Packs liefern den meisten Wollstoff.",
+          "Jeden Humanoiden looten – Wolle für Schneiderei/Erste Hilfe behalten oder in vollen Stapeln verkaufen.",
+          "Graues beim Händler verkaufen, BoE-Grüne ins Auktionshaus stellen.",
+          "Am Eingang zurücksetzen – Instanzlimit 5 Betretungen pro Stunde."
+        ],
+        "risks": "Auf Levelhöhe schlagen die Worgen hart zu und Arugal teleportiert durch seinen Raum; solo nur deutlich über dem Moblevel."
+      }
+    },
+    {
+      "spot": "wool-stockade",
+      "mode": "solo",
+      "run": "20–30 min",
+      "en": {
+        "title": "The Stockade – whole-wing pulls (Alliance)",
+        "about": "Alliance-only prison in Stormwind. A protection paladin gathers entire wings of Defias prisoners and burns them down – Wool, boss weapons, recipes and craftsman's writs.",
+        "route": [
+          "Entrance in the canals of the Stormwind Mage Quarter (Alliance only).",
+          "Entrance corridor: open with the first cells, keep moving.",
+          "West wing: pull the whole wing and finish it in a corner.",
+          "Back to the junction, then the far end of the prison.",
+          "East wing last: the prisoners there stun – have your trinket ready.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Das Verlies – ganze Flügel ziehen (Allianz)",
+        "about": "Allianz-Gefängnis in Sturmwind. Ein Schutz-Paladin sammelt ganze Flügel Defias-Gefangener und brennt sie nieder – Wolle, Bosswaffen, Rezepte und Handwerkerschreiben.",
+        "route": [
+          "Eingang in den Kanälen des Magierviertels von Sturmwind (nur Allianz).",
+          "Eingangsflur: mit den ersten Zellen anfangen, in Bewegung bleiben.",
+          "Westflügel: den ganzen Flügel ziehen und in einer Ecke erledigen.",
+          "Zurück zur Kreuzung, dann ans hintere Ende des Gefängnisses.",
+          "Ostflügel zuletzt: die Gefangenen dort betäuben – Schmuckstück bereithalten.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "silk-razorfen-kraul",
+      "mode": "both",
+      "run": "20–30 min",
+      "en": {
+        "title": "Razorfen Kraul – quilboar Silk run",
+        "about": "The Razorfen quilboars drop Silk and Wool. Groups run it at 25–33; from about 40 a single character pulls large quilboar packs.",
+        "route": [
+          "Entrance in the thorn mazes of the Southern Barrens.",
+          "Outer tunnels: Razorfen quilboar packs – the cloth source.",
+          "Inner bramble caves: Overlord Ramtusk's plateau.",
+          "Optional: Agathelos the Raging (beast boss, no cloth).",
+          "End of the Kraul: Charlga Razorflank – walk out and reset."
+        ],
+        "todo": [
+          "Pull quilboar packs as large as you can handle; skip beasts where you can, they drop no cloth.",
+          "Loot every quilboar for Silk; bosses and rares add greens.",
+          "Vendor the greys, auction the BoE greens and full cloth stacks.",
+          "Reset – 5 entries per hour."
+        ],
+        "risks": "Quilboar casters heal and throw fire; pull them around corners so they come to you."
+      },
+      "de": {
+        "title": "Kral der Klingenhauer – Seide von Stacheleber",
+        "about": "Die Stacheleber der Klingenhauer droppen Seide und Wolle. Gruppen laufen ihn mit 25–33; ab etwa 40 zieht ein Charakter allein große Eberpacks.",
+        "route": [
+          "Eingang in den Dornenlabyrinthen des südlichen Brachlands.",
+          "Äußere Tunnel: Packs der Klingenhauer-Stacheleber – die Stoffquelle.",
+          "Innere Dornenhöhlen: Plateau von Oberanführer Rammhauer.",
+          "Optional: Agathelos der Tobende (Bestienboss, kein Stoff).",
+          "Ende des Krals: Charlga Razorflank – hinauslaufen und zurücksetzen."
+        ],
+        "todo": [
+          "So große Eberpacks ziehen, wie du schaffst; Bestien möglichst auslassen, sie droppen keinen Stoff.",
+          "Jeden Stacheleber auf Seide looten; Bosse und Rare bringen Grüne.",
+          "Graues beim Händler verkaufen, BoE-Grüne und volle Stoffstapel ins Auktionshaus.",
+          "Zurücksetzen – 5 Betretungen pro Stunde."
+        ],
+        "risks": "Eber-Zauberer heilen und werfen Feuer; um Ecken ziehen, damit sie zu dir kommen."
+      }
+    },
+    {
+      "spot": "rare-sm-graveyard",
+      "mode": "solo",
+      "run": "~5 min",
+      "en": {
+        "title": "Scarlet Monastery Graveyard – rare check",
+        "about": "Short check run: one of three rares waits in the Graveyard mausoleum, each with a good BoE blue. Check, kill, reset.",
+        "route": [
+          "Graveyard door at the Scarlet Monastery courtyard (north-east Tirisfal Glades).",
+          "Clear the few packs on the way to the graveyard.",
+          "Mausoleum: Fallen Champion, Azshir the Sleepless or Ironspine – only one is up.",
+          "Kill it, or leave straight away if none is there.",
+          "Reset and check again."
+        ]
+      },
+      "de": {
+        "title": "Scharlachrotes Kloster Friedhof – Rare-Check",
+        "about": "Kurzer Kontroll-Run: Im Mausoleum des Friedhofs wartet einer von drei Rare-Mobs, jeder mit einem guten BoE-Blauen. Nachsehen, töten, zurücksetzen.",
+        "route": [
+          "Friedhofstür am Hof des Scharlachroten Klosters (nordöstliches Tirisfal).",
+          "Die wenigen Packs auf dem Weg zum Friedhof räumen.",
+          "Mausoleum: Gestürzter Held, Azshir der Schlaflose oder Eisenrücken – nur einer ist da.",
+          "Töten – oder sofort raus, wenn keiner da ist.",
+          "Zurücksetzen und erneut nachsehen."
+        ]
+      }
+    },
+    {
+      "spot": "silk-scarlet-monastery",
+      "mode": "solo",
+      "run": "15–25 min",
+      "en": {
+        "title": "Scarlet Monastery Armory & Cathedral – mass pulls",
+        "about": "The classic paladin farm at 60: gather the whole Armory wing, later the Cathedral courtyard, and let reflect damage do the work. Other classes clear the Library or Armory for Silk, Mageweave and BoE greens.",
+        "route": [
+          "Armory door at the Scarlet Monastery courtyard (north-east Tirisfal Glades).",
+          "Training grounds and halls: pull every pack of the wing up to Herod's gate.",
+          "Gather the train in one corner and burn it down.",
+          "Herod (optional), then loot the weapon crate and the chest.",
+          "Cathedral only with very good gear: courtyard packs, then Mograine and Whitemane in the chapel.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Scharlachrotes Kloster Waffenkammer & Kathedrale – Massenpulls",
+        "about": "Die klassische Paladin-Farm mit 60: den ganzen Waffenkammer-Flügel sammeln, später den Kathedralenhof, und den Reflexionsschaden arbeiten lassen. Andere Klassen räumen Bibliothek oder Waffenkammer für Seide, Magiestoff und BoE-Grüne.",
+        "route": [
+          "Tür der Waffenkammer am Hof des Scharlachroten Klosters (nordöstliches Tirisfal).",
+          "Übungsplatz und Hallen: jeden Pack des Flügels bis zum Tor von Herod ziehen.",
+          "Den Zug in einer Ecke sammeln und niederbrennen.",
+          "Herod (optional), danach Waffenkiste und Truhe looten.",
+          "Kathedrale nur mit sehr guter Ausrüstung: Packs im Hof, dann Mograine und Whitemane in der Kapelle.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "silk-razorfen-downs",
+      "mode": "both",
+      "run": "25–35 min",
+      "en": {
+        "title": "Razorfen Downs – Silk from the withered quilboars",
+        "about": "Nearly all humanoids – withered quilboars and Death's Head cultists – drop Silk. A group run at 35–41; at 50+ solo with large pulls.",
+        "route": [
+          "Entrance at the border of the Southern Barrens and Thousand Needles.",
+          "Upper tunnels: withered quilboar and Death's Head packs.",
+          "Gong room: Tuten'kash event (optional – it brings many mobs at once).",
+          "Mordresh Fire Eye and the Glutton in the lower tunnels.",
+          "End: Amnennar the Coldbringer – walk out and reset."
+        ],
+        "todo": [
+          "Pull the humanoid packs in big groups; every one can drop Silk.",
+          "Skip the gong event when you only farm cloth.",
+          "Vendor greys, auction BoE greens and cloth stacks.",
+          "Reset – 5 entries per hour."
+        ],
+        "risks": "Death's Head casters fear and heal; the gong event adds many mobs at once."
+      },
+      "de": {
+        "title": "Hügel der Klingenhauer – Seide von verdorrten Ebern",
+        "about": "Fast alle Humanoiden – verdorrte Stacheleber und Totenkopf-Kultisten – droppen Seide. Gruppen-Run mit 35–41; ab 50 solo mit großen Pulls.",
+        "route": [
+          "Eingang an der Grenze von südlichem Brachland und Tausend Nadeln.",
+          "Obere Tunnel: Packs verdorrter Eber und Totenkopf-Kultisten.",
+          "Gongraum: Tuten'kash-Ereignis (optional – bringt viele Mobs auf einmal).",
+          "Mordresh Feuerauge und Nimmersatt in den unteren Tunneln.",
+          "Ende: Amnennar der Kältebringer – hinauslaufen und zurücksetzen."
+        ],
+        "todo": [
+          "Die Humanoiden-Packs in großen Gruppen ziehen; jeder kann Seide droppen.",
+          "Das Gong-Ereignis auslassen, wenn du nur Stoff farmst.",
+          "Graues verkaufen, BoE-Grüne und Stoffstapel ins Auktionshaus.",
+          "Zurücksetzen – 5 Betretungen pro Stunde."
+        ],
+        "risks": "Totenkopf-Zauberer fürchten und heilen; das Gong-Ereignis bringt viele Mobs auf einmal."
+      }
+    },
+    {
+      "spot": "silk-uldaman",
+      "mode": "solo",
+      "run": "14–16 min",
+      "en": {
+        "title": "Uldaman back half – hunter trap farm",
+        "about": "Hunter farm in the back half of Uldaman: the pet pulls the beast area, traps and Volley kill it. Silk and Mageweave from the troggs on the way.",
+        "route": [
+          "Back entrance in the Badlands – the front half is not needed.",
+          "Beast area (bats, scorpids, basilisks): pull it with Eyes of the Beast through the pet.",
+          "Stairs: Frost Trap, Explosive Trap behind a pillar, Volley.",
+          "Trogg and grimlock packs in 2–3 smaller pulls.",
+          "Walk out and reset – about 4 runs per hour."
+        ]
+      },
+      "de": {
+        "title": "Uldaman hinterer Teil – Jäger-Fallenfarm",
+        "about": "Jägerfarm im hinteren Teil von Uldaman: Der Begleiter zieht den Bestienbereich, Fallen und Salve erledigen ihn. Seide und Magiestoff von den Troggs unterwegs.",
+        "route": [
+          "Hintereingang im Ödland – der vordere Teil wird nicht gebraucht.",
+          "Bestienbereich (Fledermäuse, Skorpide, Basilisken): mit Augen des Wildtiers über den Begleiter ziehen.",
+          "Treppe: Frostfalle, Sprengfalle hinter einer Säule, Salve.",
+          "Trogg- und Grimlock-Packs in 2–3 kleineren Pulls.",
+          "Hinauslaufen und zurücksetzen – etwa 4 Runs pro Stunde."
+        ]
+      }
+    },
+    {
+      "spot": "aoe-zf-graveyard",
+      "mode": "solo",
+      "run": "15–25 min",
+      "en": {
+        "title": "Zul'Farrak graveyard – zombie waves",
+        "about": "In Zul'Farrak (Tanaris) the graveyard undead rise in waves – the classic AoE gold farm for mages and paladins; warriors run a melee route through the dungeon.",
+        "route": [
+          "Entrance in western Tanaris.",
+          "Clear the troll packs on the way to the graveyard.",
+          "Graveyard: start the waves and keep the zombies stacked.",
+          "Kill and loot the waves; warriors continue the melee route through the dungeon.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Zul'Farrak Friedhof – Zombiewellen",
+        "about": "In Zul'Farrak (Tanaris) steigen die Untoten des Friedhofs in Wellen auf – die klassische AoE-Goldfarm für Magier und Paladine; Krieger laufen eine Nahkampfroute durch die Instanz.",
+        "route": [
+          "Eingang im Westen von Tanaris.",
+          "Die Trollpacks auf dem Weg zum Friedhof räumen.",
+          "Friedhof: die Wellen starten und die Zombies gestapelt halten.",
+          "Wellen töten und looten; Krieger setzen die Nahkampfroute durch die Instanz fort.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "aoe-maraudon",
+      "mode": "solo",
+      "run": "9–17 min",
+      "en": {
+        "title": "Maraudon – Princess boss runs",
+        "about": "Solo boss runs to the end of Maraudon with the Scepter of Celebras, which skips almost the whole dungeon. Almost every class has a route; mages also AoE the larva packs.",
+        "route": [
+          "Maraudon in Desolace. Once: get the Scepter of Celebras from the quest chain.",
+          "Use the scepter at the inner entrance to skip to the end area.",
+          "Rotgrip in the waterfall cave – watch the stacking bleed.",
+          "Landslide (optional).",
+          "Princess Theradras in Zaetar's Grave.",
+          "Leave and reset – not in the water. Mage alternative: orange portal, larva packs in Noxious Hollow, out via the purple portal."
+        ]
+      },
+      "de": {
+        "title": "Maraudon – Prinzessinnen-Bossruns",
+        "about": "Solo-Bossruns ans Ende von Maraudon mit dem Szepter von Celebras, das fast die ganze Instanz überspringt. Fast jede Klasse hat eine Route; Magier farmen zusätzlich die Larvenpacks per AoE.",
+        "route": [
+          "Maraudon in Desolace. Einmalig: das Szepter von Celebras aus der Questreihe holen.",
+          "Am inneren Eingang das Szepter benutzen und zum Endbereich springen.",
+          "Faulschnapper in der Wasserfallhöhle – auf die stapelnde Blutung achten.",
+          "Erdrutsch (optional).",
+          "Prinzessin Theradras am Ende (Zaetar's Grave).",
+          "Raus und zurücksetzen – nicht im Wasser. Magier-Alternative: durchs orange Portal, die Larvenpacks dahinter (Noxious Hollow) per AoE, raus durchs violette Portal."
+        ]
+      }
+    },
+    {
+      "spot": "mageweave-sunken-temple",
+      "mode": "both",
+      "run": "30–40 min",
+      "en": {
+        "title": "Sunken Temple – Atal'ai Mageweave run",
+        "about": "The Atal'ai trolls of the Temple of Atal'Hakkar drop Mageweave. Groups clear it at 46–54; at 60 a strong character pulls the balconies solo.",
+        "route": [
+          "Entrance in the Swamp of Sorrows, under the Pool of Tears.",
+          "Upper ring: Atal'ai troll packs on the balconies.",
+          "Lower ring and statue rooms: more trolls and their witch doctors.",
+          "Optional: the lower temple with the dragonkin (its own farm).",
+          "Walk out and reset."
+        ],
+        "todo": [
+          "Pull troll packs together where the balconies allow it; kill witch doctors first.",
+          "Loot every troll for Mageweave.",
+          "Vendor greys, auction BoE greens and Mageweave stacks.",
+          "Reset – 5 entries per hour."
+        ],
+        "risks": "Witch doctors heal and hex; packs on the balconies link easily."
+      },
+      "de": {
+        "title": "Versunkener Tempel – Magiestoff von den Atal'ai",
+        "about": "Die Atal'ai-Trolle im Tempel von Atal'Hakkar droppen Magiestoff. Gruppen räumen ihn mit 46–54; mit 60 zieht ein starker Charakter die Balkone allein.",
+        "route": [
+          "Eingang in den Sümpfen des Elends, im versunkenen Tempel unter Wasser (Pool of Tears).",
+          "Oberer Ring: Atal'ai-Trollpacks auf den Balkonen.",
+          "Unterer Ring und Statuenräume: weitere Trolle mit ihren Hexendoktoren.",
+          "Optional: der untere Tempel mit den Drachkin (eigene Farm).",
+          "Hinauslaufen und zurücksetzen."
+        ],
+        "todo": [
+          "Trollpacks zusammenziehen, wo die Balkone es zulassen; Hexendoktoren zuerst.",
+          "Jeden Troll auf Magiestoff looten.",
+          "Graues verkaufen, BoE-Grüne und Magiestoffstapel ins Auktionshaus.",
+          "Zurücksetzen – 5 Betretungen pro Stunde."
+        ],
+        "risks": "Die Hexendoktoren der Atal'ai heilen und verhexen; Packs auf den Balkonen verlinken leicht."
+      }
+    },
+    {
+      "spot": "aoe-sunken-temple-dragonkin",
+      "mode": "solo",
+      "run": "15–20 min",
+      "en": {
+        "title": "Sunken Temple dragonkin – mage AoE",
+        "about": "Nightmare dragonkin around the Shade of Eranikus in the lower temple: coin, greens and skinning the large dragons.",
+        "route": [
+          "Left entrance; descend with Slow Fall or Blink and walk the ledge.",
+          "Tag a patrolling dragonkin, Counterspell the second one.",
+          "Drag both to the Shade of Eranikus and stack them.",
+          "AoE them down from behind the line between the two pillars.",
+          "Skin the large dragons, then walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Versunkener Tempel Drachkin – Magier-AoE",
+        "about": "Nachtmahr-Drachkin rund um Eranikus' Schemen im unteren Tempel: Münzen, Grüne und Kürschnern der großen Drachen.",
+        "route": [
+          "Linker Eingang; mit Langsamer Fall oder Blinzeln hinab und den Sims entlang.",
+          "Einen patrouillierenden Drachkin markieren, den zweiten mit Gegenzauber stoppen.",
+          "Beide zu Eranikus' Schemen ziehen und stapeln.",
+          "Von hinter der Linie zwischen den beiden Säulen per AoE erledigen.",
+          "Die großen Drachen kürschnern, hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "rune-brd",
+      "mode": "solo",
+      "run": "~15 min",
+      "en": {
+        "title": "Blackrock Depths – pickpocket lap & five bosses",
+        "about": "Two solo routes: the rogue pickpocket lap and the feral druid five-boss run. Money comes from coin, junkboxes, Runecloth and disenchanted blues.",
+        "route": [
+          "Blackrock Mountain; solo play needs the Shadowforge Key.",
+          "Detention Block: pickpocket every humanoid on the way.",
+          "Ring of Law hall, then the Dark Iron Highway.",
+          "Grim Guzzler: pickpocket the bar crowd, kill the easy bosses.",
+          "Black Vault: Relic Coffers.",
+          "Walk out and reset (druid route: prowl to five bosses, about 15 minutes)."
+        ]
+      },
+      "de": {
+        "title": "Schwarzfelstiefen – Taschendiebstahl-Runde & fünf Bosse",
+        "about": "Zwei Soloruten: die Schurken-Taschendiebstahl-Runde und der Wilder-Druide-Run über fünf Bosse. Das Geld kommt aus Münzen, Schließkassetten, Runenstoff und entzauberten Blauen.",
+        "route": [
+          "Schwarzfels; solo brauchst du den Schlüssel zur Schattenschmiede.",
+          "Gefängnistrakt (Detention Block): unterwegs jeden Humanoiden bestehlen.",
+          "Halle am Ring des Gesetzes (Ring of Law), dann die Dark Iron Highway.",
+          "Kneipe (Grim Guzzler): die Gäste bestehlen, die leichten Bosse töten.",
+          "Schwarzes Gewölbe (Black Vault): Reliktkästen (Relic Coffers).",
+          "Hinauslaufen und zurücksetzen (Druiden-Route: zu fünf Bossen schleichen, etwa 15 Minuten)."
+        ]
+      }
+    },
+    {
+      "spot": "rune-blackrock-spire",
+      "mode": "group",
+      "run": "45–60 min",
+      "en": {
+        "title": "Lower Blackrock Spire – group Runecloth run",
+        "about": "Orcs, trolls and spiders of Lower Blackrock Spire drop Runecloth and many BoE items. A five-player run; Upper Blackrock Spire needs a ten-player raid.",
+        "route": [
+          "Blackrock Mountain, upper part (between Searing Gorge and Burning Steppes).",
+          "Tunnels with Scarshield packs.",
+          "Spider area.",
+          "Smolderthorn troll area with War Master Voone.",
+          "Quartermaster Zigris, Halycon and Overlord Wyrmthalak at the end."
+        ],
+        "todo": [
+          "Full clear with a group; agree on loot rules for the BoEs first.",
+          "Loot every orc and troll for Runecloth.",
+          "Split vendor gold, auction the BoE blues and greens.",
+          "Reset – 5 entries per hour."
+        ],
+        "risks": "Long run with many elites; slow solo."
+      },
+      "de": {
+        "title": "Untere Schwarzfelsspitze – Gruppen-Runenstoff",
+        "about": "Orcs, Trolle und Spinnen der Unteren Schwarzfelsspitze droppen Runenstoff und viele BoE-Items. Ein Run für fünf Spieler; die Obere Schwarzfelsspitze braucht einen Schlachtzug mit zehn.",
+        "route": [
+          "Schwarzfels, oberer Teil (zwischen Sengender Schlucht und Brennender Steppe).",
+          "Tunnel mit Packs der Schmetterschilde.",
+          "Spinnenbereich.",
+          "Bereich der Gluthauer-Trolle mit Kriegsmeister Voone.",
+          "Rüstmeister Zigris, Halycon und Oberanführer Wyrmthalak am Ende."
+        ],
+        "todo": [
+          "Komplett mit Gruppe räumen; vorher Lootregeln für die BoEs absprechen.",
+          "Jeden Orc und Troll auf Runenstoff looten.",
+          "Händlergold teilen, BoE-Blaue und -Grüne ins Auktionshaus.",
+          "Zurücksetzen – 5 Betretungen pro Stunde."
+        ],
+        "risks": "Langer Run mit vielen Elites; solo langsam."
+      }
+    },
+    {
+      "spot": "aoe-dme-lashers",
+      "mode": "solo",
+      "run": "~15 min",
+      "en": {
+        "title": "Dire Maul East – lasher packs & herbs",
+        "about": "The eight normal Whip Lasher packs in the Dire Maul East conservatory: Lasher Root, Thorny Vine and herbs in quick runs between the elite patrols.",
+        "route": [
+          "Dire Maul East entrance in the Warpwood Quarter (Feralas).",
+          "Conservatory: burn the eight lasher packs one at a time between the elite patrols.",
+          "Pick the herbs on the way.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Düsterbruch Ost – Dornenpeitscher & Kräuter",
+        "about": "Die acht normalen Dornenpeitscher-Packs im Wintergarten (Conservatory) von Düsterbruch Ost: Wildschlagwurzel, Dornenranke und Kräuter in schnellen Runs zwischen den Elite-Patrouillen.",
+        "route": [
+          "Eingang Düsterbruch Ost (Feralas, Warpwood Quarter).",
+          "Wintergarten: die acht Dornenpeitscher-Packs nacheinander zwischen den Elite-Patrouillen erledigen.",
+          "Unterwegs die Kräuter pflücken.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "rune-dire-maul",
+      "mode": "solo",
+      "run": "15–20 min",
+      "en": {
+        "title": "Dire Maul East – boss & satyr runs",
+        "about": "Dire Maul East solo runs: shadow priests kite the bosses, warlocks enslave Hellcallers, rogues and druids stealth for herbs and the chest. Satyrs drop Runecloth and Felcloth.",
+        "route": [
+          "Dire Maul East entrance in the Warpwood Quarter (Feralas).",
+          "Satyr packs to Zevrim Thornhoof.",
+          "Hydrospawn, then Lethtendris.",
+          "Alzzin the Wildshaper at the end of the wing.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Düsterbruch Ost – Boss- & Satyr-Runs",
+        "about": "Solo-Runs in Düsterbruch Ost: Schattenpriester kiten die Bosse, Hexenmeister versklaven Höllenrufer der Wildhufe, Schurken und Druiden schleichen zu Kräutern und Truhe. Satyrn droppen Runenstoff und Teufelsstoff.",
+        "route": [
+          "Eingang Düsterbruch Ost (Feralas, Warpwood Quarter).",
+          "Satyrpacks bis Zevrim Dornhuf.",
+          "Hydrobrut, dann Lethtendris.",
+          "Alzzin der Wildformer am Ende des Flügels.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "rune-stratholme",
+      "mode": "both",
+      "run": "30–45 min",
+      "en": {
+        "title": "Stratholme – Runecloth & Righteous Orbs",
+        "about": "Protection paladins clear the streets one pack at a time for Runecloth; groups run the Scarlet side for Righteous Orbs.",
+        "route": [
+          "Main gate in northern Eastern Plaguelands.",
+          "King's Square, then Festival Lane.",
+          "Elders' Square – skip the elite-only Gauntlet.",
+          "Group: Scarlet side to Archivist Galford and Balnazzar.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Stratholme – Runenstoff & Rechtschaffene Kugeln",
+        "about": "Schutz-Paladine räumen die Straßen Pack für Pack für Runenstoff; Gruppen laufen die Scharlachrote Seite für Rechtschaffene Kugeln.",
+        "route": [
+          "Haupttor im Norden der Östlichen Pestländer.",
+          "King's Square, dann Festival Lane.",
+          "Elders' Square – den Gauntlet mit nur Elites auslassen.",
+          "Gruppe: Scharlachrote Seite bis Archivar Galford und Balnazzar.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "rune-scholomance",
+      "mode": "both",
+      "run": "10–15 min solo",
+      "en": {
+        "title": "Scholomance – Dark Runes & recipes",
+        "about": "Elemental shamans clear two rooms solo for Dark Runes; groups do full clears for the valuable recipes. Humanoids drop Runecloth.",
+        "route": [
+          "Scholomance on Caer Darrow (Western Plaguelands); needs the Skeleton Key.",
+          "Solo: Chamber of Summoning and the hall beside it (Dark Summoners, Necromancers).",
+          "Group: full clear to Ras Frostwhisper and Darkmaster Gandling.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Scholomance – Dunkle Runen & Rezepte",
+        "about": "Elementar-Schamanen räumen zwei Räume allein für Dunkle Runen; Gruppen machen volle Runs für die wertvollen Rezepte. Humanoide droppen Runenstoff.",
+        "route": [
+          "Scholomance auf Caer Darrow (Westliche Pestländer); braucht den Skelettschlüssel.",
+          "Solo: Beschwörungskammer (Chamber of Summoning) und die Halle daneben (Dunkle Beschwörer, Totenbeschwörer).",
+          "Gruppe: kompletter Run bis Ras Frostraunen und Dunkelmeister Gandling.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "aoe-dmn-hounds",
+      "mode": "solo",
+      "run": "~15 min",
+      "en": {
+        "title": "Dire Maul North – mastiff courtyard",
+        "about": "Gordok Mastiffs in the Dire Maul North courtyard: the main frost-mage dungeon farm at 60, with Rugged Leather from skinning plus vendor drops.",
+        "route": [
+          "Dire Maul North entrance (Gordok wing); needs the Crescent Key.",
+          "Go up onto the wall above the courtyard.",
+          "Pull the mastiff packs from behind a pillar while the patrol is away.",
+          "Stack them in a corner and AoE them; kite Guard Mol'dar.",
+          "Skin every mastiff, walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Düsterbruch Nord – Mastiffhof",
+        "about": "Mastiffs der Gordok im Hof von Düsterbruch Nord: die wichtigste Frostmagier-Dungeonfarm mit 60, mit Unverwüstlichem Leder vom Kürschnern plus Händlerdrops.",
+        "route": [
+          "Eingang Düsterbruch Nord (Gordok-Flügel); braucht den Mondsichelschlüssel.",
+          "Auf die Mauer über dem Hof steigen.",
+          "Die Mastiffpacks hinter einer Säule hervorziehen, während die Patrouille weg ist.",
+          "In einer Ecke stapeln und per AoE erledigen; Wache Mol'dar kiten.",
+          "Jeden Mastiff kürschnern, hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "spot": "gold-dmn-tribute",
+      "mode": "solo",
+      "run": "10–15 min",
+      "en": {
+        "title": "Dire Maul North – tribute run",
+        "about": "Sneak through the ogre wing, kill only King Gordok while his guards live, and open the Gordok Tribute chest. Rated the best-paying solo hunter farm at 60 in the Forever guides.",
+        "route": [
+          "Dire Maul North entrance; needs the Crescent Key.",
+          "Sneak past the guard packs – every guard you kill lowers the tribute.",
+          "Throne room: park the pet, pull King Gordok alone.",
+          "Kill Gordok and open the Gordok Tribute chest.",
+          "Walk out and reset."
+        ]
+      },
+      "de": {
+        "title": "Düsterbruch Nord – Tributrun",
+        "about": "Durch den Ogerflügel schleichen, nur König Gordok töten, solange seine Wachen leben, und die Gordok-Tributtruhe öffnen. Laut den Forever-Guides die bestbezahlte Solo-Jägerfarm mit 60.",
+        "route": [
+          "Eingang Düsterbruch Nord; braucht den Mondsichelschlüssel.",
+          "An den Wachpacks vorbeischleichen – jede getötete Wache senkt den Tribut.",
+          "Thronsaal: Begleiter parken, König Gordok allein ziehen.",
+          "Gordok töten und die Gordok-Tributtruhe öffnen.",
+          "Hinauslaufen und zurücksetzen."
+        ]
+      }
+    }
+  ]
+}

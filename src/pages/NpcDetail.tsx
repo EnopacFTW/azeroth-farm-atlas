@@ -1,13 +1,15 @@
 import { useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { MapPinPlus } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { WorldMap, type MapMarker } from '@/components/WorldMap';
 import { LootTables } from '@/components/LootTable';
 import { SourceBadge } from '@/components/data';
-import { Badge, Empty, ErrorBox, Panel, Select, Spinner } from '@/components/ui';
+import { Badge, Button, Empty, ErrorBox, Panel, Select, Spinner } from '@/components/ui';
 import { api } from '@/services/tauri';
 import { useActiveProfile, useQuotes } from '@/services/hooks';
 import { XpPanel } from '@/components/XpPanel';
+import { ModelViewer } from '@/components/ModelViewer';
 import { WowheadButton } from '@/components/Wowhead';
 import { formatCopper } from '@/domain/money';
 import { nm, nmAlt, title, tr } from '@/i18n';
@@ -25,6 +27,7 @@ export function NpcDetailPage() {
   const itemIds = useMemo(() => [...new Set<number>((q.data?.loot ?? []).filter((l: any) => l.rate == null || l.rate > 0.005).map((l: any) => l.itemId))], [q.data]);
   const quotes = useQuotes(itemIds);
   const { profile } = useActiveProfile();
+  const nav = useNavigate();
   if (q.isLoading) return <div className="p-6"><Spinner /></div>;
   if (q.error) return <div className="p-6"><ErrorBox error={q.error} /></div>;
   const n = q.data.npc;
@@ -36,7 +39,12 @@ export function NpcDetailPage() {
     <div className="h-full overflow-y-auto">
       <div className="mx-auto max-w-[1400px] space-y-4 p-5">
         <div>
-          <h1 className="flex flex-wrap items-center gap-2 font-display text-[20px] font-semibold text-ink">{nm(n)} {n.subName && <span className="text-[14px] text-muted">‹{n.subName}›</span>}<WowheadButton kind="npc" id={n.id} /></h1>
+          <h1 className="flex flex-wrap items-center gap-2 font-display text-[20px] font-semibold text-ink">{nm(n)} {n.subName && <span className="text-[14px] text-muted">‹{n.subName}›</span>}<WowheadButton kind="npc" id={n.id} />
+            {activeZone != null && (
+              <Button size="sm" className="ml-auto" onClick={() => nav(`/my-spots/new?zone=${activeZone}&npcs=${n.id}`)} title={tr('Eigenen Spot mit diesem Mob in der gezeigten Zone anlegen', 'Create your own spot with this mob in the shown zone')}>
+                <MapPinPlus className="size-3.5" /> {tr('Eigener Spot', 'Own spot')}
+              </Button>
+            )}</h1>
           <p className="text-[12.5px] text-faint">{nmAlt(n) ? `${nmAlt(n)} · ` : ''}NPC-ID <span className="selectable">{n.id}</span></p>
           <div className="mt-2 flex flex-wrap gap-1.5">
             <Badge>Level {n.levelMin}–{n.levelMax}</Badge>
@@ -62,6 +70,11 @@ export function NpcDetailPage() {
             )}
           </div>
           <div className="space-y-4">
+            {n.displayIds?.length ? (
+              <Panel title={tr('3D-Modell', '3D model')}>
+                <ModelViewer displayIds={n.displayIds} label={nm(n)} className="h-[280px]" />
+              </Panel>
+            ) : null}
             {profile && n.hostile && n.levelMin != null && (
               <XpPanel level={profile.level} mobs={[{ levelMin: n.levelMin, levelMax: n.levelMax, rank: n.rank, xpMult: n.xpMult, spawns: 1 }]} />
             )}
