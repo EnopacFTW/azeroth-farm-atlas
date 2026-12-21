@@ -268,9 +268,97 @@
       }
     },
     {
+      "spot": "zf-bosses",
+      "mode": "solo",
+      "run": "12–20 min",
+      "kind": "boss",
+      "bosses": [
+        "Theka the Martyr",
+        "Witch Doctor Zum'rah",
+        "Hydromancer Velratha",
+        "Antu'sul",
+        "Chief Ukorz Sandscalp",
+        "Ruuzlu"
+      ],
+      "en": {
+        "title": "Zul'Farrak – boss loot run",
+        "about": "You come for the bosses, not the trash: kill each boss, take its drops and sell or disenchant them, then reset. A level-60 character in boss gear does it solo; paladins, feral druids and warriors report it in the Forever sources. Route stations follow the Classic layout of Zul'Farrak.",
+        "prep": [
+          "Level 58–60 with gear that can take a 44–48 elite in a long fight; repair and empty your bags in Gadgetzan first.",
+          "Mallet of Zul'Farrak (once, only for Gahz'rilla): take the Sacred Mallet from Qiaga the Keeper on the top altar of Jintha'Alor (Hinterlands) and use it at the Altar of Zul there to turn it into the Mallet.",
+          "Set your hearthstone in Gadgetzan – Zul'Farrak's entrance is in the north-west of Tanaris.",
+          "Know the lockout: Classic allows 5 new instances per hour; plan short loops around it."
+        ],
+        "route": [
+          "Enter Zul'Farrak and clear only the packs that stand in your way.",
+          "Theka the Martyr in his hut on the way up to the graveyard: clear the scarabs around the hut first, then pull him.",
+          "Witch Doctor Zum'rah on the graveyard hill: pull him off the hill; kill his Ward of Zum'rah totem at once – the graves keep raising zombies while you fight.",
+          "Hydromancer Velratha at the sacred pool behind the graveyard: pull her away from the water's edge and kill her before her guards add up.",
+          "Gahz'rilla: strike the gong at the pool with the Mallet, fight her on dry ground and stay out of melee range when she slams. (Optional – skip without the Mallet.)",
+          "Antu'sul in the basilisk basin: clear the basin first – he calls basilisk broodlings during the fight.",
+          "Short loop ends here: walk out and reset. Long loop: continue with the pyramid.",
+          "Pyramid event (long loop): kill the Sandfury Executioner for his key, open Sergeant Bly's cage and hold the pyramid stairs against the troll waves; Nekrum Gutchewer and Shadowpriest Sezz'ziz come with the last wave.",
+          "Chief Ukorz Sandscalp and Ruuzlu at the top of the stairs behind the pyramid: they fight together – go in at full health with your cooldowns.",
+          "Loot everything, walk out and reset the instance."
+        ],
+        "todo": [
+          "Loot every boss and every chest on the way.",
+          "Repair after each loop – long boss fights cost durability.",
+          "Track your own gold per hour over a few loops; the reported rates come from single creators."
+        ],
+        "sell": [
+          "Grey and green items: vendor.",
+          "Blue boss drops: sell bind-on-equip blues on the auction house; disenchant the rest (with Enchanting, creators report clearly more per hour) or vendor them.",
+          "Shards and essences from disenchanting: auction house.",
+          "Runecloth and other cloth from the trash you had to kill: auction house or vendor."
+        ],
+        "risks": "Long elite fights solo – Zum'rah's zombies and Antu'sul's broodlings can overwhelm an undergeared character. The pyramid event pulls many trolls at once. Rates are creator reports and differ with and without Enchanting."
+      },
+      "de": {
+        "title": "Zul'Farrak – Boss-Loot-Run",
+        "about": "Du kommst wegen der Bosse, nicht wegen des Trashs: jeden Boss töten, seine Drops mitnehmen und verkaufen oder entzaubern, dann zurücksetzen. Ein Charakter auf 60 mit Boss-Ausrüstung schafft das solo; Paladine, Wilde Druiden und Krieger berichten davon in den Forever-Quellen. Die Stationen folgen dem Classic-Aufbau von Zul'Farrak.",
+        "prep": [
+          "Stufe 58–60 mit Ausrüstung, die einen langen Kampf gegen einen Elite der Stufe 44–48 aushält; vorher in Gadgetzan reparieren und die Taschen leeren.",
+          "Schlaghammer von Zul'Farrak (einmalig, nur für Gahz'rilla): den Hochheiligen Schlaghammer bei Qiaga der Bewahrerin auf dem obersten Altar von Jintha'Alor (Hinterland) holen und am Altar von Zul dort in den Schlaghammer verwandeln.",
+          "Ruhestein in Gadgetzan setzen – der Eingang von Zul'Farrak liegt im Nordwesten von Tanaris.",
+          "Die Sperre kennen: Classic erlaubt 5 neue Instanzen pro Stunde; kurze Runden darum herum planen."
+        ],
+        "route": [
+          "Zul'Farrak betreten und nur die Packs räumen, die im Weg stehen.",
+          "Theka der Märtyrer in seiner Hütte auf dem Weg hoch zum Friedhof: zuerst die Skarabäen um die Hütte räumen, dann ihn ziehen.",
+          "Hexendoktor Zum'rah auf dem Friedhofshügel: ihn vom Hügel ziehen; seinen Totem (Zauberschutz von Zum'rah) sofort töten – die Gräber erwecken während des Kampfs weiter Zombies.",
+          "Wasserbeschwörerin Velratha am heiligen Teich hinter dem Friedhof: sie vom Wasserrand wegziehen und töten, bevor ihre Wachen dazukommen.",
+          "Gahz'rilla: mit dem Schlaghammer den Gong am Teich schlagen, auf trockenem Boden kämpfen und bei ihrem Stampfer aus dem Nahkampf gehen. (Optional – ohne Schlaghammer auslassen.)",
+          "Antu'sul im Basiliskenbecken: zuerst das Becken räumen – er ruft während des Kampfs Brutlinge von Sul'lithuz herbei.",
+          "Hier endet die kurze Runde: hinauslaufen und zurücksetzen. Lange Runde: weiter zur Pyramide.",
+          "Pyramiden-Event (lange Runde): den Henker der Sandfury für seinen Schlüssel töten, Sergeant Blys Käfig öffnen und die Pyramidentreppe gegen die Trollwellen halten; Nekrum der Ausweider und Schattenpriester Sezz'ziz kommen mit der letzten Welle.",
+          "Häuptling Ukorz Sandscalp und Ruuzlu oben an der Treppe hinter der Pyramide: sie kämpfen zusammen – mit voller Gesundheit und allen Abklingzeiten rein.",
+          "Alles looten, hinauslaufen und die Instanz zurücksetzen."
+        ],
+        "todo": [
+          "Jeden Boss und jede Truhe unterwegs looten.",
+          "Nach jeder Runde reparieren – lange Bosskämpfe kosten Haltbarkeit.",
+          "Über ein paar Runden dein eigenes Gold pro Stunde mitschreiben; die berichteten Werte stammen von einzelnen Creatorn."
+        ],
+        "sell": [
+          "Graue und grüne Gegenstände: beim Händler verkaufen.",
+          "Blaue Bossdrops: beim Anlegen gebundene Blaue ins Auktionshaus; den Rest entzaubern (mit Verzauberkunst berichten Creator deutlich mehr pro Stunde) oder verkaufen.",
+          "Splitter und Essenzen aus dem Entzaubern: Auktionshaus.",
+          "Runenstoff und anderer Stoff vom nötigen Trash: Auktionshaus oder Händler."
+        ],
+        "risks": "Lange Elitekämpfe solo – Zum'rahs Zombies und Antu'suls Brutlinge von Sul'lithuz können einen schwach ausgerüsteten Charakter überrennen. Das Pyramiden-Event zieht viele Trolle auf einmal. Die Werte sind Creator-Berichte und unterscheiden sich mit und ohne Verzauberkunst."
+      }
+    },
+    {
       "spot": "aoe-maraudon",
       "mode": "solo",
       "run": "9–17 min",
+      "kind": "boss",
+      "bosses": [
+        "Rotgrip",
+        "Landslide",
+        "Princess Theradras"
+      ],
       "en": {
         "title": "Maraudon – Princess boss runs",
         "about": "Solo boss runs to the end of Maraudon with the Scepter of Celebras, which skips almost the whole dungeon. Almost every class has a route; mages also AoE the larva packs.",
@@ -281,6 +369,16 @@
           "Landslide (optional).",
           "Princess Theradras in Zaetar's Grave.",
           "Leave and reset – not in the water. Mage alternative: orange portal, larva packs in Noxious Hollow, out via the purple portal."
+        ],
+        "prep": [
+          "Level 58–60 for solo boss runs (the guides rate it at 60).",
+          "Scepter of Celebras (once): take the quest from Cavindra at the Maraudon entrance, get the Celebrian Rod from Noxxion (purple side) and the Celebrian Diamond from Lord Vyletongue (orange side), kill Celebras the Cursed and let Celebras the Redeemed make the Scepter.",
+          "Repair and empty your bags – Maraudon is far from a vendor."
+        ],
+        "sell": [
+          "Grey and green items: vendor.",
+          "Boss blues: auction house if bind-on-equip, otherwise disenchant or vendor.",
+          "Shards from disenchanting: auction house."
         ]
       },
       "de": {
@@ -293,6 +391,16 @@
           "Erdrutsch (optional).",
           "Prinzessin Theradras am Ende (Zaetar's Grave).",
           "Raus und zurücksetzen – nicht im Wasser. Magier-Alternative: durchs orange Portal, die Larvenpacks dahinter (Noxious Hollow) per AoE, raus durchs violette Portal."
+        ],
+        "prep": [
+          "Stufe 58–60 für Solo-Bossruns (die Guides bewerten es mit 60).",
+          "Szepter von Celebras (einmalig): die Quest bei Cavindra am Eingang von Maraudon annehmen, die Celebriangriff (Celebrian Rod) von Noxxion (violette Seite) und den Celebriandiamanten von Lord Schlangenzunge (orange Seite) holen, Celebras den Verfluchten töten und Celebras den Erlösten das Szepter herstellen lassen.",
+          "Reparieren und Taschen leeren – Maraudon ist weit weg vom Händler."
+        ],
+        "sell": [
+          "Graue und grüne Gegenstände: beim Händler verkaufen.",
+          "Blaue Bossdrops: beim Anlegen gebundene ins Auktionshaus, sonst entzaubern oder verkaufen.",
+          "Splitter aus dem Entzaubern: Auktionshaus."
         ]
       }
     },
@@ -368,6 +476,7 @@
       "spot": "rune-brd",
       "mode": "solo",
       "run": "~15 min",
+      "kind": "stealth",
       "en": {
         "title": "Blackrock Depths – pickpocket lap & five bosses",
         "about": "Two solo routes: the rogue pickpocket lap and the feral druid five-boss run. Money comes from coin, junkboxes, Runecloth and disenchanted blues.",
@@ -378,7 +487,18 @@
           "Grim Guzzler: pickpocket the bar crowd, kill the easy bosses.",
           "Black Vault: Relic Coffers.",
           "Walk out and reset (druid route: prowl to five bosses, about 15 minutes)."
-        ]
+        ],
+        "prep": [
+          "Level 60 recommended; rogues need Pick Pocket and, for the creator route, Lockpicking 250.",
+          "Shadowforge Key for the inner doors if you cannot pick them (quest chain from Franclorn Forgewright's ghost in Blackrock Mountain).",
+          "Empty bags – junkboxes, Runecloth and blues fill them quickly."
+        ],
+        "sell": [
+          "Coin from pickpocketing goes straight into your purse.",
+          "Open the junkboxes (Lockpicking) and vendor the contents.",
+          "Runecloth: auction house. Blues: auction house if bind-on-equip, otherwise disenchant (the feral rates assume Enchanting) or vendor."
+        ],
+        "risks": "A death costs about ten minutes of run time. The pickpocket-only rate is lower than the rate with boss kills; one directory marks the route as tuned down."
       },
       "de": {
         "title": "Schwarzfelstiefen – Taschendiebstahl-Runde & fünf Bosse",
@@ -390,7 +510,18 @@
           "Kneipe (Grim Guzzler): die Gäste bestehlen, die leichten Bosse töten.",
           "Schwarzes Gewölbe (Black Vault): Reliktkästen (Relic Coffers).",
           "Hinauslaufen und zurücksetzen (Druiden-Route: zu fünf Bossen schleichen, etwa 15 Minuten)."
-        ]
+        ],
+        "prep": [
+          "Stufe 60 empfohlen; Schurken brauchen Taschendiebstahl und für die Creator-Route Schlossknacken 250.",
+          "Schlüssel zur Schattenschmiede für die inneren Türen, wenn du sie nicht knacken kannst (Questreihe vom Geist von Franclorn Forgewright im Schwarzfels).",
+          "Taschen leeren – Schließkassetten, Runenstoff und Blaue füllen sie schnell."
+        ],
+        "sell": [
+          "Münzen aus dem Taschendiebstahl landen direkt im Geldbeutel.",
+          "Die Schließkassetten öffnen (Schlossknacken) und den Inhalt verkaufen.",
+          "Runenstoff: Auktionshaus. Blaue: beim Anlegen gebundene ins Auktionshaus, sonst entzaubern (die Druiden-Werte setzen Verzauberkunst voraus) oder verkaufen."
+        ],
+        "risks": "Ein Tod kostet etwa zehn Minuten Laufzeit. Nur mit Taschendiebstahl ist der Wert niedriger als mit Bosskills; ein Verzeichnis führt die Route als abgeschwächt."
       }
     },
     {
@@ -463,26 +594,55 @@
       "spot": "rune-dire-maul",
       "mode": "solo",
       "run": "15–20 min",
+      "kind": "boss",
+      "bosses": [
+        "Zevrim Thornhoof",
+        "Hydrospawn",
+        "Lethtendris",
+        "Alzzin the Wildshaper"
+      ],
       "en": {
         "title": "Dire Maul East – boss & satyr runs",
         "about": "Dire Maul East solo runs: shadow priests kite the bosses, warlocks enslave Hellcallers, rogues and druids stealth for herbs and the chest. Satyrs drop Runecloth and Felcloth.",
         "route": [
           "Dire Maul East entrance in the Warpwood Quarter (Feralas).",
-          "Satyr packs to Zevrim Thornhoof.",
-          "Hydrospawn, then Lethtendris.",
+          "Pusillin runs ahead at the entrance – follow him through the wing and kill him at the end of his run for the Crescent Key (needed for Dire Maul North).",
+          "Satyr packs to Zevrim Thornhoof; warlocks enslave a Hellcaller as their tank.",
+          "Hydrospawn in the pool room, then Lethtendris with her imp.",
           "Alzzin the Wildshaper at the end of the wing.",
-          "Walk out and reset."
+          "Walk out and reset (warlock route about 22 minutes per run)."
+        ],
+        "prep": [
+          "Level 60.",
+          "Warlocks: Soul Shards for Enslave Demon and enough to resummon.",
+          "Empty bags for Runecloth and Felcloth."
+        ],
+        "sell": [
+          "Runecloth and Felcloth from the satyrs: auction house.",
+          "Boss blues: auction house if bind-on-equip, otherwise disenchant or vendor.",
+          "Everything else: vendor."
         ]
       },
       "de": {
         "title": "Düsterbruch Ost – Boss- & Satyr-Runs",
         "about": "Solo-Runs in Düsterbruch Ost: Schattenpriester kiten die Bosse, Hexenmeister versklaven Höllenrufer der Wildhufe, Schurken und Druiden schleichen zu Kräutern und Truhe. Satyrn droppen Runenstoff und Teufelsstoff.",
         "route": [
-          "Eingang Düsterbruch Ost (Feralas, Warpwood Quarter).",
-          "Satyrpacks bis Zevrim Dornhuf.",
-          "Hydrobrut, dann Lethtendris.",
+          "Eingang Düsterbruch Ost im Warpwood Quarter (Feralas).",
+          "Pusillin läuft am Eingang voraus – ihm durch den Flügel folgen und ihn am Ende seiner Flucht für den Mondsichelschlüssel töten (für Düsterbruch Nord).",
+          "Satyrpacks bis Zevrim Dornhuf; Hexenmeister versklaven einen Höllenrufer als Tank.",
+          "Hydrobrut im Beckenraum, dann Lethtendris mit ihrem Wichtel.",
           "Alzzin der Wildformer am Ende des Flügels.",
-          "Hinauslaufen und zurücksetzen."
+          "Hinauslaufen und zurücksetzen (Hexenmeister-Route etwa 22 Minuten pro Run)."
+        ],
+        "prep": [
+          "Stufe 60.",
+          "Hexenmeister: Seelensplitter für Dämonensklave und zum Neubeschwören.",
+          "Taschen leeren für Runenstoff und Teufelsstoff."
+        ],
+        "sell": [
+          "Runenstoff und Teufelsstoff von den Satyrn: Auktionshaus.",
+          "Blaue Bossdrops: beim Anlegen gebundene ins Auktionshaus, sonst entzaubern oder verkaufen.",
+          "Alles andere: Händler."
         ]
       }
     },
@@ -569,6 +729,10 @@
       "spot": "gold-dmn-tribute",
       "mode": "solo",
       "run": "10–15 min",
+      "kind": "boss",
+      "bosses": [
+        "King Gordok"
+      ],
       "en": {
         "title": "Dire Maul North – tribute run",
         "about": "Sneak through the ogre wing, kill only King Gordok while his guards live, and open the Gordok Tribute chest. Rated the best-paying solo hunter farm at 60 in the Forever guides.",
@@ -578,7 +742,17 @@
           "Throne room: park the pet, pull King Gordok alone.",
           "Kill Gordok and open the Gordok Tribute chest.",
           "Walk out and reset."
-        ]
+        ],
+        "prep": [
+          "Level 60 hunter (the route is written for hunters).",
+          "Crescent Key: kill Pusillin at the end of his run through Dire Maul East.",
+          "Empty bags for the tribute."
+        ],
+        "sell": [
+          "Tribute chest: coin, cloth and consumables – vendor or auction house.",
+          "Blues from King Gordok and the tribute: auction house if bind-on-equip, otherwise disenchant or vendor."
+        ],
+        "risks": "Sources conflict: a later guide quotes 55–90 g/h, an older directory marks the farm as tuned down. Every guard you kill lowers the tribute."
       },
       "de": {
         "title": "Düsterbruch Nord – Tributrun",
@@ -589,7 +763,17 @@
           "Thronsaal: Begleiter parken, König Gordok allein ziehen.",
           "Gordok töten und die Gordok-Tributtruhe öffnen.",
           "Hinauslaufen und zurücksetzen."
-        ]
+        ],
+        "prep": [
+          "Jäger auf Stufe 60 (die Route ist für Jäger geschrieben).",
+          "Mondsichelschlüssel: Pusillin am Ende seiner Flucht durch Düsterbruch Ost töten.",
+          "Taschen leeren für den Tribut."
+        ],
+        "sell": [
+          "Tributtruhe: Münzen, Stoff und Verbrauchsgüter – Händler oder Auktionshaus.",
+          "Blaue von König Gordok und aus dem Tribut: beim Anlegen gebundene ins Auktionshaus, sonst entzaubern oder verkaufen."
+        ],
+        "risks": "Die Quellen widersprechen sich: ein neuerer Guide nennt 55–90 g/h, ein älteres Verzeichnis führt die Farm als abgeschwächt. Jede getötete Wache senkt den Tribut."
       }
     }
   ]

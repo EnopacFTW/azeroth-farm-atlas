@@ -1,6 +1,6 @@
 {
   "seedSchemaVersion": 5,
-  "builtAt": "2026-12-14T14:55:15.642Z",
+  "builtAt": "2026-12-21T22:18:03.903Z",
   "sources": [
     {
       "id": "questiedb_forever",
@@ -31,7 +31,7 @@
       "name": "Zonen-Metadaten (manuell kuratiert)",
       "url": "scripts/data/zones.json",
       "license": "Projektlizenz (GPL-3.0)",
-      "version": "2026-12-14",
+      "version": "2026-12-21",
       "reliability": "manual_unverified"
     },
     {
@@ -47,7 +47,7 @@
       "name": "Community-Farmguides (recherchiert)",
       "url": "scripts/data/community-spots.json",
       "license": "Fakten mit Quellenlink",
-      "version": "2026-12-14",
+      "version": "2026-12-21",
       "reliability": "manual_unverified"
     }
   ],
@@ -61,81 +61,81 @@
     "lootRows": 316092,
     "lootRowsForeverRelation": 161687,
     "lootRowsClassicWithRate": 154405,
-    "spots": 1922,
+    "spots": 1983,
     "spotsByKind": {
       "fishing_pool": 10,
       "fishing_zone": 37,
-      "instance_run": 19,
-      "mob_cluster": 1125,
+      "instance_run": 20,
+      "mob_cluster": 1185,
       "mob_scattered": 48,
       "node_zone": 395,
       "rare_mob": 288
     },
     "curatedRoutes": 0,
-    "communitySpots": 216,
+    "communitySpots": 287,
     "skippedLootReferences": 19125
   },
   "coverage": {
     "1-10": {
-      "xp": 201,
+      "xp": 203,
       "gold": 112,
-      "cloth": 111,
-      "skinning": 74,
+      "cloth": 112,
+      "skinning": 76,
       "mining": 5,
       "herbalism": 20,
       "fishing": 7,
       "rare": 19
     },
     "11-20": {
-      "xp": 328,
-      "gold": 197,
-      "cloth": 193,
-      "skinning": 114,
+      "xp": 341,
+      "gold": 203,
+      "cloth": 201,
+      "skinning": 118,
       "mining": 37,
       "herbalism": 70,
       "fishing": 19,
       "rare": 62
     },
     "21-30": {
-      "xp": 278,
-      "gold": 168,
-      "cloth": 158,
-      "skinning": 104,
+      "xp": 288,
+      "gold": 173,
+      "cloth": 164,
+      "skinning": 108,
       "mining": 57,
       "herbalism": 76,
       "fishing": 19,
       "rare": 98
     },
     "31-40": {
-      "xp": 287,
-      "gold": 160,
-      "cloth": 133,
-      "skinning": 112,
+      "xp": 300,
+      "gold": 166,
+      "cloth": 137,
+      "skinning": 117,
       "mining": 70,
       "herbalism": 84,
       "fishing": 13,
-      "rare": 193
+      "rare": 194
     },
     "41-50": {
-      "xp": 302,
-      "gold": 174,
-      "cloth": 121,
-      "skinning": 125,
+      "xp": 319,
+      "gold": 183,
+      "cloth": 127,
+      "skinning": 135,
       "mining": 66,
       "herbalism": 78,
       "fishing": 13,
       "rare": 204
     },
     "51-60": {
-      "xp": 309,
-      "gold": 205,
-      "cloth": 143,
-      "skinning": 124,
-      "mining": 68,
+      "xp": 324,
+      "gold": 214,
+      "cloth": 148,
+      "skinning": 127,
+      "mining": 69,
       "herbalism": 78,
       "fishing": 15,
-      "rare": 218
+      "rare": 219
     }
   },
-  "seedSha256": "7ed2feb777cb7c905c01fb8fcf76e74b05cf40285096bd2fac10aa896067c806"
+  "seedSha256": "5822ae4c9e2e6bd0a1cabece12d57829742b23fd42a0560bdd1259349baf76e2"
 }

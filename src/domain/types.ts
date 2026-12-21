@@ -89,17 +89,37 @@ export interface GuideText {
   classes?: Partial<Record<ClassId, string>>;
   risks?: string;
   forever?: string;
+  /** what to get or do once before farming (keys, quests, skills) */
+  prep?: string[];
+  /** what to do with the loot */
+  sell?: string[];
   /** language-specific badge texts; fall back to the guide's top-level values */
   pack?: string;
   respawn?: string;
   gph?: string;
   levels?: string;
 }
+/** Research status of a farm: who reported it and whether it still holds in Forever. */
+export type ResearchStatus = 'creator' | 'forever' | 'pre_tuning' | 'conflicting' | 'unconfirmed' | 'classic' | 'nerfed';
+/** One reported gold/hour figure from the research export; never measured by the app. */
+export interface ReportedRate {
+  g: [number] | [number, number];
+  /** measured = creator average, claim = creator headline, peak = best single hour, guide/estimate/player/historical */
+  kind: 'measured' | 'claim' | 'peak' | 'guide' | 'estimate' | 'player' | 'historical';
+  basis: string;
+  date: string | null;
+  specs: string[];
+  hours?: number;
+  site?: string;
+  url?: string;
+}
 export interface SpotGuide {
   pack?: string;
   respawn?: string;
   gph?: string;
   levels?: string;
+  status?: ResearchStatus;
+  reports?: ReportedRate[];
   en: GuideText;
   de: GuideText;
 }

@@ -174,9 +174,9 @@ describe('Klassen-Eignung aus den Farm-Guides', () => {
     for (const r of only) expect(r.spot.classFit?.mage ?? 0).toBeGreaterThanOrEqual(3);
   });
 
-  it('a hunter does not get the mage rating', () => {
-    const hunter = rankSpots({ ...mage, class: 'hunter' }, candidates(42), f({ objectives: ['xp'] }));
-    const ww = hunter.find((r) => r.spot.id === 'community:mageweave-tanaris-wastewander');
+  it('a class the guides do not rate gets no class factor', () => {
+    const shaman = rankSpots({ ...mage, class: 'shaman' }, candidates(42), f({ objectives: ['xp'] }));
+    const ww = shaman.find((r) => r.spot.id === 'community:mageweave-tanaris-wastewander');
     expect(ww?.factors.find((x) => x.key === 'class')).toBeUndefined();
   });
 });

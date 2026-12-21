@@ -81,8 +81,15 @@ export interface UserSpot { id: string; title: string; zoneId: number; levelMin?
 export const isUserSpot = (id: string | null | undefined) => !!id?.startsWith('user:');
 
 /** Dungeon farm page entry (texts per language, own wording; times reported by guides). */
-export interface DungeonFarmText { title: string; about: string; route: string[]; todo?: string[]; risks?: string }
-export interface DungeonFarmInfo { mode: 'solo' | 'group' | 'both'; run?: string; en: DungeonFarmText; de: DungeonFarmText }
+export interface DungeonFarmText { title: string; about: string; route: string[]; todo?: string[]; risks?: string; prep?: string[]; sell?: string[] }
+export interface DungeonFarmInfo {
+  mode: 'solo' | 'group' | 'both'; run?: string;
+  /** boss = kill the bosses and sell their loot, trash = pack clearing, stealth = sneak/pickpocket route */
+  kind?: 'boss' | 'trash' | 'stealth' | 'mixed';
+  /** model: coin + vendor value of the listed bosses' drops per run (Classic drop rates), copper */
+  runVendor?: { copper: number; bosses: number; of: number; partial: boolean };
+  en: DungeonFarmText; de: DungeonFarmText;
+}
 export interface DungeonFarm {
   spotId: string; farm: DungeonFarmInfo; zoneId: number; zone: { nameEn: string; nameDe: string | null; uiMapId: number | null };
   levelMin: number | null; levelMax: number | null; tags: string[]; hasElite: number; farmableBy: 'alliance' | 'horde' | null; npcCount: number;

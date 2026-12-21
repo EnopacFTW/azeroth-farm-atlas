@@ -1,0 +1,291 @@
+{
+  "_doc": "Dungeon farms: research records attached to dungeon spots. Boss-run step-by-step routes live in dungeon-farms.json (prep, route, todo, sell).",
+  "sources": {
+    "yt_zf_spottman": {
+      "site": "YouTube (Spottman)",
+      "title": "Zul'Farrak solo Feral Druid – with and without the event (results at 15:53)",
+      "url": "https://www.youtube.com/watch?v=ABQKm9HmS3s&t=953s",
+      "date": "2026-12-04",
+      "kind": "creator_video"
+    },
+    "yt_zf_pilav": {
+      "site": "YouTube (PILAV TV)",
+      "title": "Zul'Farrak Fury Warrior gold farm (title claim only)",
+      "url": "https://www.youtube.com/watch?v=knYaK6ycY9w",
+      "date": "2026-12-13",
+      "kind": "creator_video_title"
+    },
+    "rd_stealth_bosses": {
+      "site": "Reddit",
+      "title": "Non-competitive gold at 60: ZF and Uldaman stealth boss runs (Druid)",
+      "url": "https://www.reddit.com/r/wowforeverhome/comments/1yn8euo/is_there_a_good_noncompetitive_way_to_get_gold_at/",
+      "date": "2026-12-17",
+      "kind": "community_thread"
+    },
+    "yt_brd_foozy": {
+      "site": "YouTube (Foozy)",
+      "title": "Blackrock Depths pickpocket + bosses, Rogue 60 (Lockpicking 250 at 1:26)",
+      "url": "https://www.youtube.com/watch?v=COf2UaKmQb4",
+      "date": "2026-11-30",
+      "kind": "creator_video"
+    },
+    "yt_dme_warlock": {
+      "site": "YouTube",
+      "title": "Dire Maul East solo Warlock (40–100 g/h title claim)",
+      "url": "https://www.youtube.com/watch?v=xTgZNHdJdZU",
+      "kind": "creator_video_title"
+    },
+    "yt_st_liljaina": {
+      "site": "YouTube (Liljaina)",
+      "title": "Rank 1 Blizzard pull technique (Short, points to the Sunken Temple guide)",
+      "url": "https://www.youtube.com/watch?v=oiRZENQWunE",
+      "date": "2026-12-06",
+      "kind": "creator_short"
+    },
+    "compass_kroldok": {
+      "site": "WoW Forever Compass",
+      "title": "Krol'dok Stronghold – dungeon journal (boss order, keys, 5 resets per hour)",
+      "url": "https://wowforevercompass.com/dungeons/kroldok-stronghold/",
+      "date": "2026-12-10",
+      "kind": "secondary_dungeon_journal"
+    }
+  },
+  "entries": [
+    {
+      "id": "zf-bosses",
+      "rids": [
+        "zf-boss-pala",
+        "zf-boss-druid",
+        "zf-warrior"
+      ],
+      "src": [
+        "yt_zf_spottman",
+        "yt_zf_pilav",
+        "rd_stealth_bosses"
+      ],
+      "new": {
+        "zone": "Zul'Farrak",
+        "mobs": [
+          "Antu'sul",
+          "Theka the Martyr",
+          "Hydromancer Velratha",
+          "Chief Ukorz Sandscalp",
+          "Ruuzlu"
+        ],
+        "exact": true,
+        "objectives": [
+          "gold"
+        ]
+      },
+      "levels": "58–60",
+      "pack": "bosses only",
+      "en": {
+        "how": "Solo boss run through Zul'Farrak at 60: you skip the trash where you can, kill the bosses and sell or disenchant their blue drops. The short loop is five bosses including Gahz'rilla (needs the Mallet of Zul'Farrak); the long loop adds the pyramid event with Nekrum, Sezz'ziz and Chief Ukorz.",
+        "steps": [
+          "Get the Mallet of Zul'Farrak once (Sacred Mallet from Qiaga the Keeper at Jintha'Alor, turned into the Mallet at the Altar of Zul in the Hinterlands).",
+          "Short loop: Theka the Martyr, Antu'sul, Witch Doctor Zum'rah, Hydromancer Velratha and Gahz'rilla at the sacred pool – then walk out and reset.",
+          "Long loop: also do the pyramid event (free Sergeant Bly's crew, hold the stairs), then Nekrum Gutchewer, Shadowpriest Sezz'ziz and Chief Ukorz Sandscalp with Ruuzlu.",
+          "Vendor or disenchant every blue, sell troll Mageweave in stacks; at most 5 entries per hour."
+        ],
+        "classes": {
+          "paladin": "Protection or Retribution: the reference class for the five-boss route (~55–65 g/h average, best hour ~83 g/h reported). Consecration handles Antu'sul's basilisk adds.",
+          "druid": "Feral bear tanks the bosses and prowls past trash; 65–75 g/h without and ~100 g/h with Enchanting (creator claim).",
+          "warrior": "Fury or Protection with consumables; guides estimate 45–55 g/h boss-only, a player reported ~60 g/h for a full clear.",
+          "hunter": "Pet tanks the bosses; no published Forever route."
+        },
+        "risks": "Antu'sul calls basilisk adds and drops a healing ward; Zum'rah raises the graveyard zombies when you engage him; Gahz'rilla freezes and knocks you around. A wipe costs the run.",
+        "forever": "Rates are creator and player reports from December 2026, not measured by us. Route follows the Classic layout of the dungeon."
+      },
+      "de": {
+        "how": "Solo-Bossrun durch Zul'Farrak mit 60: Trash so weit wie möglich auslassen, Bosse töten und deren blaue Drops verkaufen oder entzaubern. Die kurze Runde sind fünf Bosse inklusive Gahz'rilla (braucht den Schlaghammer von Zul'Farrak); die lange Runde nimmt das Pyramiden-Event mit Nekrum, Sezz'ziz und Häuptling Ukorz mit.",
+        "steps": [
+          "Einmalig den Schlaghammer von Zul'Farrak besorgen (Hochheiliger Schlaghammer von Qiaga der Bewahrerin in Jintha'Alor, am Altar von Zul im Hinterland zum Schlaghammer machen).",
+          "Kurze Runde: Theka der Märtyrer, Antu'sul, Hexendoktor Zum'rah, Wasserbeschwörerin Velratha und Gahz'rilla am heiligen Teich – dann hinauslaufen und zurücksetzen.",
+          "Lange Runde: zusätzlich das Pyramiden-Event (Sergeant Blys Trupp befreien, die Treppe halten), danach Nekrum der Ausweider, Schattenpriester Sezz'ziz und Häuptling Ukorz Sandscalp mit Ruuzlu.",
+          "Jedes Blaue verkaufen oder entzaubern, Magiestoff der Trolle stapelweise verkaufen; höchstens 5 Betretungen pro Stunde."
+        ],
+        "classes": {
+          "paladin": "Schutz oder Vergeltung: die Referenzklasse für die Fünf-Boss-Runde (~55–65 g/h im Schnitt, beste Stunde ~83 g/h laut Bericht). Weihe erledigt Antu'suls Basiliskenadds.",
+          "druid": "Wilder Bär tankt die Bosse und schleicht am Trash vorbei; 65–75 g/h ohne und ~100 g/h mit Verzauberkunst (Angabe des Creators).",
+          "warrior": "Furor oder Schutz mit Verbrauchsgütern; Guides schätzen 45–55 g/h nur Bosse, ein Spieler meldete ~60 g/h für den kompletten Durchlauf.",
+          "hunter": "Begleiter tankt die Bosse; keine veröffentlichte Forever-Route."
+        },
+        "risks": "Antu'sul ruft Basiliskenadds und stellt einen Heilungszauberschutz; Zum'rah lässt beim Angriff die Friedhofszombies aufstehen; Gahz'rilla friert ein und schleudert dich herum. Ein Wipe kostet den Run.",
+        "forever": "Raten sind Berichte von Creators und Spielern aus Dezember 2026, nicht von uns gemessen. Die Route folgt dem Classic-Aufbau der Instanz."
+      }
+    },
+    {
+      "id": "aoe-zf-graveyard",
+      "rids": [
+        "zf-graveyard"
+      ]
+    },
+    {
+      "id": "aoe-maraudon",
+      "rids": [
+        "mara-prot-paladin",
+        "mara-feral-druid",
+        "mara-warlock",
+        "mara-shadow-priest",
+        "mara-warrior",
+        "mara-hunter",
+        "mara-trash",
+        "mine-mara"
+      ],
+      "status": "forever"
+    },
+    {
+      "id": "rune-brd",
+      "rids": [
+        "brd-pickpocket",
+        "brd-rogue-boss",
+        "brd-feral",
+        "brd-jail"
+      ],
+      "src": [
+        "yt_brd_foozy"
+      ],
+      "status": "creator"
+    },
+    {
+      "id": "rune-blackrock-spire",
+      "rids": [
+        "lbrs-entry"
+      ],
+      "levels": "55–60",
+      "pack": "trash packs",
+      "en": {
+        "how": "Lower Blackrock Spire: orc and troll packs from the entrance onward with Runecloth – historically a group AoE run; solo is not confirmed in Forever.",
+        "steps": [
+          "Clear the entrance packs as a group, pulling casters around corners.",
+          "Stack the melee orcs for AoE; spider and troll packs come next.",
+          "Loot Runecloth and reset after the first wing."
+        ]
+      },
+      "de": {
+        "how": "Untere Schwarzfelsspitze: Ork- und Trollpacks ab dem Eingang mit Runenstoff – historisch ein AoE-Gruppenrun; solo in Forever nicht bestätigt.",
+        "steps": [
+          "Die Eingangspacks als Gruppe räumen, Zauberer um Ecken ziehen.",
+          "Die Nahkampf-Orks für AoE sammeln; danach folgen Spinnen- und Trollpacks.",
+          "Runenstoff looten und nach dem ersten Flügel zurücksetzen."
+        ]
+      }
+    },
+    {
+      "id": "rune-dire-maul",
+      "rids": [
+        "dme-warlock"
+      ],
+      "src": [
+        "yt_dme_warlock"
+      ],
+      "reports": [
+        {
+          "g": [
+            40,
+            100
+          ],
+          "kind": "claim",
+          "basis": "creator_video_title",
+          "date": null,
+          "specs": [
+            "Affliction/Demonology Warlock"
+          ],
+          "src": "yt_dme_warlock"
+        }
+      ]
+    },
+    {
+      "id": "aoe-dme-lashers",
+      "rids": [
+        "dme-lashers"
+      ]
+    },
+    {
+      "id": "gold-dmn-tribute",
+      "rids": [
+        "dmn-tribute"
+      ]
+    },
+    {
+      "id": "aoe-dmn-hounds",
+      "rids": [
+        "dmn-hyenas"
+      ]
+    },
+    {
+      "id": "silk-uldaman",
+      "rids": [
+        "uldaman-hunter",
+        "mine-ulda"
+      ]
+    },
+    {
+      "id": "aoe-sunken-temple-dragonkin",
+      "rids": [
+        "st-dragonkin"
+      ],
+      "src": [
+        "yt_st_liljaina"
+      ]
+    },
+    {
+      "id": "silk-scarlet-monastery",
+      "rids": [
+        "sm-armory",
+        "sm-cathedral",
+        "sm-library"
+      ]
+    },
+    {
+      "id": "rare-sm-graveyard",
+      "rids": [
+        "sm-graveyard"
+      ]
+    },
+    {
+      "id": "wool-stockade",
+      "rids": [
+        "stockades"
+      ]
+    },
+    {
+      "id": "silk-razorfen-kraul",
+      "rids": [
+        "rfk-boars"
+      ],
+      "levels": "35–60",
+      "pack": "boar section",
+      "en": {
+        "how": "Razorfen Kraul: quilboar with Silk and Wool, plus Agam'ar boar packs that suit AoE once you clearly outlevel them – historically a group route, solo needs testing.",
+        "steps": [
+          "Clear the quilboar on the way in.",
+          "Pull the Agam'ar boar section together and AoE it.",
+          "Loot cloth, walk out and reset."
+        ]
+      },
+      "de": {
+        "how": "Kral der Klingenhauer: Stacheleber mit Seide und Wolle, dazu die Agam'ar-Eberpacks, die sich für AoE eignen, sobald du deutlich darüber bist – historisch eine Gruppenroute, solo noch zu testen.",
+        "steps": [
+          "Die Stacheleber auf dem Weg hinein räumen.",
+          "Den Agam'ar-Eberabschnitt zusammen ziehen und per AoE töten.",
+          "Stoff looten, hinauslaufen und zurücksetzen."
+        ]
+      }
+    },
+    {
+      "id": "rune-stratholme",
+      "rids": [
+        "strat-undead"
+      ]
+    }
+  ],
+  "skip": {
+    "blackmaw-frogs": "Blackmaw Hold is a Forever-only dungeon without spawn data in QuestieDB; status conflicting.",
+    "blackmaw-devotees": "Blackmaw Hold is a Forever-only dungeon without spawn data; route reported nerfed.",
+    "kroldok-prot": "Krol'dok Stronghold (Riverglades) is a Forever-only dungeon without spawn data.",
+    "kroldok-mage": "Krol'dok Stronghold: historical mega-pull, reported nerfed; no spawn data.",
+    "krol-warrior": "Krol'dok Stronghold is a Forever-only dungeon without spawn data.",
+    "ruins-shaman": "Ruins of Lordaeron is a Forever-only dungeon without spawn data."
+  }
+}

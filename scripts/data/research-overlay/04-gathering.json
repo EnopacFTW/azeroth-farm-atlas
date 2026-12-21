@@ -1,0 +1,134 @@
+{
+  "_doc": "Gathering routes (Mining, Herbalism, Fishing). Entries attach to the per-node spots of the zone (nodeType/nodes) like community gathering recommendations; nodeType 'fishing' targets the zone's pools plus its open-water fishing spot.",
+  "entries": [
+    {
+      "id": "ore-badlands-iron", "rids": ["mine-badlands"], "levels": "35–45",
+      "new": { "zone": "Badlands", "nodeType": "ore", "nodes": ["Iron"], "objectives": ["mining", "gold"] },
+      "en": { "how": "Iron circuit along the western and southern Badlands (Mining 125+); the route can extend into Mithril once you have the skill.",
+        "steps": ["Ride the western cliffs south, then along the southern ridge.", "Mine every Iron Deposit; take Mithril and Gold when your skill allows.", "Return north through the centre and repeat."] },
+      "de": { "how": "Eisenrunde entlang des westlichen und südlichen Ödlands (Bergbau 125+); mit genug Skill lässt sich die Route auf Mithril ausweiten.",
+        "steps": ["An den westlichen Klippen nach Süden reiten, dann den Südkamm entlang.", "Jedes Eisenvorkommen abbauen; Mithril und Gold mitnehmen, sobald der Skill reicht.", "Durch die Mitte nach Norden zurück und wiederholen."] }
+    },
+    {
+      "id": "ore-hillsbrad-iron", "rids": ["mine-hills-yeti"], "levels": "30–40",
+      "new": { "zone": "Hillsbrad Foothills", "nodeType": "ore", "nodes": ["Iron"], "objectives": ["mining", "gold"] },
+      "en": { "how": "Iron deposits in Hillsbrad, including the yeti cave north of Southshore (Mining 125+) – the same cave as the yeti leveling farm.",
+        "steps": ["Mine the cave deposits while you clear the yetis.", "Follow the foothills for the outdoor deposits.", "Smelt or sell Iron Ore in stacks."] },
+      "de": { "how": "Eisenvorkommen im Vorgebirge des Hügellands, inklusive der Yetihöhle nördlich von Süderstade (Bergbau 125+) – dieselbe Höhle wie die Yeti-Levelfarm.",
+        "steps": ["Die Höhlenvorkommen abbauen, während du die Yetis räumst.", "Für die Vorkommen draußen den Vorbergen folgen.", "Eisenerz schmelzen oder stapelweise verkaufen."] }
+    },
+    {
+      "id": "ore-hinterlands-mithril", "rids": ["mine-hinter"], "levels": "40–50",
+      "new": { "zone": "The Hinterlands", "nodeType": "ore", "nodes": ["Mithril"], "objectives": ["mining", "gold"] },
+      "en": { "how": "Non-elite Mithril circuit through the Hinterlands (Mining 175+), avoiding the troll cities.",
+        "steps": ["Start at Skulk Rock, then the western hills.", "Circle south and east, skipping Jintha'Alor and Shadra'Alor.", "Mine Truesilver and Gold on the way."] },
+      "de": { "how": "Mithrilrunde ohne Elites durch das Hinterland (Bergbau 175+), an den Trollstädten vorbei.",
+        "steps": ["Am Schleichfels beginnen, dann die westlichen Hügel.", "Nach Süden und Osten im Kreis, Jintha'Alor und Shadra'Alor auslassen.", "Echtsilber und Gold unterwegs mitnehmen."] }
+    },
+    {
+      "id": "ore-needles-iron", "rids": ["mine-thousand"], "levels": "30–40",
+      "new": { "zone": "Thousand Needles", "nodeType": "ore", "nodes": ["Iron"], "objectives": ["mining", "gold"] },
+      "en": { "how": "Iron along the outer canyon walls of Thousand Needles (Mining 125+).",
+        "steps": ["Ride the canyon walls clockwise.", "Mine Iron, Tin and the odd Mithril deposit.", "Repeat the loop."] },
+      "de": { "how": "Eisen an den äußeren Canyonwänden von Tausend Nadeln (Bergbau 125+).",
+        "steps": ["Die Canyonwände im Uhrzeigersinn abreiten.", "Eisen, Zinn und das gelegentliche Mithrilvorkommen abbauen.", "Die Runde wiederholen."] }
+    },
+    {
+      "id": "ore-westfall-copper", "rids": ["mine-westfall"], "levels": "10–18",
+      "new": { "zone": "Westfall", "nodeType": "ore", "nodes": ["Copper", "Tin"], "objectives": ["mining"] },
+      "en": { "how": "Copper and Tin around the Gold Coast Quarry and the Westfall mines – an early Mining route.",
+        "steps": ["Mine the quarry nodes (watch the Defias inside).", "Ride the coast and the hills for the rest.", "Smelt bars for Mining skill or sell ore."] },
+      "de": { "how": "Kupfer und Zinn um den Goldküstensteinbruch und die Minen der Westlichen Ebenen – eine frühe Bergbauroute.",
+        "steps": ["Die Steinbruchvorkommen abbauen (auf die Defias drinnen achten).", "Für den Rest Küste und Hügel abreiten.", "Barren schmelzen für Bergbau-Skill oder Erz verkaufen."] }
+    },
+    {
+      "id": "ore-burning-steppes-thorium", "rids": ["mine-burning"], "levels": "55–60",
+      "en": { "how": "Mixed ore loop around the perimeter of the Burning Steppes: Thorium, Mithril, Iron and Dark Iron (Mining 275+ for Rich Thorium).",
+        "steps": ["Ride the outer edge of the zone.", "Mine every node; Dark Iron needs the right skill.", "Repeat the loop."] },
+      "de": { "how": "Gemischte Erzrunde am Rand der Brennenden Steppe: Thorium, Mithril, Eisen und Dunkeleisen (Bergbau 275+ für reiches Thorium).",
+        "steps": ["Den äußeren Rand der Zone abreiten.", "Jedes Vorkommen abbauen; Dunkeleisen braucht den passenden Skill.", "Die Runde wiederholen."] }
+    },
+    {
+      "id": "ore-epl-thorium", "rids": ["mine-epl"], "levels": "55–60",
+      "en": { "how": "Thorium circuit along the mountain edges of the Eastern Plaguelands (Mining 275+ for Rich Thorium).",
+        "steps": ["Ride the mountain edges.", "Mine Thorium, Mithril and Truesilver.", "Repeat the circuit."] },
+      "de": { "how": "Thoriumrunde an den Bergrändern der Östlichen Pestländer (Bergbau 275+ für reiches Thorium).",
+        "steps": ["Die Bergränder abreiten.", "Thorium, Mithril und Echtsilber abbauen.", "Die Runde wiederholen."] }
+    },
+    {
+      "id": "ore-winterspring-thorium", "rids": ["mine-winter"], "levels": "55–60",
+      "en": { "how": "Thorium circuit through Winterspring (Mining 275+ for the rich veins); elites and difficult terrain.",
+        "steps": ["Follow the valley edges.", "Mine every vein.", "Repeat the circuit."] },
+      "de": { "how": "Thoriumrunde durch Winterquell (Bergbau 275+ für die reichen Adern); Elites und schwieriges Gelände.",
+        "steps": ["Den Talrändern folgen.", "Jede Ader abbauen.", "Die Runde wiederholen."] }
+    },
+    {
+      "id": "herb-teldrassil", "rids": ["herb-teldrassil"], "levels": "5–15",
+      "en": { "how": "Herbalism 1–75 (Alliance) on Teldrassil: Peacebloom, Silverleaf and Earthroot.",
+        "steps": ["Loop from Dolanaar around the lakes.", "Pick every herb.", "Sell stacks or keep them for Alchemy."] },
+      "de": { "how": "Kräuterkunde 1–75 (Allianz) auf Teldrassil: Friedensblume, Silberblatt und Erdwurzel.",
+        "steps": ["Ab Dolanaar um die Seen herum.", "Jedes Kraut pflücken.", "Stapel verkaufen oder für Alchemie behalten."] }
+    },
+    {
+      "id": "herb-mulgore", "rids": ["herb-mulgore"], "levels": "5–15",
+      "en": { "how": "Herbalism 1–75 (Horde) in Mulgore: Peacebloom, Silverleaf and Earthroot, best in the north.",
+        "steps": ["Loop the northern plains.", "Pick every herb.", "Sell stacks or keep them for Alchemy."] },
+      "de": { "how": "Kräuterkunde 1–75 (Horde) in Mulgore: Friedensblume, Silberblatt und Erdwurzel, am besten im Norden.",
+        "steps": ["Die nördlichen Ebenen im Kreis ablaufen.", "Jedes Kraut pflücken.", "Stapel verkaufen oder für Alchemie behalten."] }
+    },
+    {
+      "id": "herb-felwood", "rids": ["herb-felwood"], "levels": "50–60",
+      "en": { "how": "Mid/high herb loop in Felwood (Herbalism 270+ for Dreamfoil): Gromsblood, Dreamfoil, Golden Sansam, Plaguebloom.",
+        "steps": ["Ride the valley north to south.", "Pick everything your skill allows.", "Combine with the satyr or ooze farms."] },
+      "de": { "how": "Mittlere/hohe Kräuterrunde im Teufelswald (Kräuterkunde 270+ für Traumblatt): Gromsblut, Traumblatt, Goldener Sansam, Pestblüte.",
+        "steps": ["Das Tal von Nord nach Süd abreiten.", "Alles pflücken, was der Skill erlaubt.", "Mit den Satyr- oder Schlammerfarmen kombinieren."] }
+    },
+    {
+      "id": "herb-ungoro", "rids": ["herb-ungoro"], "levels": "50–60",
+      "en": { "how": "High herb circuit in Un'Goro Crater: Golden Sansam, Dreamfoil, Mountain Silversage, Sungrass.",
+        "steps": ["Ride the crater rim, then the inner ring.", "Pick everything.", "Repeat."] },
+      "de": { "how": "Hohe Kräuterrunde im Krater von Un'Goro: Goldener Sansam, Traumblatt, Bergsilbersalbei, Sonnengras.",
+        "steps": ["Den Kraterrand abreiten, dann den inneren Ring.", "Alles pflücken.", "Wiederholen."] }
+    },
+    {
+      "id": "fish-alterac-lordamere", "rids": ["fish-lordamere"], "levels": "25–40",
+      "new": { "zone": "Alterac Mountains", "nodeType": "fishing", "objectives": ["fishing"] },
+      "en": { "how": "Lordamere Lake from the Alterac side (Fishing 130 minimum): open-water fishing with lake pools.",
+        "steps": ["Fish from the Alterac shore of the lake.", "Move between pools as they appear.", "Sell the fish or cook them."] },
+      "de": { "how": "Lordamere-See von der Alterac-Seite (Angeln mindestens 130): offenes Gewässer mit Seeschwärmen.",
+        "steps": ["Vom Alterac-Ufer des Sees angeln.", "Zwischen auftauchenden Schwärmen wechseln.", "Fische verkaufen oder kochen."] }
+    },
+    {
+      "id": "fish-tanaris", "rids": ["fish-tanaris", "fish-tanaris-docks"], "levels": "40–60",
+      "new": { "zone": "Tanaris", "nodeType": "fishing", "objectives": ["fishing", "gold"] },
+      "en": { "how": "East coast of Tanaris: wreckage and fish pools along the coast plus open-water fishing at Steamwheedle Port (Fishing 205 minimum, 300 effective; seasonal squid at the docks).",
+        "steps": ["Work the coast south of Steamwheedle Port pool to pool.", "Fish open water at the docks between pool respawns.", "Sell the fish and the wreckage loot."] },
+      "de": { "how": "Ostküste von Tanaris: Wrackteile und Fischschwärme an der Küste plus offenes Gewässer am Dampfdruckpier (Angeln mindestens 205, effektiv 300; saisonal Tintenfisch an den Docks).",
+        "steps": ["Die Küste südlich des Dampfdruckpiers von Schwarm zu Schwarm ablaufen.", "Zwischen den Respawns an den Docks im offenen Wasser angeln.", "Fische und Wrackbeute verkaufen."] }
+    },
+    {
+      "id": "fish-azshara", "rids": ["fish-azshara-ele", "fish-azshara-bay"], "levels": "55–60",
+      "new": { "zone": "Azshara", "nodeType": "fishing", "objectives": ["fishing", "gold"] },
+      "en": { "how": "Azshara: Patches of Elemental Water for Elemental Water (separate from the open ocean) and offshore fishing in the Bay of Storms (Fishing 330 effective).",
+        "steps": ["Fish every Patch of Elemental Water along the coast.", "Between pool respawns fish the Bay of Storms.", "Sell Elemental Water on the auction house."] },
+      "de": { "how": "Azshara: Flecken mit elementarem Wasser für elementares Wasser (getrennt vom offenen Meer) und Hochseeangeln in der Sturmbucht (effektiv Angeln 330).",
+        "steps": ["Jeden Flecken mit elementarem Wasser an der Küste befischen.", "Zwischen den Respawns in der Sturmbucht angeln.", "Elementares Wasser im Auktionshaus verkaufen."] }
+    },
+    {
+      "id": "fish-stonetalon-windshear", "rids": ["fish-windshear"], "levels": "20–30",
+      "new": { "zone": "Stonetalon Mountains", "nodeType": "fishing", "objectives": ["fishing"] },
+      "en": { "how": "The lake at Windshear Crag (Fishing 55 minimum, 150 effective): a quiet low-level fishing spot.",
+        "steps": ["Fish from the lake shore.", "Level Fishing and Cooking together.", "Sell surplus fish."] },
+      "de": { "how": "Der See am Scherwindfelsen (Angeln mindestens 55, effektiv 150): ruhiger Angelplatz für niedrige Stufen.",
+        "steps": ["Vom Seeufer angeln.", "Angeln und Kochen gemeinsam leveln.", "Überschüssigen Fisch verkaufen."] }
+    },
+    {
+      "id": "fish-barrens-deviate", "rids": ["fish-barrens"], "levels": "15–25",
+      "new": { "zone": "The Barrens", "nodeType": "fishing", "nodes": ["Deviate"], "objectives": ["fishing", "gold"] },
+      "en": { "how": "Deviate Fish in the Barrens oases: the pools near the Wailing Caverns oasis for Savory Deviate Delight ingredients.",
+        "steps": ["Fish the School of Deviate Fish pools in the oases.", "Fish open water while they respawn.", "Sell Deviate Fish or cook Savory Deviate Delight."] },
+      "de": { "how": "Deviatfische in den Oasen des Brachlands: die Schwärme nahe der Oase der Höhlen des Wehklagens für Herzhafte Deviat-Delikatesse.",
+        "steps": ["Die Deviatfisch-Schwärme in den Oasen befischen.", "Während des Respawns im offenen Wasser angeln.", "Deviatfisch verkaufen oder Herzhafte Deviat-Delikatesse kochen."] }
+    }
+  ]
+}

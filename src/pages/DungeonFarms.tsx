@@ -3,10 +3,11 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
-import { Castle, Clock, CopyPlus, DoorOpen, ExternalLink, Gem, ListChecks, Play, RotateCcw, Route, Shield, Users } from 'lucide-react';
+import { Castle, Clock, CopyPlus, DoorOpen, ExternalLink, Gem, ListChecks, Play, RotateCcw, Route, Shield, Skull, Users } from 'lucide-react';
 import { Badge, Button, Chip, cx, Empty, ErrorBox, Panel, Spinner } from '@/components/ui';
 import { ItemName, LevelRange, Rate, contextLabel } from '@/components/data';
-import { CLASS_COLOR, ClassFit, FitStars } from '@/components/SpotGuide';
+import { CLASS_COLOR, ClassFit, FitStars, GuideList, PrepIcon, ReportedRates, SellIcon, StatusBadge } from '@/components/SpotGuide';
+import { formatCopper } from '@/domain/money';
 import { classLabel } from '@/components/ProfileBar';
 import { api, errorText, openExternal, type DungeonFarm } from '@/services/tauri';
 import { useActiveProfile, useMarketSelection } from '@/services/hooks';
@@ -29,6 +30,9 @@ const GOALS: { id: GoalFilter; label: () => string }[] = [
 const text = (f: DungeonFarm) => f.farm[getLang()] ?? f.farm.en;
 const guideText = (f: DungeonFarm) => (f.guide ? f.guide[getLang()] ?? f.guide.en : null);
 const gph = (f: DungeonFarm) => guideText(f)?.gph ?? f.guide?.gph ?? null;
+const KIND_LABEL: Record<NonNullable<DungeonFarm['farm']['kind']>, [string, string]> = {
+  boss: ['Bossrun', 'Boss run'], trash: ['Trash-Farm', 'Trash farm'], stealth: ['Schleich-Route', 'Stealth route'], mixed: ['Bosse & Trash', 'Bosses & trash'],
+};
 
 export function DungeonFarmsPage() {
   const { profile } = useActiveProfile();
@@ -87,6 +91,7 @@ export function DungeonFarmsPage() {
                     {f.levelMin != null && <span>· Mobs <LevelRange min={f.levelMin} max={f.levelMax} /></span>}
                     <span>· {modeLabel(f.farm.mode)}</span>
                     {f.farm.run && <span>· {f.farm.run}</span>}
+                    {f.farm.kind && <span>· {tr(...KIND_LABEL[f.farm.kind])}</span>}
                   </div>
                   <div className="mt-1 flex items-center gap-2">
                     {gph(f) && <span className="truncate text-[11.5px] text-gold/90">{gph(f)}</span>}
@@ -112,7 +117,10 @@ function FarmDetail({ f, mine }: { f: DungeonFarm; mine: ClassId | null }) {
   const [starting, setStarting] = useState(false);
   const t = text(f);
   const g = guideText(f);
-  const todo = g?.steps?.length ? g.steps : t.todo ?? [];
+  const todo = t.todo?.length ? t.todo : g?.steps ?? [];
+  const prep = t.prep?.length ? t.prep : g?.prep;
+  const sell = t.sell?.length ? t.sell : g?.sell;
+  const rv = f.farm.runVendor;
   const risks = t.risks ?? g?.risks;
   const classes = CLASSES.filter((c) => g?.classes?.[c]).sort((a, b) => (a === mine ? -1 : b === mine ? 1 : (f.classFit?.[b] ?? 0) - (f.classFit?.[a] ?? 0)));
   const start = async () => {
@@ -143,6 +151,8 @@ function FarmDetail({ f, mine }: { f: DungeonFarm; mine: ClassId | null }) {
             {f.farm.run && <Badge><Clock className="size-3" />{tr('pro Run', 'per run')} {f.farm.run}</Badge>}
             {pack && <Badge tone="warn">{tr('Pull', 'Pull')}: {pack}</Badge>}
             {gph(f) && <Badge tone="gold" title={tr('Von Guides/Spielern berichtet, nicht gemessen', 'Reported by guides/players, not measured')}>{gph(f)}</Badge>}
+            {f.farm.kind && <Badge tone="info"><Skull className="size-3" />{tr(...KIND_LABEL[f.farm.kind])}</Badge>}
+            <StatusBadge status={f.guide?.status} />
             {f.hasElite ? <Badge tone="bad">Elite</Badge> : null}
           </div>
         </div>
@@ -155,6 +165,18 @@ function FarmDetail({ f, mine }: { f: DungeonFarm; mine: ClassId | null }) {
 
       <Panel>
         <p className="text-[13.5px] leading-relaxed text-ink">{t.about}</p>
+        {(prep?.length || sell?.length) ? (
+          <div className="mt-3 grid gap-4 border-t border-line pt-3 md:grid-cols-2">
+            <GuideList items={prep} title={tr('Vorbereitung (einmalig)', 'Preparation (once)')} icon={PrepIcon} />
+            <GuideList items={sell} title={tr('Beute verwerten', 'What to do with the loot')} icon={SellIcon} />
+          </div>
+        ) : null}
+        {rv && (
+          <p className="mt-3 text-[12px] text-muted" title={tr('Modell: Münzen + Händlerwert aller Drops der Bosse mit Classic-Dropchancen. Auktionshaus, Entzaubern und Truhen sind nicht enthalten.', 'Model: coin + vendor value of every boss drop at Classic drop rates. Auction house, disenchanting and chests are not included.')}>
+            {tr('Händlerwert der Bossbeute pro Run (Modell)', 'Vendor value of the boss loot per run (model)')}: <span className="num font-semibold text-gold-2">≈ {formatCopper(rv.copper, { compact: true })}</span>
+            <span className="text-faint"> · {tr(`${rv.bosses} von ${rv.of} Bossen mit Daten`, `${rv.bosses} of ${rv.of} bosses with data`)}{rv.partial ? tr(' · unvollständig', ' · partial') : ''} · {tr('ohne Auktionshaus/Entzaubern', 'without auction house/disenchanting')}</span>
+          </p>
+        )}
       </Panel>
 
       <div className="grid gap-4 xl:grid-cols-2">
@@ -172,6 +194,7 @@ function FarmDetail({ f, mine }: { f: DungeonFarm; mine: ClassId | null }) {
           ) : <p className="text-[12.5px] text-faint">{tr('Keine Schrittliste vorhanden.', 'No step list available.')}</p>}
           {risks && <p className="mt-3 flex gap-1.5 text-[12.5px] text-warn"><Shield className="mt-0.5 size-3.5 shrink-0" /><span><b>{tr('Achtung: ', 'Watch out: ')}</b>{risks}</span></p>}
           {g?.forever && <p className="mt-2 rounded-lg border border-info/30 bg-info/[0.06] px-2.5 py-1.5 text-[12.5px] text-info"><b>WoW Forever: </b>{g.forever}</p>}
+          {f.guide?.reports?.length ? <div className="mt-3"><ReportedRates reports={f.guide.reports} /></div> : null}
         </Panel>
       </div>
 

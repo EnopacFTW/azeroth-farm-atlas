@@ -1,0 +1,570 @@
+{
+  "_doc": "Eastern Kingdoms open-world farms from the research export. Existing spot ids attach research evidence; new ids carry a resolvable mob definition (Forever spawns) and EN/DE guide texts in own words.",
+  "sources": {
+    "yt_bs_broodlings": { "site": "YouTube", "title": "Burning Steppes Black Broodlings – Hunter 60 with Skinning 300 (69 g/h in the title, one-hour test in the description)", "url": "https://www.youtube.com/watch?v=iMO2X4QReVk", "kind": "creator_video_title" }
+  },
+  "entries": [
+    { "id": "aoe-alterac-corrahns-dagger", "rids": ["corrahn"] },
+    { "id": "aoe-alterac-syndicate-south", "rids": ["soferas-naze"] },
+    {
+      "id": "leather-alterac-yetis", "rids": ["alterac-yetis"], "levels": "33–36", "pack": "1–2",
+      "en": { "how": "Yetis in the caves and slopes of the Alterac foothills: a calm single-target grind with Thick Leather from skinning and decent XP in the mid 30s.",
+        "steps": ["Start at the cave mouth and clear outward so nothing respawns behind you.", "Pull one or two yetis at a time, skin every corpse.", "Loop back through the cave when the first spawns return; sell the leather in stacks."],
+        "risks": "Several yetis can stand close together inside the cave." },
+      "de": { "how": "Yetis in den Höhlen und Hängen am Fuß des Alteracgebirges: ruhiger Einzelziel-Grind mit dickem Leder durch Kürschnern und ordentlich XP Mitte 30.",
+        "steps": ["Am Höhleneingang beginnen und nach außen räumen, damit hinter dir nichts respawnt.", "Ein bis zwei Yetis auf einmal ziehen, jede Leiche kürschnern.", "Durch die Höhle zurücklaufen, wenn die ersten Spawns wieder da sind; Leder stapelweise verkaufen."],
+        "risks": "In der Höhle stehen teils mehrere Yetis dicht beieinander." }
+    },
+    {
+      "id": "silk-alterac-syndicate", "rids": ["north-alterac-syndicate"], "levels": "35–40", "pack": "2–4",
+      "en": { "how": "Northern Syndicate camps around Strahnbrad and the Alterac ruins: humanoids with Silk and Mageweave and coin, a classic AoE lead for 35–40.",
+        "steps": ["Work the camps from the edge inward and pull casters around a corner first.", "Group the melee footpads on open ground; AoE classes only with a slow or root.", "Loot every humanoid for cloth and coin, then circle to the next camp."],
+        "risks": "Shadow Mages and Conjurers cast from range; elite patrols near Alterac." },
+      "de": { "how": "Nördliche Syndikatslager um Strahnbrad und die Ruinen von Alterac: Humanoide mit Seide, Magiestoff und Münzen, ein klassischer AoE-Tipp für 35–40.",
+        "steps": ["Die Lager vom Rand nach innen abarbeiten und Zauberer zuerst um eine Ecke ziehen.", "Die Nahkämpfer auf freiem Gelände sammeln; AoE-Klassen nur mit Verlangsamung oder Wurzeln.", "Jeden Humanoiden nach Stoff und Münzen looten, dann zum nächsten Lager weiter."],
+        "risks": "Schattenmagier und Herbeizauberer zaubern aus der Distanz; Elitepatrouillen bei Alterac." }
+    },
+    {
+      "id": "xp-alterac-crushridge", "rids": ["crushridge-cave"], "levels": "34–37", "pack": "1–3",
+      "new": { "zone": "Alterac Mountains", "mobs": ["Crushridge Ogre", "Crushridge Brute", "Crushridge Mauler", "Crushridge Mage"], "exact": true, "at": [46, 45], "r": 8, "objectives": ["xp", "cloth"] },
+      "en": { "how": "Crushridge ogres around their hold and cave in central Alterac: tight terrain, steady XP and Mageweave/Silk for 34–37, with Mining nodes nearby.",
+        "steps": ["Clear the outer ogres first, then move into the cave one group at a time.", "Pull with line of sight so the Mages walk to you; kill Mages first.", "Mine the nodes in and around the cave between pulls; loop back when the entrance respawns."],
+        "risks": "Further west the elite Enforcers and Warmongers take over – stay east of them." },
+      "de": { "how": "Crushridge-Oger rund um ihre Festung und Höhle im Zentrum Alteracs: enges Gelände, stetige XP und Magiestoff/Seide für 34–37, dazu Bergbauvorkommen in der Nähe.",
+        "steps": ["Zuerst die äußeren Oger räumen, dann Gruppe für Gruppe in die Höhle.", "Mit Sichtlinie ziehen, damit die Magier zu dir laufen; Magier zuerst töten.", "Zwischen den Pulls die Vorkommen in und an der Höhle abbauen; zurück, wenn der Eingang respawnt."],
+        "risks": "Weiter westlich übernehmen die elitären Vollstrecker und Kriegstreiber – östlich davon bleiben." }
+    },
+    { "id": "aoe-arathi-dabyrie", "rids": ["dabyrie"] },
+    { "id": "aoe-arathi-goshek", "rids": ["goshek"] },
+    { "id": "gold-arathi-exiles", "rids": ["thol", "arathi-burning", "arathi-cresting", "arathi-rumbling"] },
+    {
+      "id": "silk-arathi-syndicate", "rids": ["northfold"], "levels": "32–36", "pack": "2–4",
+      "en": { "how": "Syndicate at Northfold Manor in north-west Arathi: humanoids with Silk and coin; the historical mage AoE camp for the low 30s.",
+        "steps": ["Start at the manor's outer fences and pull Highwaymen and Mercenaries onto the field.", "Stack the melee, AoE them down; pull the Pathstalkers separately.", "Loot cloth and coin, sweep the manor and repeat the circle."],
+        "risks": "Patrols wander into pulls; further south at Stromgarde the Syndicate are elite." },
+      "de": { "how": "Syndikat am Nordfold-Gut im Nordwesten des Arathihochlands: Humanoide mit Seide und Münzen; das historische AoE-Lager für Magier Anfang 30.",
+        "steps": ["An den äußeren Zäunen des Guts beginnen und Straßenräuber und Söldner aufs Feld ziehen.", "Die Nahkämpfer sammeln und per AoE töten; Pfadpirscher einzeln ziehen.", "Stoff und Münzen looten, das Gut abgehen und die Runde wiederholen."],
+        "risks": "Patrouillen laufen in Pulls hinein; weiter südlich bei Stromgarde ist das Syndikat elitär." }
+    },
+    {
+      "id": "xp-arathi-witherbark-village", "rids": ["witherbark-village"], "levels": "32–36", "pack": "2–3",
+      "new": { "zone": "Arathi Highlands", "mobs": ["Witherbark Axe Thrower", "Witherbark Witch Doctor", "Witherbark Headhunter", "Witherbark Shadow Hunter"], "exact": true, "at": [68, 73], "r": 9, "objectives": ["xp", "cloth"] },
+      "en": { "how": "Witherbark Village in south-east Arathi: dense troll camp with Silk, coin and good XP for 32–36. Mixed melee and casters, so it rewards careful pulls more than raw AoE.",
+        "steps": ["Enter from the north edge and pull single huts with line of sight.", "Kill Witch Doctors and Shadow Hunters first; Axe Throwers follow you around corners.", "Work south through the village and back again as the huts respawn."],
+        "risks": "Zalas Witherbark (rare) and the deeper huts pull in groups." },
+      "de": { "how": "Dorf der Witherbark im Südosten des Arathihochlands: dichtes Trolllager mit Seide, Münzen und guten XP für 32–36. Gemischte Nahkämpfer und Zauberer – lohnt eher sorgfältige Pulls als reines AoE.",
+        "steps": ["Vom Nordrand hinein und einzelne Hütten mit Sichtlinie ziehen.", "Hexendoktoren und Schattenjäger zuerst töten; Axtwerfer folgen dir um Ecken.", "Nach Süden durch das Dorf und zurück, während die Hütten respawnen."],
+        "risks": "Zalas Witherbark (Rare) und die hinteren Hütten pullen in Gruppen." }
+    },
+    {
+      "id": "silk-arathi-drywhisker", "rids": ["arathi-drywhisker"], "levels": "35–38", "pack": "2–3",
+      "en": { "how": "Drywhisker kobolds in the gorge and mine in north-east Arathi: outdoor and cave packs with Silk, coin and copper/iron nodes inside.",
+        "steps": ["Clear the outdoor kobolds in the gorge first – there is room to kite there.", "Inside the mine pull only what you can see; the tunnels leave little space.", "Mine the nodes on the way back out and start the loop again."],
+        "risks": "Surveyors and Diggers come in twos and threes inside the mine." },
+      "de": { "how": "Kobolde der Trockenstoppel in Schlucht und Mine im Nordosten des Arathihochlands: Außen- und Höhlenpacks mit Seide, Münzen und Kupfer-/Eisenvorkommen innen.",
+        "steps": ["Zuerst die Kobolde draußen in der Schlucht räumen – dort ist Platz zum Kiten.", "In der Mine nur ziehen, was du siehst; die Gänge lassen wenig Raum.", "Auf dem Rückweg die Vorkommen abbauen und die Runde neu beginnen."],
+        "risks": "In der Mine kommen Feldvermesser und Buddler zu zweit oder dritt." }
+    },
+    { "id": "xp-badlands-rock", "rids": ["rockele"] },
+    { "id": "mageweave-badlands-dustbelcher", "rids": ["badlands-dustbelcher"] },
+    {
+      "id": "gold-badlands-scalding-whelps", "rids": ["badlands-scalding"], "levels": "41–44", "pack": "1–3",
+      "new": { "zone": "Badlands", "mobs": ["Scalding Whelp"], "exact": true, "objectives": ["gold", "skinning"] },
+      "en": { "how": "Scalding Whelps in Lethlor Ravine: a target farm for whelp drops and Medium/Heavy Leather. Not a verified AoE route – kill them in small groups.",
+        "steps": ["Walk the ravine floor and pull the whelps two or three at a time.", "Skin every whelp; keep the leather and scales for the auction house.", "Loop the ravine end to end – the dragonkin further in are a lot stronger."],
+        "risks": "Larger dragonkin and elites further down the ravine." },
+      "de": { "how": "Brühende Welpen in der Lethlorschlucht: Zielfarm für Welpendrops und mittleres/schweres Leder. Keine bestätigte AoE-Route – in kleinen Gruppen töten.",
+        "steps": ["Den Schluchtboden ablaufen und die Welpen zu zweit oder dritt ziehen.", "Jeden Welpen kürschnern; Leder und Schuppen fürs Auktionshaus behalten.", "Die Schlucht von Ende zu Ende ablaufen – die Drachkin weiter drin sind deutlich stärker."],
+        "risks": "Größere Drachkin und Elites weiter unten in der Schlucht." }
+    },
+    { "id": "gold-blasted-scorpok", "rids": ["scorpok"] },
+    { "id": "gold-blasted-felguard", "rids": ["blasted-felguard"] },
+    {
+      "id": "leather-blasted-dreadmaul-beasts", "rids": ["blasted-dreadmaul", "blasted-redstone"], "levels": "46–52", "pack": "1–2",
+      "new": { "zone": "Blasted Lands", "mobs": ["Black Slayer", "Ashmane Boar", "Redstone Basilisk", "Snickerfang Hyena", "Starving Snickerfang"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Vultures, boars, basilisks and hyenas around Dreadmaul Post: a dispersed beast circuit for Skinning and XP in the high 40s, plus the Blasted Lands quest drops.",
+        "steps": ["Circle the open ground around the ogre camp and pull single beasts.", "Skin everything – boars and basilisks give the most leather.", "Avoid the ogre camp itself unless you want the Dreadmaul as well."],
+        "risks": "Dreadmaul ogres patrol between the beast spawns." },
+      "de": { "how": "Geier, Eber, Basilisken und Hyänen rund um den Schreckensfelsposten: verstreute Bestienrunde für Kürschnern und XP in den hohen 40ern, plus die Questdrops der Verwüsteten Lande.",
+        "steps": ["Das freie Gelände um das Ogerlager umrunden und einzelne Bestien ziehen.", "Alles kürschnern – Eber und Basilisken bringen das meiste Leder.", "Das Ogerlager selbst meiden, außer du willst die Schreckensfelsoger mitnehmen."],
+        "risks": "Schreckensfelsoger patrouillieren zwischen den Bestienspawns." }
+    },
+    {
+      "id": "leather-blasted-crystalhide", "rids": ["blasted-crystalhide"], "levels": "50–53", "pack": "1",
+      "new": { "zone": "Blasted Lands", "mobs": ["Redstone Crystalhide"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Redstone Crystalhides in the south of the Blasted Lands: single-target basilisks for Thick and Rugged Leather around level 51.",
+        "steps": ["Pull one basilisk at a time.", "Skin each one; sell the leather in full stacks.", "Loop the area – there are only about a dozen spawns."] },
+      "de": { "how": "Rotsteinkristallhäute im Süden der Verwüsteten Lande: Einzelziel-Basilisken für dickes und unverwüstliches Leder um Stufe 51.",
+        "steps": ["Einen Basilisken nach dem anderen ziehen.", "Jeden kürschnern; Leder in vollen Stapeln verkaufen.", "Das Gebiet im Kreis ablaufen – es gibt nur etwa ein Dutzend Spawns."] }
+    },
+    { "id": "gold-burning-steppes-firetail", "rids": ["firetail"] },
+    {
+      "id": "leather-burning-black-dragonkin", "rids": ["burning-dragonkin"], "levels": "52–60", "pack": "1–3",
+      "src": ["yt_bs_broodlings"],
+      "reports": [{ "g": [69], "kind": "claim", "basis": "creator_video_title_one_hour_test", "date": null, "specs": ["Hunter"], "src": "yt_bs_broodlings", "hours": 1 }],
+      "new": { "zone": "Burning Steppes", "mobs": ["Black Broodling", "Black Dragonspawn", "Black Wyrmkin", "Black Drake"], "exact": true, "at": [85, 44], "r": 9, "objectives": ["skinning", "gold"] },
+      "en": { "how": "Black dragonkin in the east of the Burning Steppes near Morgan's Vigil: non-elite Broodlings plus elite Dragonspawn, Wyrmkin and Drakes. A hunter video reports 69 g/h in a one-hour test with Skinning 300 (title claim).",
+        "steps": ["Start with the non-elite Black Broodlings – fast kills and skinnable.", "Pull the elite Dragonspawn and Wyrmkin one at a time; hunters kite with the pet.", "Skin every dragonkin (Skinning 300 recommended) and sell Rugged Leather and scales."],
+        "classes": { "hunter": "The class of the video: pet tanks the elites, Skinning 300." },
+        "risks": "The Dragonspawn and Wyrmkin are elite; Black Drakes hit hard." },
+      "de": { "how": "Schwarze Drachkin im Osten der Brennenden Steppe bei Morgans Wacht: nicht-elitäre Brutlinge plus elitäre Großdrachenbrut, Wyrmkin und Drachen. Ein Jäger-Video meldet 69 g/h in einem einstündigen Test mit Kürschnern 300 (Angabe im Titel).",
+        "steps": ["Mit den nicht-elitären schwarzen Brutlingen beginnen – schnell tot und kürschnerbar.", "Die elitäre Großdrachenbrut und die Wyrmkin einzeln ziehen; Jäger kiten mit dem Begleiter.", "Jeden Drachkin kürschnern (Kürschnern 300 empfohlen), unverwüstliches Leder und Schuppen verkaufen."],
+        "classes": { "hunter": "Die Klasse aus dem Video: Begleiter tankt die Elites, Kürschnern 300." },
+        "risks": "Großdrachenbrut und Wyrmkin sind elitär; schwarze Drachen schlagen hart zu." }
+    },
+    {
+      "id": "silk-burning-firegut-ogres", "rids": ["burning-ogres"], "levels": "50–54", "pack": "2–3",
+      "new": { "zone": "Burning Steppes", "mobs": ["Firegut Ogre", "Firegut Ogre Mage", "Firegut Brute"], "exact": true, "objectives": ["xp", "cloth"] },
+      "en": { "how": "Firegut ogre camps in the east of the Burning Steppes: Runecloth/Mageweave and coin for the low 50s. Classic location, camp still to be verified in Forever.",
+        "steps": ["Pull the Ogre Mages first or around a rock so they come to you.", "Group two or three ogres for classes with AoE, otherwise single pulls.", "Loot cloth and coin and circle the camps."],
+        "risks": "Ogre Mages cast and the Brutes hit hard in larger pulls." },
+      "de": { "how": "Lager der Feuermagen-Oger im Osten der Brennenden Steppe: Runenstoff/Magiestoff und Münzen Anfang 50. Classic-Fundort, das Lager ist in Forever noch zu prüfen.",
+        "steps": ["Ogermagier zuerst oder um einen Felsen ziehen, damit sie zu dir kommen.", "Für AoE-Klassen zwei bis drei Oger sammeln, sonst einzeln ziehen.", "Stoff und Münzen looten und die Lager im Kreis ablaufen."],
+        "risks": "Ogermagier zaubern, die Schläger treffen in größeren Pulls hart." }
+    },
+    {
+      "id": "xp-burning-obsidian", "rids": ["burning-obsidian"], "levels": "55–58", "pack": "1–2",
+      "new": { "zone": "Burning Steppes", "mobs": ["Greater Obsidian Elemental"], "exact": true, "objectives": ["xp", "materials"] },
+      "en": { "how": "Greater Obsidian Elementals in the middle of the Burning Steppes: Elemental Earth/Fire style drops and good XP; the guide figure is a calculation, not a measured profit.",
+        "steps": ["Pull one or two elementals at a time.", "Use frost or physical damage – they resist fire.", "Sell the elemental materials on the auction house."] },
+      "de": { "how": "Große Obsidianelementare in der Mitte der Brennenden Steppe: elementare Materialien und gute XP; die Guide-Zahl ist eine Rechnung, kein gemessener Ertrag.",
+        "steps": ["Ein bis zwei Elementare auf einmal ziehen.", "Frost- oder physischen Schaden nutzen – sie widerstehen Feuer.", "Die elementaren Materialien im Auktionshaus verkaufen."] }
+    },
+    {
+      "id": "rare-burning-thaurissan", "rids": ["burning-thaurissan"], "levels": "53–56", "pack": "1–2",
+      "new": { "zone": "Burning Steppes", "mobs": ["Thaurissan Firewalker", "Thaurissan Agent", "Thaurissan Spy"], "exact": true, "objectives": ["rare", "xp"] },
+      "en": { "how": "Thaurissan Firewalkers, Agents and Spies near the Dark Iron camp: a target farm for a rare recipe drop. No hourly figure is published.",
+        "steps": ["Pull single dwarves; Spies stealth, so watch for ambushes.", "Kill and loot every Firewalker – they carry the rare drop.", "Sell greys and cloth, keep looping until the recipe drops."] },
+      "de": { "how": "Thaurissanische Feuerwandler, Agenten und Spione beim Dunkeleisenlager: Zielfarm für einen seltenen Rezeptdrop. Keine Stundenangabe veröffentlicht.",
+        "steps": ["Einzelne Zwerge ziehen; Spione sind getarnt, auf Hinterhalte achten.", "Jeden Feuerwandler töten und looten – sie tragen den seltenen Drop.", "Graues und Stoff verkaufen, die Runde wiederholen, bis das Rezept fällt."] }
+    },
+    {
+      "id": "rune-deadwind-ogres", "rids": ["deadwind-ogres", "deadwind-warlocks"], "levels": "55–60", "pack": "1–3",
+      "en": { "how": "Deadwind ogres and their warlocks in the camps and cave of Deadwind Pass: Runecloth and coin at 55–60, with few other players.",
+        "steps": ["Clear the outdoor Brutes and Ogre Mages first.", "Pull the Warlocks around a corner; their Voidwalker-style casts hurt in groups.", "Loot Runecloth and loop camp to cave; the Restless Shades nearby are optional."],
+        "risks": "Caster-heavy groups inside the cave." },
+      "de": { "how": "Totenwindoger und ihre Hexenmeister in den Lagern und der Höhle des Gebirgspasses der Totenwinde: Runenstoff und Münzen mit 55–60, kaum andere Spieler.",
+        "steps": ["Zuerst die Schläger und Ogermagier draußen räumen.", "Die Hexenmeister um eine Ecke ziehen; ihre Zauber tun in Gruppen weh.", "Runenstoff looten, Lager und Höhle im Wechsel; die ruhelosen Schemen sind optional."],
+        "risks": "In der Höhle zauberlastige Gruppen." }
+    },
+    { "id": "wool-duskwood-raven-hill", "rids": ["ravenhill"] },
+    { "id": "wool-duskwood-worgen", "rids": ["roland"] },
+    {
+      "id": "leather-duskwood-rotting-orchard", "rids": ["rotting"], "levels": "27–31", "pack": "2–4",
+      "en": { "how": "Nightbane worgen in the Rotting Orchard south-east of Darkshire: skinnable, mostly melee and dense – Wool, Medium Leather and XP for 27–31.",
+        "steps": ["Pull the outer worgen onto the open orchard ground.", "Group melee worgen for AoE classes; skin every corpse.", "Circle the orchard; Roland's Doom further east is the backup when it is busy."],
+        "risks": "Shadow Weavers cast; Mor'Ladim patrols the nearby graveyard road." },
+      "de": { "how": "Nachtheuler-Worgen im Verfaulten Obstgarten südöstlich von Dunkelhain: kürschnerbar, meist Nahkämpfer und dicht – Wolle, mittleres Leder und XP für 27–31.",
+        "steps": ["Die äußeren Worgen auf den freien Obstgartenboden ziehen.", "Für AoE-Klassen Nahkampf-Worgen sammeln; jede Leiche kürschnern.", "Den Obstgarten umrunden; Rolands Verdammnis weiter östlich ist die Ausweichstelle."],
+        "risks": "Schattenwirker zaubern; Mor'Ladim patrouilliert auf dem Friedhofsweg nahebei." }
+    },
+    {
+      "id": "silk-duskwood-defias-enchanters", "rids": ["duskwood-addle"], "levels": "26–28", "pack": "1–2",
+      "new": { "zone": "Duskwood", "mobs": ["Defias Enchanter"], "exact": true, "objectives": ["cloth", "xp"] },
+      "en": { "how": "Defias Enchanters in western Duskwood: casters that drop Wool and Silk and coin; few spawns, so it works best as a short add-on loop.",
+        "steps": ["Pull each Enchanter with line of sight so it runs to you.", "Interrupt or close in fast – they cast from range.", "Loot cloth and continue to the next spawn."] },
+      "de": { "how": "Verzauberer der Defias im Westen des Dämmerwalds: Zauberer mit Wolle, Seide und Münzen; wenige Spawns, daher am besten als kurze Zusatzrunde.",
+        "steps": ["Jeden Verzauberer mit Sichtlinie ziehen, damit er zu dir läuft.", "Unterbrechen oder schnell herangehen – sie zaubern aus der Distanz.", "Stoff looten und zum nächsten Spawn weiter."] }
+    },
+    {
+      "id": "wool-duskwood-ogres", "rids": ["duskwood-vulgol"], "levels": "25–30", "pack": "2–3",
+      "en": { "how": "Splinter Fist ogres at the Vul'Gol Ogre Mound in south-west Duskwood: dense, mostly melee with a few Fire Weavers – Wool, coin and XP for 25–30.",
+        "steps": ["Pull the outer ogres to the road edge.", "Kill Fire Weavers and Firemongers first; group the melee ogres.", "Work into the mound and back; the cave holds the Taskmasters and Enslavers."],
+        "risks": "Ranged fire casters inside the mound." },
+      "de": { "how": "Oger der Splitterfäuste am Vul'Gol-Ogerhügel im Südwesten des Dämmerwalds: dicht, meist Nahkämpfer mit einigen Feuerwirkern – Wolle, Münzen und XP für 25–30.",
+        "steps": ["Die äußeren Oger an den Wegrand ziehen.", "Feuerwirker und Feuertreiber zuerst töten; Nahkampf-Oger sammeln.", "In den Hügel hinein und zurück; in der Höhle stehen Zuchtmeister und Versklaver."],
+        "risks": "Feuerzauberer im Hügel." }
+    },
+    {
+      "id": "leather-duskwood-ravagers", "rids": ["duskwood-ravagers"], "levels": "23–26", "pack": "1–2",
+      "new": { "zone": "Duskwood", "mobs": ["Black Ravager", "Young Black Ravager", "Black Ravager Mastiff"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Black Ravagers in the woods of Duskwood: a beast circuit for Light and Medium Leather around level 24.",
+        "steps": ["Walk the forest between the roads and pull single ravagers.", "Skin every corpse.", "Keep circling – the spawns are spread out."] },
+      "de": { "how": "Schwarze Verheerer in den Wäldern des Dämmerwalds: Bestienrunde für leichtes und mittleres Leder um Stufe 24.",
+        "steps": ["Den Wald zwischen den Straßen ablaufen und einzelne Verheerer ziehen.", "Jede Leiche kürschnern.", "Weiter im Kreis laufen – die Spawns sind verstreut."] }
+    },
+    {
+      "id": "xp-duskwood-ghouls", "rids": ["duskwood-catacombs"], "levels": "25–29", "pack": "2–3",
+      "en": { "how": "The Dawning Wood Catacombs below Raven Hill Cemetery: ghouls and plague spreaders underground, separate from the outdoor skeletons. Undead for Paladin Exorcism and Consecration.",
+        "steps": ["Enter the catacombs and pull room by room.", "Group the slow ghouls in a corridor for AoE.", "Loop back to the entrance as the first rooms respawn."],
+        "risks": "Rooms are tight; Bone Chewers come in groups." },
+      "de": { "how": "Die Katakomben des Dämmerwalds unter dem Rabenhügelfriedhof: Ghule und Seuchenverbreiter unter der Erde, getrennt von den Skeletten draußen. Untote für Exorzismus und Weihe des Paladins.",
+        "steps": ["In die Katakomben und Raum für Raum ziehen.", "Die langsamen Ghule in einem Gang für AoE sammeln.", "Zum Eingang zurück, sobald die ersten Räume respawnen."],
+        "risks": "Enge Räume; Knochenkauer kommen in Gruppen." }
+    },
+    { "id": "mat-epl-water", "rids": ["epl-water"] },
+    { "id": "gold-epl-zulmashar", "rids": ["zulmashar"] },
+    {
+      "id": "rune-epl-tyrs-hand", "rids": ["epl-tyrs"], "levels": "55–60", "pack": "1–2",
+      "en": { "how": "Scarlet Crusade at Tyr's Hand in south-east Eastern Plaguelands: elite humanoids with Runecloth, coin and Scarlet greens. Solo only selectively.",
+        "steps": ["Pull single elites from the edge of the town.", "Interrupt Clerics and Enchanters; never fight two casters at once.", "Loot Runecloth and coin, rest between pulls."],
+        "risks": "All mobs are elite; Praetorians and Archmages in the inner town." },
+      "de": { "how": "Scharlachroter Kreuzzug in Tyrs Hand im Südosten der Östlichen Pestländer: elitäre Humanoide mit Runenstoff, Münzen und Scharlach-Grünen. Solo nur gezielt.",
+        "steps": ["Einzelne Elites vom Stadtrand ziehen.", "Kleriker und Verzauberer unterbrechen; nie zwei Zauberer gleichzeitig.", "Runenstoff und Münzen looten, zwischen Pulls rasten."],
+        "risks": "Alles elitär; Prätorianer und Erzmagier in der inneren Stadt." }
+    },
+    {
+      "id": "leather-epl-north", "rids": ["epl-plaguebats"], "levels": "55–60", "pack": "1–2",
+      "en": { "how": "Plaguebats and Plaguehounds across northern Eastern Plaguelands: dispersed beasts for Rugged Leather and the plague drops.",
+        "steps": ["Ride the northern half and pull single bats and hounds.", "Skin everything.", "Keep a loop through the zone – the targets are spread out."] },
+      "de": { "how": "Seuchenfledermäuse und Seuchenhunde im Norden der Östlichen Pestländer: verstreute Bestien für unverwüstliches Leder und Seuchendrops.",
+        "steps": ["Die Nordhälfte abreiten und einzelne Fledermäuse und Hunde ziehen.", "Alles kürschnern.", "Eine Runde durch die Zone halten – die Ziele sind verstreut."] }
+    },
+    {
+      "id": "xp-epl-infectis-scar", "rids": ["epl-infectis"], "levels": "57–59", "pack": "1–2",
+      "new": { "zone": "Eastern Plaguelands", "mobs": ["Plague Monstrosity"], "exact": true, "objectives": ["xp", "materials"] },
+      "en": { "how": "Plague Monstrosities in the Infectis Scar: slow abominations with good XP; no separate rate for this scar.",
+        "steps": ["Pull one or two at a time along the scar.", "Stay out of melee where you can – they hit hard but move slowly.", "Loop the scar end to end."] },
+      "de": { "how": "Seuchenmonster in der Infektisnarbe: langsame Monstrositäten mit guten XP; keine eigene Rate für diese Narbe.",
+        "steps": ["Entlang der Narbe ein bis zwei auf einmal ziehen.", "Wo möglich aus dem Nahkampf bleiben – sie treffen hart, sind aber langsam.", "Die Narbe von Ende zu Ende ablaufen."] }
+    },
+    {
+      "id": "xp-epl-pestilent-scar", "rids": ["epl-pestilent"], "levels": "56–58", "pack": "1–2",
+      "new": { "zone": "Eastern Plaguelands", "mobs": ["Blighted Horror"], "exact": true, "objectives": ["xp", "materials"] },
+      "en": { "how": "Blighted Horrors in the Pestilent Scar: undead for XP and plague drops, a separate scar from Infectis.",
+        "steps": ["Pull single Horrors along the scar.", "Undead: Paladins use Exorcism and Consecration.", "Circle back when the first spawns return."] },
+      "de": { "how": "Verseuchte Schrecken in der Pestilenznarbe: Untote für XP und Seuchendrops, eine eigene Narbe neben Infektis.",
+        "steps": ["Einzelne Schrecken entlang der Narbe ziehen.", "Untote: Paladine nutzen Exorzismus und Weihe.", "Zurück, wenn die ersten Spawns wieder da sind."] }
+    },
+    {
+      "id": "rune-epl-corins-crossing", "rids": ["epl-corin"], "levels": "54–58", "pack": "2–4",
+      "new": { "zone": "Eastern Plaguelands", "mobs": ["Dark Caster", "Gibbering Ghoul", "Living Decay", "Rotting Sludge", "Plague Ravager"], "exact": true, "at": [54, 60], "r": 8, "objectives": ["cloth", "xp"] },
+      "en": { "how": "Corin's Crossing in central Eastern Plaguelands: dense undead with a melee/caster mix – Runecloth, XP and a promising spot for Paladin undead tools.",
+        "steps": ["Pull the Dark Casters to you with line of sight first.", "Group the ghouls and decays for Consecration or Blizzard.", "Loot Runecloth and circle the crossroads."],
+        "risks": "Casters mixed into every pack." },
+      "de": { "how": "Corins Kreuzung im Zentrum der Östlichen Pestländer: dichte Untote mit Nahkampf/Zauberer-Mix – Runenstoff, XP und ein vielversprechender Spot für die Untoten-Werkzeuge des Paladins.",
+        "steps": ["Zuerst die dunklen Zauberer per Sichtlinie zu dir ziehen.", "Ghule und Verfall für Weihe oder Blizzard sammeln.", "Runenstoff looten und die Kreuzung umrunden."],
+        "risks": "In jedem Pack sind Zauberer dabei." }
+    },
+    { "id": "wool-hillsbrad-fields", "rids": ["hillsbrad-fields"] },
+    { "id": "silk-hillsbrad-miners", "rids": ["azurelode"] },
+    { "id": "aoe-hillsbrad-torn-fin", "rids": ["tornfin"] },
+    {
+      "id": "leather-hillsbrad-yetis", "rids": ["hills-yeti"], "levels": "30–33", "pack": "2–4",
+      "en": { "how": "The yeti cave north of Southshore (Alterac foothills side): Cave and Ferocious Yetis packed into a cave – historical AoE spot with leather and iron nodes.",
+        "steps": ["Clear the cave entrance, then pull deeper yetis back to the mouth.", "Group them for AoE where the cave widens; skin every yeti.", "Mine the iron deposits inside before you reset."],
+        "risks": "Narrow tunnels – pulls can chain." },
+      "de": { "how": "Die Yetihöhle nördlich von Süderstade (Seite der Alteracvorberge): Höhlen- und wilde Yetis dicht in einer Höhle – historischer AoE-Spot mit Leder und Eisenvorkommen.",
+        "steps": ["Den Höhleneingang räumen, dann tiefere Yetis zum Eingang ziehen.", "Dort sammeln, wo die Höhle breiter wird; jeden Yeti kürschnern.", "Vor dem Neustart die Eisenvorkommen in der Höhle abbauen."],
+        "risks": "Enge Gänge – Pulls können sich verketten." }
+    },
+    {
+      "id": "leather-hillsbrad-bears-spiders", "rids": ["hillsbrad-bear-spider"], "levels": "22–26", "pack": "1–2",
+      "new": { "zone": "Hillsbrad Foothills", "mobs": ["Gray Bear", "Vicious Gray Bear", "Elder Gray Bear", "Giant Moss Creeper"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Bears and moss-creeper spiders in the hills around Tarren Mill: a beast route for Light/Medium Leather and XP from 22 to 26.",
+        "steps": ["Ride the hills between Tarren Mill and the river and pull single beasts.", "Skin the bears; spiders give spider meat and silk-adjacent drops.", "Loop the hills – bears respawn fast."] },
+      "de": { "how": "Bären und Mooskrabbler-Spinnen in den Hügeln um Tarrens Mühle: Bestienroute für leichtes/mittleres Leder und XP von 22 bis 26.",
+        "steps": ["Die Hügel zwischen Tarrens Mühle und dem Fluss abreiten und einzelne Bestien ziehen.", "Die Bären kürschnern; Spinnen bringen Spinnenfleisch und Beifang.", "Die Hügel im Kreis ablaufen – Bären respawnen schnell."] }
+    },
+    {
+      "id": "xp-hillsbrad-moss-creepers", "rids": ["hillsbrad-moss"], "levels": "20–21", "pack": "1",
+      "new": { "zone": "Hillsbrad Foothills", "mobs": ["Forest Moss Creeper"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Forest Moss Creepers in northern Hillsbrad: a simple single-target XP lead around level 20.",
+        "steps": ["Pull one spider at a time.", "Loot the spider drops for vendor or cooking.", "Circle the forest until you outlevel them."] },
+      "de": { "how": "Waldmooskrabbler im Norden des Vorgebirges des Hügellands: einfacher Einzelziel-XP-Tipp um Stufe 20.",
+        "steps": ["Eine Spinne nach der anderen ziehen.", "Die Spinnendrops für Händler oder Kochen looten.", "Den Wald im Kreis ablaufen, bis sie grau werden."] }
+    },
+    {
+      "id": "silk-hillsbrad-mudsnout", "rids": ["hillsbrad-mudsnout"], "levels": "25–28", "pack": "2–3",
+      "new": { "zone": "Hillsbrad Foothills", "mobs": ["Mudsnout Gnoll", "Mudsnout Shaman"], "exact": true, "objectives": ["cloth", "xp"] },
+      "en": { "how": "Mudsnout gnolls at Nethander Stead: humanoids with Wool/Silk and coin for 25–28; pack suitability for AoE still needs testing.",
+        "steps": ["Pull the Shamans first so they cannot heal.", "Group two or three gnolls if your class handles it.", "Loot cloth and circle the farmstead."] },
+      "de": { "how": "Gnolle der Morastschnauzen am Nethandergehöft: Humanoide mit Wolle/Seide und Münzen für 25–28; AoE-Tauglichkeit muss noch getestet werden.",
+        "steps": ["Zuerst die Schamanen ziehen, damit sie nicht heilen.", "Zwei bis drei Gnolle sammeln, wenn deine Klasse das kann.", "Stoff looten und das Gehöft umrunden."] }
+    },
+    {
+      "id": "leather-hillsbrad-snapjaws", "rids": ["hillsbrad-turtles"], "levels": "28–32", "pack": "1",
+      "new": { "zone": "Hillsbrad Foothills", "mobs": ["Snapjaw"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Snapjaw turtles along the river south of Tarren Mill: Turtle Scales and Medium Leather; the level bracket is provisional because the guide gives no mob levels.",
+        "steps": ["Walk the riverbank and pull single turtles.", "Skin them for Turtle Scales and leather.", "Follow the river and back."] },
+      "de": { "how": "Schnappkiefer-Schildkröten am Fluss südlich von Tarrens Mühle: Schildkrötenschuppen und mittleres Leder; die Stufenangabe ist vorläufig, weil der Guide keine Moblevel nennt.",
+        "steps": ["Das Flussufer ablaufen und einzelne Schildkröten ziehen.", "Für Schildkrötenschuppen und Leder kürschnern.", "Dem Fluss folgen und zurück."] }
+    },
+    { "id": "xp-loch-modan-stonesplinter", "rids": ["loch-ironband"] },
+    {
+      "id": "xp-redridge-shadowhide", "rids": ["shadowhide"], "levels": "22–26", "pack": "2–4",
+      "new": { "zone": "Redridge Mountains", "mobs": ["Shadowhide"], "objectives": ["xp", "cloth"] },
+      "en": { "how": "Shadowhide gnolls in eastern Redridge (Galardell Valley and Stonewatch side): dense gnoll camps, a classic early AoE lead for 22–26.",
+        "steps": ["Pull the outer gnolls to open ground.", "Kill Darkweavers first; group warriors and brutes.", "Loot Wool and coin and circle the camps."],
+        "risks": "Darkweavers cast shadow bolts; rabid gnolls in some camps." },
+      "de": { "how": "Gnolle der Schattenfelle im Osten des Rotkammgebirges (Galardelltal und Steinwacht): dichte Gnolllager, ein klassischer früher AoE-Tipp für 22–26.",
+        "steps": ["Die äußeren Gnolle aufs freie Gelände ziehen.", "Dunkelwirker zuerst töten; Krieger und Schläger sammeln.", "Wolle und Münzen looten und die Lager umrunden."],
+        "risks": "Dunkelwirker zaubern Schattenblitze; in manchen Lagern tollwütige Gnolle." }
+    },
+    {
+      "id": "xp-redridge-everstill-murlocs", "rids": ["redridge-everstill"], "levels": "16–20", "pack": "2–4",
+      "new": { "zone": "Redridge Mountains", "mobs": ["Murloc Flesheater", "Murloc Minor Tidecaller", "Murloc Shorestriker", "Murloc Tidecaller", "Murloc Scout"], "exact": true, "at": [47, 58], "r": 9, "objectives": ["xp"] },
+      "en": { "how": "Murlocs around Lake Everstill: shore packs for early small AoE pulls at 16–20.",
+        "steps": ["Walk the lake shore and tag murlocs until a small group follows.", "Kill Tidecallers first; they heal and cast.", "Loot and continue around the lake."],
+        "risks": "Murlocs run and pull friends." },
+      "de": { "how": "Murlocs am Immerruhsee: Uferpacks für frühe kleine AoE-Pulls mit 16–20.",
+        "steps": ["Das Seeufer ablaufen und Murlocs markieren, bis eine kleine Gruppe folgt.", "Gezeitenrufer zuerst töten; sie heilen und zaubern.", "Looten und weiter um den See."],
+        "risks": "Murlocs fliehen und holen Freunde." }
+    },
+    {
+      "id": "xp-redridge-tarantulas", "rids": ["redridge-tarantula"], "levels": "15–20", "pack": "1–2",
+      "new": { "zone": "Redridge Mountains", "mobs": ["Tarantula", "Greater Tarantula"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Tarantulas in western and central Redridge: easy XP and spider drops at 15–20; the source figure is a model, not a class result.",
+        "steps": ["Pull single spiders along the hills.", "Loot Spider's Silk and spider meat.", "Circle until you outlevel them."] },
+      "de": { "how": "Taranteln im Westen und in der Mitte des Rotkammgebirges: einfache XP und Spinnendrops mit 15–20; die Quellenzahl ist ein Modell, kein Klassenergebnis.",
+        "steps": ["Einzelne Spinnen an den Hängen ziehen.", "Spinnenseide und Spinnenfleisch looten.", "Im Kreis laufen, bis sie grau werden."] }
+    },
+    {
+      "id": "xp-redridge-condors", "rids": ["redridge-condor"], "levels": "18–20", "pack": "1",
+      "new": { "zone": "Redridge Mountains", "mobs": ["Dire Condor"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Dire Condors over central Redridge: single-target XP lead around 18–19.",
+        "steps": ["Pull single condors.", "Loot feathers and meat.", "Loop the open ground."] },
+      "de": { "how": "Terrorkondore über dem mittleren Rotkammgebirge: Einzelziel-XP-Tipp um 18–19.",
+        "steps": ["Einzelne Kondore ziehen.", "Federn und Fleisch looten.", "Das freie Gelände im Kreis ablaufen."] }
+    },
+    {
+      "id": "mageweave-searing-dark-iron", "rids": ["searing-dark-iron"], "levels": "45–50", "pack": "2–3",
+      "en": { "how": "Dark Iron dwarf camps across Searing Gorge: Mageweave, coin and Dark Iron bits for 45–50; exact pack locations still need mapping in Forever.",
+        "steps": ["Pull the Slavers and Taskmasters at the camp edges.", "Kill Geologists and Steamsmiths first in mixed groups.", "Loot Mageweave and loop between camps."],
+        "risks": "Elite Sentries guard some camps." },
+      "de": { "how": "Dunkeleisenzwerg-Lager in der Sengenden Schlucht: Magiestoff, Münzen und Dunkeleisen-Kleinkram für 45–50; genaue Packorte in Forever noch zu kartieren.",
+        "steps": ["Sklavenhändler und Zuchtmeister an den Lagerrändern ziehen.", "In gemischten Gruppen Geologen und Dampfschmiede zuerst.", "Magiestoff looten und zwischen den Lagern wechseln."],
+        "risks": "Elitäre Wachposten bewachen einige Lager." }
+    },
+    {
+      "id": "xp-searing-lava-spiders", "rids": ["searing-lavaspider"], "levels": "46–50", "pack": "1–2",
+      "new": { "zone": "Searing Gorge", "mobs": ["Greater Lava Spider", "Searing Lava Spider"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Lava spiders in Searing Gorge: single-target XP lead for the high 40s.",
+        "steps": ["Pull single spiders.", "Use frost or physical damage – they resist fire.", "Circle the spawn area."] },
+      "de": { "how": "Lavaspinnen in der Sengenden Schlucht: Einzelziel-XP-Tipp für die hohen 40er.",
+        "steps": ["Einzelne Spinnen ziehen.", "Frost- oder physischen Schaden nutzen – sie widerstehen Feuer.", "Das Spawngebiet umrunden."] }
+    },
+    {
+      "id": "xp-silverpine-fenris-isle", "rids": ["fenris"], "levels": "18–22", "pack": "2–4",
+      "new": { "zone": "Silverpine Forest", "mobs": ["Rot Hide Brute", "Rot Hide Plague Weaver", "Rot Hide Savage", "Raging Rot Hide"], "exact": true, "objectives": ["xp", "cloth"] },
+      "en": { "how": "Rot Hide gnolls on Fenris Isle and the east shore of Silverpine: dense gnoll camps for 18–22.",
+        "steps": ["Swim to the isle and clear from the beach up.", "Kill Plague Weavers first; group the melee gnolls.", "Loot Linen/Wool and coin, loop the keep."] },
+      "de": { "how": "Gnolle der Moderfelle auf der Fenrisinsel und am Ostufer des Silberwalds: dichte Gnolllager für 18–22.",
+        "steps": ["Zur Insel schwimmen und vom Strand nach oben räumen.", "Seuchenwirker zuerst töten; Nahkampf-Gnolle sammeln.", "Leinen/Wolle und Münzen looten, die Feste umrunden."] }
+    },
+    {
+      "id": "xp-stv-raptors", "rids": ["stv-raptors-gromgol"], "levels": "33–41", "pack": "2–3",
+      "en": { "how": "Raptors in western Stranglethorn near Grom'gol: dense, skinnable melee beasts – a historical AoE spot with Medium/Heavy Leather.",
+        "steps": ["Start with Lashtails near Grom'gol, later Jungle Stalkers further south.", "Group a few raptors for AoE or kill them singly; skin every one.", "Circle the jungle between the river and the coast."],
+        "risks": "Raptors hit fast; Jungle Stalkers at 40+ are much stronger." },
+      "de": { "how": "Raptoren im Westen des Schlingendorntals bei Grom'gol: dichte, kürschnerbare Nahkampfbestien – historischer AoE-Spot mit mittlerem/schwerem Leder.",
+        "steps": ["Mit Schmetterschwänzen bei Grom'gol beginnen, später Dschungelpirscher weiter südlich.", "Einige Raptoren für AoE sammeln oder einzeln töten; jeden kürschnern.", "Den Dschungel zwischen Fluss und Küste umrunden."],
+        "risks": "Raptoren schlagen schnell zu; Dschungelpirscher ab 40 sind deutlich stärker." }
+    },
+    {
+      "id": "wool-stv-kurzen", "rids": ["stv-kurzen"], "levels": "32–37", "pack": "2–3",
+      "en": { "how": "Kurzen's rebels around the compound in northern Stranglethorn: humanoids with Wool/Silk and coin; the cave behind is optional.",
+        "steps": ["Clear the outdoor Jungle Fighters and Commandos first.", "Kill Medicine Men and Headshrinkers first in mixed groups.", "Loot cloth and loop the compound; Colonel Kurzen's cave only with a group."],
+        "risks": "Kurzen Elites and Shadow Hunters near the cave." },
+      "de": { "how": "Kurzens Rebellen am Lager im Norden des Schlingendorntals: Humanoide mit Wolle/Seide und Münzen; die Höhle dahinter ist optional.",
+        "steps": ["Zuerst die Dschungelkämpfer und Kommandosoldaten draußen räumen.", "In gemischten Gruppen Medizinmänner und Kopfschrumpfer zuerst.", "Stoff looten und das Lager umrunden; Colonel Kurzens Höhle nur mit Gruppe."],
+        "risks": "Kurzens Elitesoldaten und Schattenjäger nahe der Höhle." }
+    },
+    {
+      "id": "silk-stv-venture-nazferiti", "rids": ["stv-venture"], "levels": "34–37", "pack": "1–3",
+      "en": { "how": "Venture Co. geologists and miners at the Nazferiti operation in northern Stranglethorn: caster-heavy humanoids with Silk, coin and nearby ore.",
+        "steps": ["Pull Geologists one at a time with line of sight.", "Group the miners and mechanics where it is open.", "Loot Silk and mine the nodes around the camp."] },
+      "de": { "how": "Geologen und Minenarbeiter der Venture Co. am Nazferiti-Betrieb im Norden des Schlingendorntals: zauberlastige Humanoide mit Seide, Münzen und Erz in der Nähe.",
+        "steps": ["Geologen einzeln per Sichtlinie ziehen.", "Minenarbeiter und Mechaniker sammeln, wo es offen ist.", "Seide looten und die Vorkommen ums Lager abbauen."] }
+    },
+    {
+      "id": "xp-stv-murkgill", "rids": ["stv-murlocs"], "levels": "35–38", "pack": "2–3",
+      "new": { "zone": "Stranglethorn Vale", "mobs": ["Murkgill"], "objectives": ["xp"] },
+      "en": { "how": "Murkgill murlocs on the coast north of Grom'gol: a Classic grind route for 35–38.",
+        "steps": ["Walk the shoreline and tag murlocs.", "Kill the Oracles first.", "Loop the coast; stay clear of the elite Saltscale further north."] },
+      "de": { "how": "Murlocs der Düsterkiemen an der Küste nördlich von Grom'gol: Classic-Grindroute für 35–38.",
+        "steps": ["Die Uferlinie ablaufen und Murlocs markieren.", "Zuerst die Orakel töten.", "Die Küste im Kreis; von den elitären Salzschuppen weiter nördlich fernhalten."] }
+    },
+    {
+      "id": "mageweave-stv-naga", "rids": ["stv-jaguero"], "levels": "42–45", "pack": "1–3",
+      "new": { "zone": "Stranglethorn Vale", "mobs": ["Naga Explorer"], "exact": true, "objectives": ["cloth", "xp"] },
+      "en": { "how": "Naga on the southern coast of Stranglethorn (Jaguero Isle area): mixed naga with Mageweave and coin for 42–45.",
+        "steps": ["Pull single naga from the shore.", "Expect water casts; fight on land.", "Loot Mageweave and work along the coast."] },
+      "de": { "how": "Naga an der Südküste des Schlingendorntals (Gegend der Jaguero-Insel): gemischte Naga mit Magiestoff und Münzen für 42–45.",
+        "steps": ["Einzelne Naga vom Ufer ziehen.", "Mit Wasserzaubern rechnen; an Land kämpfen.", "Magiestoff looten und an der Küste entlang arbeiten."] }
+    },
+    {
+      "id": "xp-stv-nessingwary", "rids": ["stv-north-tigers"], "levels": "30–35", "pack": "1–2",
+      "en": { "how": "Young tigers and panthers around Nessingwary's camp in northern Stranglethorn: skinnable beasts for Medium Leather and the hunting quests at 30–35.",
+        "steps": ["Pull single cats in the clearing around the camp.", "Skin every cat.", "Keep circling – competition for quest mobs can be high."] },
+      "de": { "how": "Junge Tiger und Panther um Nessingwarys Lager im Norden des Schlingendorntals: kürschnerbare Bestien für mittleres Leder und die Jagdquests mit 30–35.",
+        "steps": ["Einzelne Katzen auf der Lichtung ums Lager ziehen.", "Jede Katze kürschnern.", "Weiter im Kreis – um die Questmobs gibt es oft Konkurrenz."] }
+    },
+    {
+      "id": "leather-stv-shadowmaw", "rids": ["stv-gromgol-beasts"], "levels": "36–40", "pack": "1–2",
+      "new": { "zone": "Stranglethorn Vale", "mobs": ["Shadowmaw Panther", "Elder Stranglethorn Tiger"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Shadowmaw panthers and elder tigers in the jungle south and east of Grom'gol: Medium/Heavy Leather and steady XP for 36–40.",
+        "steps": ["Pull single cats – Shadowmaws are stealthed until close.", "Skin every corpse.", "Circle the jungle between the river and the road."] },
+      "de": { "how": "Schattentatzenpanther und alte Tiger im Dschungel südlich und östlich von Grom'gol: mittleres/schweres Leder und stetige XP für 36–40.",
+        "steps": ["Einzelne Katzen ziehen – Schattentatzen sind getarnt, bis du nah bist.", "Jede Leiche kürschnern.", "Den Dschungel zwischen Fluss und Straße umrunden."] }
+    },
+    {
+      "id": "leather-stv-crystal-spine", "rids": ["stv-basilisks"], "levels": "34–36", "pack": "1",
+      "new": { "zone": "Stranglethorn Vale", "mobs": ["Crystal Spine Basilisk"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Crystal Spine Basilisks on the western ridge of northern Stranglethorn: skinnable single targets around 35; watch the stun.",
+        "steps": ["Pull one basilisk at a time.", "Keep a stun break or health buffer for the petrify.", "Skin and move along the ridge."] },
+      "de": { "how": "Kristallrückenbasilisken am westlichen Kamm des nördlichen Schlingendorntals: kürschnerbare Einzelziele um 35; auf die Betäubung achten.",
+        "steps": ["Einen Basilisken nach dem anderen ziehen.", "Ein Stun-Break oder Lebenspuffer für die Versteinerung bereithalten.", "Kürschnern und den Kamm entlang weiter."] }
+    },
+    {
+      "id": "xp-stv-vile-reef", "rids": ["stv-vile-reef"], "levels": "35–40", "pack": "1",
+      "en": { "how": "The Vile Reef off western Stranglethorn: underwater giant clams for pearls plus the Lesser Water Elementals; gathering, no kill rate implied.",
+        "steps": ["Dive along the reef and open every clam.", "Kill water elementals that get in the way.", "Surface for air regularly; sell pearls on the auction house."] },
+      "de": { "how": "Das Üble Riff vor dem westlichen Schlingendorntal: Riesenmuscheln unter Wasser für Perlen plus kleine Wasserelementare; Sammeln, keine Kill-Rate.",
+        "steps": ["Am Riff entlang tauchen und jede Muschel öffnen.", "Wasserelementare im Weg töten.", "Regelmäßig auftauchen; Perlen im Auktionshaus verkaufen."] }
+    },
+    { "id": "aoe-swamp-marsh-murlocs", "rids": ["mistyreed"] },
+    {
+      "id": "xp-swamp-deathstrike-tarantulas", "rids": ["stagalbog"], "levels": "40–44", "pack": "2–4",
+      "new": { "zone": "Swamp of Sorrows", "mobs": ["Deathstrike Tarantula"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Deathstrike Tarantulas around Stagalbog in the south-east swamp: melee spiders, a historical AoE lead for 40–44.",
+        "steps": ["Tag spiders while walking around the bog.", "Stack them for AoE or kill them singly.", "Loop the bog."],
+        "risks": "Poison stacks." },
+      "de": { "how": "Todesstoßtaranteln um den Stagalbogmorast im Südosten der Sümpfe: Nahkampfspinnen, historischer AoE-Tipp für 40–44.",
+        "steps": ["Beim Umrunden des Morasts Spinnen markieren.", "Für AoE sammeln oder einzeln töten.", "Den Morast im Kreis ablaufen."],
+        "risks": "Gift stapelt sich." }
+    },
+    {
+      "id": "xp-swamp-lost-ones", "rids": ["lost-ones"], "levels": "35–39", "pack": "2–4",
+      "new": { "zone": "Swamp of Sorrows", "mobs": ["Lost One Mudlurker", "Lost One Fisherman", "Lost One Hunter", "Lost One Muckdweller"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Lost One draenei in the northern Swamp of Sorrows: melee humanoids, a historical mage AoE camp for 35–39.",
+        "steps": ["Pull the outer Lost Ones to the open swamp.", "Group the melee; avoid Seers and Riftseekers in the same pull.", "Loot and circle the huts."] },
+      "de": { "how": "Verirrte Draenei im Norden der Sümpfe des Elends: Nahkampf-Humanoide, historisches AoE-Lager für Magier mit 35–39.",
+        "steps": ["Die äußeren Verirrten in den offenen Sumpf ziehen.", "Nahkämpfer sammeln; Seher und Risssucher nicht im selben Pull.", "Looten und die Hütten umrunden."] }
+    },
+    {
+      "id": "leather-swamp-jaguars", "rids": ["swamp-jaguars"], "levels": "36–38", "pack": "1–2",
+      "new": { "zone": "Swamp of Sorrows", "mobs": ["Swamp Jaguar"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Swamp Jaguars in the western swamp: dense skinnable cats for Medium Leather at 36–38.",
+        "steps": ["Pull single jaguars.", "Skin every one.", "Loop the western swamp."] },
+      "de": { "how": "Sumpfjaguare im westlichen Sumpf: dichte kürschnerbare Katzen für mittleres Leder mit 36–38.",
+        "steps": ["Einzelne Jaguare ziehen.", "Jeden kürschnern.", "Den westlichen Sumpf im Kreis ablaufen."] }
+    },
+    {
+      "id": "mat-swamp-swampwalkers", "rids": ["swamp-walker"], "levels": "38–41", "pack": "1",
+      "new": { "zone": "Swamp of Sorrows", "mobs": ["Swampwalker", "Swampwalker Elder"], "exact": true, "objectives": ["materials", "xp"] },
+      "en": { "how": "Swampwalkers in the western swamp: elemental plants with Life-type drops; single-target lead around 39.",
+        "steps": ["Pull one walker at a time.", "Loot the materials.", "Circle the swamp edge."] },
+      "de": { "how": "Sumpfwandler im westlichen Sumpf: elementare Pflanzen mit Lebens-Drops; Einzelziel-Tipp um 39.",
+        "steps": ["Einen Wandler nach dem anderen ziehen.", "Die Materialien looten.", "Den Sumpfrand im Kreis ablaufen."] }
+    },
+    {
+      "id": "aoe-hinterlands-sludges", "rids": ["skulk", "hinter-green-sludge"], "levels": "46–50", "pack": "3–6",
+      "en": { "how": "Green Sludges and Jade Oozes around Skulk Rock in central Hinterlands: slow melee oozes, a historical AoE camp with vendor junk and Mithril in the cave.",
+        "steps": ["Tag oozes around the rock until a pack follows.", "Stack them and AoE – they are slow and melee.", "Mine the Skulk Rock nodes and loop."],
+        "risks": "Some oozes apply poison; do not merge both camps until you know the respawn." },
+      "de": { "how": "Grüne Schlämme und jadegrüne Brühschlammer am Schleichfels im Zentrum des Hinterlands: langsame Nahkampf-Schlammer, historisches AoE-Lager mit Händlerkram und Mithril in der Höhle.",
+        "steps": ["Um den Fels Schlammer markieren, bis ein Pack folgt.", "Sammeln und per AoE töten – sie sind langsam und Nahkämpfer.", "Die Vorkommen am Schleichfels abbauen und weiter im Kreis."],
+        "risks": "Einige Schlammer vergiften; beide Lager erst zusammenlegen, wenn du den Respawn kennst." }
+    },
+    {
+      "id": "xp-hinterlands-owlbeasts", "rids": ["hinter-owlbeasts"], "levels": "42–47", "pack": "1–2",
+      "new": { "zone": "The Hinterlands", "mobs": ["Vicious Owlbeast", "Primitive Owlbeast", "Savage Owlbeast"], "exact": true, "objectives": ["xp"] },
+      "en": { "how": "Owlbeasts in the western Hinterlands: steady XP for 42–47 with vendor drops.",
+        "steps": ["Pull single owlbeasts.", "Loot and sell the drops.", "Loop the western hills."] },
+      "de": { "how": "Eulenbestien im westlichen Hinterland: stetige XP für 42–47 mit Händlerdrops.",
+        "steps": ["Einzelne Eulenbestien ziehen.", "Looten und die Drops verkaufen.", "Die westlichen Hügel im Kreis ablaufen."] }
+    },
+    {
+      "id": "leather-hinterlands-silvermane", "rids": ["hinter-wolves"], "levels": "42–49", "pack": "1–2",
+      "new": { "zone": "The Hinterlands", "mobs": ["Silvermane Wolf", "Silvermane Howler", "Silvermane Stalker", "Mangy Silvermane"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Silvermane wolves through the interior Hinterlands: a skinning circuit for Heavy and Thick Leather.",
+        "steps": ["Ride the interior and pull single wolves.", "Skin everything.", "Keep the loop going – targets are spread out."] },
+      "de": { "how": "Silbermähnenwölfe im Inneren des Hinterlands: Kürschnerrunde für schweres und dickes Leder.",
+        "steps": ["Das Innere abreiten und einzelne Wölfe ziehen.", "Alles kürschnern.", "Die Runde halten – die Ziele sind verstreut."] }
+    },
+    {
+      "id": "leather-hinterlands-turtles", "rids": ["hinter-turtles"], "levels": "48–51", "pack": "1",
+      "en": { "how": "Saltwater Snapjaws on the eastern Hinterlands coast: Turtle Scales, Thick Leather and a chance at Golden Pearls.",
+        "steps": ["Walk the beach and pull single turtles.", "Skin them; keep scales and pearls.", "Follow the coast and back – watch for aggro from the water."] },
+      "de": { "how": "Salzwasserschnappkiefer an der Ostküste des Hinterlands: Schildkrötenschuppen, dickes Leder und eine Chance auf goldene Perlen.",
+        "steps": ["Den Strand ablaufen und einzelne Schildkröten ziehen.", "Kürschnern; Schuppen und Perlen behalten.", "Der Küste folgen und zurück – auf Aggro aus dem Wasser achten."] }
+    },
+    {
+      "id": "aoe-wpl-weeping-cave", "rids": ["weeping-cave"], "levels": "55–60", "pack": "4–10",
+      "new": { "zone": "Western Plaguelands", "mobs": ["Vile Slime", "Devouring Ooze", "Rotting Behemoth", "Large Vile Slime"], "exact": true, "at": [64, 37], "r": 6, "objectives": ["gold", "materials"], "aoe": true },
+      "en": { "how": "The Weeping Cave in eastern Western Plaguelands: ooze packs cycled by a geared Protection Paladin. Frostadamus reports about 100 g/h over ~15 hours (hours ranged 60–180), with Mining as a big part of it.",
+        "steps": ["Enter the cave and start with small pulls before going for creator-sized packs.", "Block/reflect build: gather a pack, Consecration and Holy Shield, keep the block chance up.", "Mine every node in the cave between packs; loop the cave and reset with the respawn."],
+        "classes": { "paladin": "Protection with reflect/block gear (the creator's gear cost ~1,000 g per a summary).", "mage": "Not demonstrated; smaller Blizzard pulls may work." },
+        "risks": "Big pulls need expensive gear; hours vary a lot." },
+      "de": { "how": "Die Weinende Höhle im Osten der Westlichen Pestländer: Schlammerpacks, die ein ausgerüsteter Schutzpaladin abarbeitet. Frostadamus meldet etwa 100 g/h über ~15 Stunden (einzelne Stunden 60–180), ein großer Teil davon aus Bergbau.",
+        "steps": ["In die Höhle und mit kleinen Pulls beginnen, bevor du Packs in Creator-Größe ziehst.", "Block/Reflexions-Skillung: Pack sammeln, Weihe und Heiliger Schild, Blockchance hochhalten.", "Zwischen den Packs jedes Vorkommen abbauen; die Höhle im Kreis und mit dem Respawn neu starten."],
+        "classes": { "paladin": "Schutz mit Reflexions-/Block-Ausrüstung (die Ausrüstung des Creators kostete laut Zusammenfassung ~1.000 g).", "mage": "Nicht gezeigt; kleinere Blizzard-Pulls könnten gehen." },
+        "risks": "Große Pulls brauchen teure Ausrüstung; die Stunden schwanken stark." }
+    },
+    { "id": "aoe-wpl-hearthglen", "rids": ["hearthglen"] },
+    { "id": "rune-wpl-dalsons", "rids": ["dalson"] },
+    { "id": "rune-wpl-sorrow-hill", "rids": ["sorrow"] },
+    { "id": "aoe-wpl-northridge", "rids": ["northridge"] },
+    { "id": "gold-wpl-spiders-bears", "rids": ["wpl-bears", "wpl-venommist"] },
+    {
+      "id": "rune-wpl-felstone", "rids": ["felstone"], "levels": "51–58", "pack": "3–6",
+      "en": { "how": "Felstone Field in Western Plaguelands: undead around the farm with Runecloth – historical AoE spot, avoid the warlocks in the house.",
+        "steps": ["Pull the skeletons and ghouls on the field away from the house.", "Stack them for Consecration or Blizzard.", "Loot Runecloth and loop the field."],
+        "risks": "Casters in the farmhouse." },
+      "de": { "how": "Felsteinfeld in den Westlichen Pestländern: Untote um den Hof mit Runenstoff – historischer AoE-Spot, die Hexenmeister im Haus meiden.",
+        "steps": ["Skelette und Ghule auf dem Feld weg vom Haus ziehen.", "Für Weihe oder Blizzard sammeln.", "Runenstoff looten und das Feld im Kreis ablaufen."],
+        "risks": "Zauberer im Bauernhaus." }
+    },
+    {
+      "id": "rune-wpl-andorhal", "rids": ["andorhal"], "levels": "54–58", "pack": "2–5",
+      "en": { "how": "The Ruins of Andorhal: dense mixed undead with Runecloth for 54–58; dangerous patrols, so stay at the edges.",
+        "steps": ["Work the outer streets and pull with line of sight.", "Kill Sorcerers and Acolytes first; group the ghouls.", "Loot Runecloth and loop the outskirts."],
+        "risks": "Skeletal Warlords and patrols in the centre." },
+      "de": { "how": "Die Ruinen von Andorhal: dichte gemischte Untote mit Runenstoff für 54–58; gefährliche Patrouillen, daher am Rand bleiben.",
+        "steps": ["Die äußeren Straßen abarbeiten und per Sichtlinie ziehen.", "Zauberhexer und Akolythen zuerst töten; Ghule sammeln.", "Runenstoff looten und den Stadtrand umrunden."],
+        "risks": "Skelettkriegsherren und Patrouillen im Zentrum." }
+    },
+    { "id": "aoe-westfall-defias", "rids": ["westfall-defias"] },
+    { "id": "wool-westfall-riverpaw", "rids": ["westfall-riverpaw"] },
+    {
+      "id": "xp-westfall-coyotes", "rids": ["westfall-coyotes"], "levels": "10–12", "pack": "1–2",
+      "new": { "zone": "Westfall", "mobs": ["Coyote", "Coyote Packleader"], "exact": true, "objectives": ["xp", "skinning"] },
+      "en": { "how": "Coyotes in northern Westfall: a basic low-level beast circuit for XP and Light Leather.",
+        "steps": ["Pull single coyotes along the fields.", "Skin them.", "Loop the fields until 12."] },
+      "de": { "how": "Kojoten im Norden der Westlichen Ebenen: einfache Bestienrunde auf niedriger Stufe für XP und leichtes Leder.",
+        "steps": ["Einzelne Kojoten an den Feldern ziehen.", "Kürschnern.", "Die Felder bis Stufe 12 im Kreis ablaufen."] }
+    },
+    {
+      "id": "leather-westfall-goretusks", "rids": ["westfall-goretusk"], "levels": "12–17", "pack": "1–2",
+      "new": { "zone": "Westfall", "mobs": ["Goretusk", "Young Goretusk", "Great Goretusk"], "exact": true, "objectives": ["skinning", "xp"] },
+      "en": { "how": "Goretusks across Westfall: Light Leather, Goretusk Livers for cooking and the snout quest drops.",
+        "steps": ["Pull single boars.", "Skin them and keep the livers.", "Loop the central fields."] },
+      "de": { "how": "Geiferzahn-Eber in den Westlichen Ebenen: leichtes Leder, Geiferzahnleber zum Kochen und die Schnauzen-Questdrops.",
+        "steps": ["Einzelne Eber ziehen.", "Kürschnern und die Leber behalten.", "Die zentralen Felder im Kreis ablaufen."] }
+    },
+    {
+      "id": "linen-westfall-defias-jangolode", "rids": ["westfall-jangerlode"], "levels": "12–16", "pack": "1–3",
+      "en": { "how": "Jangolode Mine in northern Westfall: kobolds and Defias in a dense cave with Linen, coin and copper nodes.",
+        "steps": ["Clear the Defias outside the mine.", "Pull the kobolds inside in small groups.", "Mine the copper on the way out."],
+        "risks": "Tight cave – early AoE only with a solid toolkit." },
+      "de": { "how": "Die Jangolode-Mine im Norden der Westlichen Ebenen: Kobolde und Defias in einer dichten Höhle mit Leinen, Münzen und Kupfervorkommen.",
+        "steps": ["Die Defias vor der Mine räumen.", "Die Kobolde drinnen in kleinen Gruppen ziehen.", "Auf dem Weg hinaus das Kupfer abbauen."],
+        "risks": "Enge Höhle – frühes AoE nur mit guter Ausstattung." }
+    },
+    { "id": "aoe-wetlands-bluegill", "rids": ["bluegill"] },
+    { "id": "aoe-wetlands-mosshide", "rids": ["mosshide"] },
+    { "id": "wool-wetlands-dragonmaw", "rids": ["angerfang"] },
+    {
+      "id": "leather-wetlands-crimson-whelps", "rids": ["wetlands-crimson"], "levels": "25–27", "pack": "1–2",
+      "en": { "how": "Crimson Whelps near Grim Batol in eastern Wetlands: leather and scales, with the rare Tiny Crimson Whelpling pet as the jackpot drop.",
+        "steps": ["Pull single whelps around the ridge.", "Skin every whelp.", "Keep looping – the pet drop is rare, count it as a bonus."] },
+      "de": { "how": "Purpurrote Welpen bei Grim Batol im Osten des Sumpflands: Leder und Schuppen, dazu das seltene Haustier Winziger purpurroter Welpling als Glücksdrop.",
+        "steps": ["Einzelne Welpen am Kamm ziehen.", "Jeden Welpen kürschnern.", "Weiter im Kreis – der Haustier-Drop ist selten, zählt nur als Bonus."] }
+    },
+    {
+      "id": "leather-wetlands-whelgar", "rids": ["wetlands-whelgar"], "levels": "23–27", "pack": "1–3",
+      "en": { "how": "Mottled raptors around Whelgar's Excavation: dense raptors for Light/Medium Leather and XP.",
+        "steps": ["Pull raptors around the dig site.", "Skin every raptor.", "Loop the excavation."] },
+      "de": { "how": "Gescheckte Raptoren um Whelgars Ausgrabungsstätte: dichte Raptoren für leichtes/mittleres Leder und XP.",
+        "steps": ["Raptoren um die Grabungsstätte ziehen.", "Jeden Raptor kürschnern.", "Die Ausgrabung im Kreis ablaufen."] }
+    }
+  ],
+  "skip": {
+    "burning-shaman": "Mobs not named in the source (video chapter only, coordinates 89,57); no camp to attach without guessing.",
+    "party-dusk-group": "Broad leveling record: exact camp and composition unknown, rate is a video chapter claim.",
+    "party-dusk-solo": "Broad leveling record: exact camp and class unknown.",
+    "fungal": "Unconfirmed directory snapshot; Fungal Vale camp mobs not identified in the spawn data.",
+    "noxious": "Unconfirmed directory snapshot; Noxious Glade camp mobs not identified in the spawn data."
+  }
+}
