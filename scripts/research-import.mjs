@@ -24,7 +24,19 @@ const O = { sources: {}, entries: [], skip: {} };
 for (const f of fs.readdirSync(OVERLAY_DIR).filter((n) => n.endsWith('.json')).sort()) {
   const part = JSON.parse(fs.readFileSync(path.join(OVERLAY_DIR, f), 'utf8'));
   for (const [k, v] of Object.entries(part.sources ?? {})) { if (O.sources[k]) throw new Error(`overlay ${f}: duplicate source ${k}`); O.sources[k] = v; }
-  for (const e of part.entries ?? []) O.entries.push({ ...e, _file: f });
+  for (const e of part.entries ?? []) {
+    // a later file may add to an entry of an earlier one (more research ids, reports, sources, class ratings, texts)
+    const prev = O.entries.find((x) => x.id === e.id);
+    if (!prev) { O.entries.push({ ...e, _file: f }); continue; }
+    if (e.new && prev.new) throw new Error(`overlay ${f}: ${e.id} defined as new twice`);
+    const lang = (a = {}, b = {}) => ({ ...a, ...b, ...(a.classes || b.classes ? { classes: { ...a.classes, ...b.classes } } : {}) });
+    Object.assign(prev, {
+      ...e, _file: `${prev._file}+${f}`, new: prev.new ?? e.new,
+      rids: [...(prev.rids ?? []), ...(e.rids ?? [])], src: [...(prev.src ?? []), ...(e.src ?? [])],
+      reports: [...(prev.reports ?? []), ...(e.reports ?? [])], classes: { ...prev.classes, ...e.classes },
+      en: lang(prev.en, e.en), de: lang(prev.de, e.de),
+    });
+  }
   for (const [k, v] of Object.entries(part.skip ?? {})) { if (O.skip[k]) throw new Error(`overlay ${f}: duplicate skip ${k}`); O.skip[k] = v; }
 }
 const C = JSON.parse(fs.readFileSync(path.join(DATA, 'community-spots.json'), 'utf8'));

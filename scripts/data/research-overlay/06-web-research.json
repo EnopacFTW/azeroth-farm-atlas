@@ -1,0 +1,1980 @@
+{
+ "_doc": "Web research 2026-12-21: farms and figures from WarcraftMaps, RankedBoost (open world and dungeons), MetaBot, WoWBiS, TimeSaver and GamingCY, checked against the spawn data. Figures are as published (models are marked \"estimate\"); no numbers were added.",
+ "sources": {
+  "wm_gold": {
+   "site": "WarcraftMaps",
+   "title": "WoW Forever gold – AH-ranked farm spots",
+   "url": "https://warcraftmaps.com/gold",
+   "date": "2026-12-21",
+   "kind": "ah_ranking"
+  },
+  "wm_rogue": {
+   "site": "WarcraftMaps",
+   "title": "WoW Forever rogue gold farming",
+   "url": "https://warcraftmaps.com/classes/rogue/gold-farming",
+   "date": "2026-12-21",
+   "kind": "class_guide"
+  },
+  "wm_hunter": {
+   "site": "WarcraftMaps",
+   "title": "WoW Forever hunter gold farming",
+   "url": "https://warcraftmaps.com/classes/hunter/gold-farming",
+   "date": "2026-12-14",
+   "kind": "class_guide"
+  },
+  "wm_paladin": {
+   "site": "WarcraftMaps",
+   "title": "WoW Forever paladin gold farming",
+   "url": "https://warcraftmaps.com/classes/paladin/gold-farming",
+   "date": "2026-12-09",
+   "kind": "class_guide"
+  },
+  "wm_mage": {
+   "site": "WarcraftMaps",
+   "title": "WoW Forever mage gold farming",
+   "url": "https://warcraftmaps.com/classes/mage/gold-farming",
+   "date": "2026-12-09",
+   "kind": "class_guide"
+  },
+  "wm_warlock": {
+   "site": "WarcraftMaps",
+   "title": "WoW Forever warlock gold farming",
+   "url": "https://warcraftmaps.com/classes/warlock/gold-farming",
+   "date": "2026-12-14",
+   "kind": "class_guide"
+  },
+  "rb_dungeons": {
+   "site": "RankedBoost",
+   "title": "WoW Forever dungeon gold farming",
+   "url": "https://rankedboost.com/world-of-warcraft/forever/gold-farming/dungeon-farming/",
+   "date": "2026-12-21",
+   "kind": "ah_model"
+  },
+  "wowbis_gold": {
+   "site": "WoWBiS",
+   "title": "WoW Forever gold farming (calculator and timed hours)",
+   "url": "https://wowbis.app/guides/wow-forever-gold-farming/",
+   "date": "2026-12-14",
+   "kind": "guide_with_calculator"
+  }
+ },
+ "entries": [
+  {
+   "id": "xp-silverpine-pyrewood",
+   "levels": "13–15",
+   "pack": "2–3",
+   "src": [
+    "timesaver_hyper"
+   ],
+   "classes": {
+    "paladin": 3,
+    "warrior": 3
+   },
+   "new": {
+    "zone": "Silverpine Forest",
+    "mobs": [
+     "Pyrewood"
+    ],
+    "friendlyElite": true,
+    "objectives": [
+     "xp",
+     "cloth"
+    ]
+   },
+   "en": {
+    "how": "Pyrewood Village in southern Silverpine: elite villagers (13–15) that only the Horde can attack. Players rate it the best XP camp of the bracket, and its respawn was sped up in the Forever beta. Linen drops from about 39% of kills.",
+    "steps": [
+     "Come as a group of 2–3, or as a Paladin or Warrior who can tank two elites.",
+     "Pull one or two villagers at a time from the edge of the village; never run through its centre.",
+     "Kill the Elders (casters) first, loot Linen and work around the village as it respawns."
+    ],
+    "risks": "Every villager is elite: an extra one in a pull kills most solo characters. Alliance players cannot attack them."
+   },
+   "de": {
+    "how": "Dorf Pyrewood im Süden des Silberwalds: elitäre Dorfbewohner (13–15), die nur die Horde angreifen kann. Spieler nennen es das beste XP-Lager der Stufen, und der Respawn wurde in der Forever-Beta beschleunigt. Leinenstoff fällt bei etwa 39 % der Kills.",
+    "steps": [
+     "Zu zweit oder dritt kommen – oder als Paladin oder Krieger, der zwei Elite tanken kann.",
+     "Vom Dorfrand je ein oder zwei Bewohner ziehen; nie durch die Dorfmitte laufen.",
+     "Älteste (Zauberwirker) zuerst töten, Leinenstoff looten und dem Respawn folgend ums Dorf arbeiten."
+    ],
+    "risks": "Alle Bewohner sind Elite: Ein Mob zu viel tötet die meisten Solo-Charaktere. Allianzspieler können sie nicht angreifen."
+   }
+  },
+  {
+   "id": "xp-stonetalon-grimtotem",
+   "levels": "14–16",
+   "pack": "2–3",
+   "src": [
+    "timesaver_hyper"
+   ],
+   "new": {
+    "zone": "Stonetalon Mountains",
+    "mobs": [
+     "Grimtotem"
+    ],
+    "at": [
+     80,
+     87
+    ],
+    "r": 8,
+    "objectives": [
+     "xp",
+     "cloth"
+    ]
+   },
+   "en": {
+    "how": "Grimtotem camp in the south-east of Stonetalon (Ruffians, Mercenaries, Brutes, Sorcerers, 14–16): a fast-respawning XP camp with Linen on about 65% of kills.",
+    "steps": [
+     "Pull from the outside of the camp, two mobs at a time.",
+     "Interrupt or kill Sorcerers first.",
+     "Loot Linen and keep circling; the camp refills quickly."
+    ],
+    "risks": "A player report from Nov 6 calls the camp dangerous even on an empty layer: the respawn can land on you mid-fight."
+   },
+   "de": {
+    "how": "Grimmtotem-Lager im Südosten des Steinkrallengebirges (Grobiane, Söldner, Schläger, Zauberhexer, 14–16): schnell nachwachsendes XP-Lager mit Leinenstoff bei etwa 65 % der Kills.",
+    "steps": [
+     "Vom Lagerrand je zwei Mobs ziehen.",
+     "Zauberhexer zuerst unterbrechen oder töten.",
+     "Leinenstoff looten und weiter kreisen; das Lager füllt sich schnell wieder."
+    ],
+    "risks": "Ein Spielerbericht vom 6. Nov. nennt das Lager selbst auf leerem Layer gefährlich: Der Respawn kann mitten im Kampf auf einem landen."
+   }
+  },
+  {
+   "id": "leather-arathi-highland-thrashers",
+   "levels": "33–34",
+   "pack": "1–2",
+   "src": [
+    "r_v2_meta"
+   ],
+   "reports": [
+    {
+     "g": [
+      69
+     ],
+     "kind": "estimate",
+     "basis": "AH price model, 109 kills/h; carried by Pattern: Big Voodoo Mask drops",
+     "date": "2026-12",
+     "specs": [],
+     "src": "r_v2_meta"
+    }
+   ],
+   "new": {
+    "zone": "Arathi Highlands",
+    "mobs": [
+     "Highland Thrasher"
+    ],
+    "exact": true,
+    "objectives": [
+     "xp",
+     "skinning"
+    ]
+   },
+   "en": {
+    "how": "Highland Thrashers (raptors, 33–34) in central and south-west Arathi: skinnable beasts the MetaBot table rates highest of its 30s spots because of a rare pattern drop. The figure is a price model, not a timed hour.",
+    "steps": [
+     "Ride the open fields around the Thrasher spawns and pull them one or two at a time.",
+     "Skin every corpse; pick up herbs between pulls.",
+     "Sell Raptor Flesh and leather; post the Big Voodoo Mask pattern on the auction house when it drops."
+    ],
+    "risks": "The high model figure depends on a rare pattern: without it the hour is leather and meat only.",
+    "sell": [
+     "Pattern: Big Voodoo Mask – auction house (rare).",
+     "Raptor Flesh and leather – auction house."
+    ]
+   },
+   "de": {
+    "how": "Hochlandhauer (Raptoren, 33–34) im zentralen und südwestlichen Arathi: häutbare Wildtiere, die die MetaBot-Tabelle wegen eines seltenen Musters am höchsten unter ihren 30er-Spots bewertet. Der Wert ist ein Preismodell, keine gemessene Stunde.",
+    "steps": [
+     "Über die offenen Felder an den Spawns reiten und je ein bis zwei Hauer ziehen.",
+     "Jede Leiche häuten; zwischen den Pulls Kräuter mitnehmen.",
+     "Raptorfleisch und Leder verkaufen; das Muster Große Voodoomaske ins Auktionshaus stellen, wenn es fällt."
+    ],
+    "risks": "Der hohe Modellwert hängt an einem seltenen Muster: Ohne es bleibt die Stunde bei Leder und Fleisch.",
+    "sell": [
+     "Muster: Große Voodoomaske – Auktionshaus (selten).",
+     "Raptorfleisch und Leder – Auktionshaus."
+    ]
+   }
+  },
+  {
+   "id": "xp-ashenvale-zoram",
+   "levels": "18–21",
+   "pack": "2–3",
+   "src": [
+    "r_v2_meta",
+    "wowbis_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      8,
+      10
+     ],
+     "kind": "player",
+     "basis": "reported while levelling at Zoram Strand (incidental income)",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    }
+   ],
+   "new": {
+    "zone": "Ashenvale",
+    "mobs": [
+     "Wrathtail",
+     "Saltspittle"
+    ],
+    "objectives": [
+     "xp"
+    ]
+   },
+   "en": {
+    "how": "Zoram Strand on the Ashenvale coast: Wrathtail naga (18–21) and Saltspittle murlocs. A levelling camp with small side income; the MetaBot table counts about 150 kills per hour on the Myrmidons.",
+    "steps": [
+     "Start at the murloc huts in the south, then follow the coast north to the naga camps.",
+     "Kill Sea Witches and Sorceresses first, pull the melee naga in pairs.",
+     "Vendor the grey drops in Zoram'gar or Astranaar."
+    ],
+    "risks": "Naga casters slow and nuke; avoid pulling two camps along the narrow beach."
+   },
+   "de": {
+    "how": "Zoramstrand an der Küste des Eschentals: Naga der Rächerflossen (18–21) und Murlocs der Salzflossen. Ein Levellager mit kleinem Nebenverdienst; die MetaBot-Tabelle zählt rund 150 Kills pro Stunde bei den Myrmidonen.",
+    "steps": [
+     "Bei den Murlochütten im Süden anfangen, dann der Küste nach Norden zu den Naga-Lagern folgen.",
+     "Meerhexen und Zauberhexerinnen zuerst töten, Nahkampf-Naga paarweise ziehen.",
+     "Graue Beute in Zoram'gar oder Astranaar verkaufen."
+    ],
+    "risks": "Naga-Zauberer verlangsamen und hauen zu; am schmalen Strand nicht zwei Lager gleichzeitig ziehen."
+   }
+  },
+  {
+   "id": "mat-ashenvale-befouled-water",
+   "levels": "23–25",
+   "pack": "1–2",
+   "src": [
+    "r_v2_meta"
+   ],
+   "new": {
+    "zone": "Ashenvale",
+    "mobs": [
+     "Befouled Water Elemental"
+    ],
+    "exact": true,
+    "objectives": [
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Befouled Water Elementals (23–25) along the river and lake in southern Ashenvale: an early source of water reagents; the MetaBot table lists about 137 kills per hour.",
+    "steps": [
+     "Follow the river and lakeshore spawns in a loop.",
+     "Pull singles; they hit with frost and slow you.",
+     "Collect the water drops and sell them in bulk."
+    ],
+    "risks": "Small market: check what water reagents sell for before you spend an hour."
+   },
+   "de": {
+    "how": "Beschmutzte Wasserelementare (23–25) an Fluss und See im südlichen Eschental: frühe Quelle für Wasser-Reagenzien; die MetaBot-Tabelle nennt etwa 137 Kills pro Stunde.",
+    "steps": [
+     "Den Spawns an Fluss und Seeufer in einer Schleife folgen.",
+     "Einzeln ziehen; sie treffen mit Frost und verlangsamen.",
+     "Wasser-Beute sammeln und gebündelt verkaufen."
+    ],
+    "risks": "Kleiner Markt: Vor einer Stunde Farmen prüfen, was Wasser-Reagenzien einbringen."
+   }
+  },
+  {
+   "id": "xp-ashenvale-rotting-slimes",
+   "levels": "20–22",
+   "pack": "1–3",
+   "src": [
+    "r_v2_meta"
+   ],
+   "new": {
+    "zone": "Ashenvale",
+    "mobs": [
+     "Rotting Slime"
+    ],
+    "exact": true,
+    "objectives": [
+     "xp",
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Rotting Slimes (20–22) in eastern Ashenvale: weak, slow oozes for fast kills (about 127 per hour in the MetaBot table) that drop Gelatinous Goo and Shredder Operating Manual pages.",
+    "steps": [
+     "Loop the slime spawns; they are slow, so pull several and fight them in turn.",
+     "Loot Goo and manual pages.",
+     "Sell Goo on the auction house; manual pages go to players collecting the set."
+    ],
+    "risks": "Small market for Goo and pages: the gold comes in bursts, not steadily."
+   },
+   "de": {
+    "how": "Faulende Brühschleimer (20–22) im östlichen Eschental: schwache, langsame Schleimer für schnelle Kills (etwa 127 pro Stunde laut MetaBot-Tabelle), die Gelatineschleim und Seiten der Schredder-Bedienungsanleitung fallen lassen.",
+    "steps": [
+     "Die Schleimer-Spawns ablaufen; sie sind langsam, also mehrere ziehen und nacheinander erledigen.",
+     "Schleim und Anleitungsseiten looten.",
+     "Schleim im Auktionshaus verkaufen; Seiten an Spieler, die das Set sammeln."
+    ],
+    "risks": "Kleiner Markt für Schleim und Seiten: Das Gold kommt schubweise, nicht gleichmäßig."
+   }
+  },
+  {
+   "id": "xp-ashenvale-searing-infernals",
+   "levels": "29–30",
+   "pack": "1–2",
+   "src": [
+    "r_v2_meta"
+   ],
+   "new": {
+    "zone": "Ashenvale",
+    "mobs": [
+     "Searing Infernal"
+    ],
+    "exact": true,
+    "objectives": [
+     "xp"
+    ]
+   },
+   "en": {
+    "how": "Searing Infernals (29–30) at Demon Fall Canyon in south-east Ashenvale: about 130 kills per hour in the MetaBot table; XP with a little fire material on the side.",
+    "steps": [
+     "Ride into the canyon from the road and work the Infernal spawns in a loop.",
+     "Fight one or two at a time; they deal fire damage.",
+     "Leave the satyr camps deeper in the canyon alone unless you want a harder pull."
+    ],
+    "risks": "Fire damage adds up – fire resistance or a healer helps. Small market for the drops."
+   },
+   "de": {
+    "how": "Sengende Höllenbestien (29–30) im Dämonensturz-Canyon im Südosten des Eschentals: rund 130 Kills pro Stunde laut MetaBot-Tabelle; XP mit etwas Feuermaterial nebenbei.",
+    "steps": [
+     "Von der Straße in den Canyon reiten und die Höllenbestien in einer Schleife abarbeiten.",
+     "Je ein oder zwei bekämpfen; sie machen Feuerschaden.",
+     "Die Satyr-Lager tiefer im Canyon meiden, außer man will einen härteren Pull."
+    ],
+    "risks": "Feuerschaden summiert sich – Feuerresistenz oder ein Heiler hilft. Kleiner Markt für die Beute."
+   }
+  },
+  {
+   "id": "mat-desolace-whirlwind",
+   "levels": "32–37",
+   "pack": "1–2",
+   "src": [
+    "rb_gold",
+    "wm_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      71.6
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate for Elemental Air, about 60 kills/h, few spawns",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    },
+    {
+     "g": [
+      20.6
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Kodo Graveyard area (Elemental Air)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    },
+    {
+     "g": [
+      15.9
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Ghost Walker Post area (Elemental Air)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    }
+   ],
+   "new": {
+    "zone": "Desolace",
+    "mobs": [
+     "Whirlwind"
+    ],
+    "objectives": [
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Whirlwind elementals (Rippers, Stormwalkers, Shredders, 32–37) in six small camps across Desolace, around the Kodo Graveyard and Ghost Walker Post and in the south: an Elemental Air farm. The two sources model very different hours (about 16–72 g/h) because they price Elemental Air differently.",
+    "steps": [
+     "Ride a loop through the six elemental camps: Kodo Graveyard, the hills around Ghost Walker Post, then the southern camp.",
+     "Kill each elemental alone; they hit with nature and knock you around.",
+     "Check the auction price of Elemental Air before you start, and sell in stacks."
+    ],
+    "risks": "Few spawns per camp: another farmer halves the hour. Both figures are price models, not timed hours.",
+    "sell": [
+     "Elemental Air – auction house (check the price first)."
+    ]
+   },
+   "de": {
+    "how": "Wirbelelementare (Zerfetzer, Sturmgänger, Schredder, 32–37) in sechs kleinen Lagern über Desolace verteilt, um den Kodofriedhof, Geisterläuferposten und im Süden: eine Farm für Elementarluft. Die beiden Quellen modellieren sehr verschiedene Stunden (etwa 16–72 g/h), weil sie Elementarluft unterschiedlich bepreisen.",
+    "steps": [
+     "Eine Runde durch die sechs Elementarlager reiten: Kodofriedhof, die Hügel um den Geisterläuferposten, dann das südliche Lager.",
+     "Jedes Elementar einzeln töten; sie treffen mit Natur und stoßen zurück.",
+     "Vor dem Start den Auktionspreis von Elementarluft prüfen und stapelweise verkaufen."
+    ],
+    "risks": "Wenige Spawns pro Lager: Ein zweiter Farmer halbiert die Stunde. Beide Werte sind Preismodelle, keine gemessenen Stunden.",
+    "sell": [
+     "Elementarluft – Auktionshaus (Preis vorher prüfen)."
+    ]
+   }
+  },
+  {
+   "id": "mat-needles-boiling-elementals",
+   "levels": "27–29",
+   "pack": "1–2",
+   "src": [
+    "rb_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      14.6
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate for the mixed elementals of Thousand Needles (27–34)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "new": {
+    "zone": "Thousand Needles",
+    "mobs": [
+     "Scalding Elemental",
+     "Boiling Elemental"
+    ],
+    "exact": true,
+    "objectives": [
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Scalding and Boiling Elementals (27–29) at the hot springs north-west of the Galak camps in Thousand Needles: water elementals for Elemental Water and XP.",
+    "steps": [
+     "Ride to the springs west of the Great Lift road and clear the elementals around the pools.",
+     "Pull singles; avoid dragging Galak centaurs from the camp next door.",
+     "Sell the water drops in stacks."
+    ],
+    "risks": "The Galak centaurs nearby add to careless pulls. The figure is a price model for all elementals of the zone."
+   },
+   "de": {
+    "how": "Brühende und Siedende Elementare (27–29) an den heißen Quellen nordwestlich der Galak-Lager in Tausend Nadeln: Wasserelementare für Elementarwasser und XP.",
+    "steps": [
+     "Zu den Quellen westlich der Straße zum Großen Aufzug reiten und die Elementare an den Becken räumen.",
+     "Einzeln ziehen; keine Galak-Zentauren aus dem Nachbarlager mitreißen.",
+     "Wasser-Beute stapelweise verkaufen."
+    ],
+    "risks": "Die Galak-Zentauren nebenan kommen bei unvorsichtigen Pulls dazu. Der Wert ist ein Preismodell für alle Elementare der Zone."
+   }
+  },
+  {
+   "id": "mat-needles-swirling-vortex",
+   "levels": "33–34",
+   "pack": "1",
+   "src": [
+    "rb_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      52
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate for Elemental Air from Swirling Vortex",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "new": {
+    "zone": "Thousand Needles",
+    "mobs": [
+     "Swirling Vortex"
+    ],
+    "exact": true,
+    "objectives": [
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Swirling Vortexes (33–34) drifting over the Shimmering Flats in Thousand Needles: air elementals for Elemental Air.",
+    "steps": [
+     "Ride the Flats from the racetrack outwards and look for the Vortexes.",
+     "Kill each one where you find it and move on.",
+     "Sell Elemental Air in stacks."
+    ],
+    "risks": "The data has only six Vortex spawns: if another player is here, go to the Desolace Whirlwinds instead. The figure is a price model."
+   },
+   "de": {
+    "how": "Wirbelvortexe (33–34), die über die Schimmernde Ebene in Tausend Nadeln treiben: Luftelementare für Elementarluft.",
+    "steps": [
+     "Von der Rennstrecke aus über die Ebene reiten und nach den Vortexen suchen.",
+     "Jeden dort töten, wo man ihn findet, und weiterziehen.",
+     "Elementarluft stapelweise verkaufen."
+    ],
+    "risks": "Die Daten kennen nur sechs Vortex-Spawns: Ist schon ein Spieler da, lieber zu den Wirbelelementaren in Desolace. Der Wert ist ein Preismodell."
+   }
+  },
+  {
+   "id": "leather-tanaris-scorpids",
+   "levels": "40–47",
+   "pack": "1–2",
+   "src": [
+    "rb_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      11.5
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Tanaris scorpid camps (Scorpid Scale, Thick Leather)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "new": {
+    "zone": "Tanaris",
+    "mobs": [
+     "Scorpid Hunter",
+     "Scorpid Tail Lasher",
+     "Scorpid Dunestalker"
+    ],
+    "exact": true,
+    "objectives": [
+     "xp",
+     "skinning"
+    ]
+   },
+   "en": {
+    "how": "Scorpids all over the Tanaris desert: Hunters (40–41) near Gadgetzan, Tail Lashers (43–44) in the middle, Dunestalkers (46–47) in the south. A skinning loop for Scorpid Scales and Thick Leather.",
+    "steps": [
+     "Pick the scorpid band that fits your level and ride a loop through it.",
+     "Kill and skin every scorpid; they poison, so keep fights short.",
+     "Combine with Wastewander or Dunemaul camps if you also want cloth."
+    ],
+    "risks": "Wide open desert: travel time between scorpids is the limit, not kill speed.",
+    "sell": [
+     "Scorpid Scales and Thick Leather – auction house; leatherworkers buy scales for scorpid armour."
+    ]
+   },
+   "de": {
+    "how": "Skorpide in der ganzen Wüste von Tanaris: Jäger (40–41) bei Gadgetzan, Schwanzpeitscher (43–44) in der Mitte, Dünenpirscher (46–47) im Süden. Eine Kürschnerrunde für Skorpidschuppen und dickes Leder.",
+    "steps": [
+     "Den Skorpid-Bereich passend zur eigenen Stufe wählen und eine Schleife hindurch reiten.",
+     "Jeden Skorpid töten und häuten; sie vergiften, also Kämpfe kurz halten.",
+     "Mit Lagern der Wüstenwanderer oder Dünenschläger kombinieren, wenn auch Stoff gewünscht ist."
+    ],
+    "risks": "Weite offene Wüste: Die Wege zwischen den Skorpiden begrenzen, nicht das Töten.",
+    "sell": [
+     "Skorpidschuppen und dickes Leder – Auktionshaus; Lederer kaufen Schuppen für Skorpidrüstung."
+    ]
+   }
+  },
+  {
+   "id": "leather-winterspring-shardtooth",
+   "levels": "53–60",
+   "pack": "1–2",
+   "src": [
+    "rb_gold",
+    "wm_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      19.4
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Shardtooth bears (Warbear and Rugged Leather)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    },
+    {
+     "g": [
+      27.5
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, The Hidden Grove area (tied to Shardtooth E'ko)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    },
+    {
+     "g": [
+      25
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Elder Shardtooth area near The Hidden Grove",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    }
+   ],
+   "new": {
+    "zone": "Winterspring",
+    "mobs": [
+     "Shardtooth"
+    ],
+    "objectives": [
+     "xp",
+     "skinning"
+    ]
+   },
+   "en": {
+    "how": "Shardtooth bears across Winterspring: Bears (53–54) near Lake Kel'Theril, Maulers (54–56) in the middle, Elder Shardtooth (57–58) around The Hidden Grove in the north, Rabid Shardtooth (59–60) in the south. Skinning for Warbear and Rugged Leather; Shardtooth E'ko sells to Cenarion Circle players.",
+    "steps": [
+     "Pick the bear band for your level; the Hidden Grove area in the north has the Elder Shardtooth.",
+     "Kill and skin every bear; mix in Chillwind Chimaeras if you want more corpses.",
+     "Collect Shardtooth E'ko and sell it to players doing the Winterspring E'ko quests."
+    ],
+    "risks": "Mobs here hit hard since the Dec 1 hotfix (+20% outdoor damage). Rabid Shardtooth in the south can disease you.",
+    "sell": [
+     "Warbear and Rugged Leather – auction house.",
+     "Shardtooth E'ko – auction house (Cenarion Circle quest item)."
+    ]
+   },
+   "de": {
+    "how": "Splitterzahnbären in ganz Winterquell: Bären (53–54) am See Kel'Theril, Raufer (54–56) in der Mitte, Alte Splitterzähne (57–58) um den Verborgenen Hain im Norden, Tollwütige Splitterzähne (59–60) im Süden. Kürschnerei für Kriegsbärleder und unverwüstliches Leder; E'ko eines Splitterzahns geht an Spieler des Zirkels des Cenarius.",
+    "steps": [
+     "Den Bärenbereich passend zur Stufe wählen; die Alten Splitterzähne stehen am Verborgenen Hain im Norden.",
+     "Jeden Bären töten und häuten; Eiswindschimären mitnehmen, wenn mehr Leichen gewünscht sind.",
+     "E'ko eines Splitterzahns sammeln und an Spieler mit den E'ko-Quests von Winterquell verkaufen."
+    ],
+    "risks": "Mobs treffen hier seit dem Hotfix vom 1. Dez. härter (+20 % Schaden im Freien). Tollwütige Splitterzähne im Süden können Krankheiten übertragen.",
+    "sell": [
+     "Kriegsbärleder und unverwüstliches Leder – Auktionshaus.",
+     "E'ko eines Splitterzahns – Auktionshaus (Quest-Gegenstand des Zirkels des Cenarius)."
+    ]
+   }
+  },
+  {
+   "id": "leather-wpl-diseased-grizzly",
+   "levels": "55–56",
+   "pack": "1–2",
+   "src": [
+    "rb_gold",
+    "r_v2_meta"
+   ],
+   "reports": [
+    {
+     "g": [
+      18.1
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Diseased Grizzlies (Warbear and Rugged Leather)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "new": {
+    "zone": "Western Plaguelands",
+    "mobs": [
+     "Diseased Grizzly"
+    ],
+    "exact": true,
+    "objectives": [
+     "xp",
+     "skinning"
+    ]
+   },
+   "en": {
+    "how": "Diseased Grizzlies (55–56) in the eastern half of the Western Plaguelands, around the Weeping Cave and Sorrow Hill: skinning for Warbear and Rugged Leather (MetaBot lists Skinning 275).",
+    "steps": [
+     "Ride the eastern fields and hills and pull grizzlies one by one.",
+     "Skin every corpse; Plague Lurkers in the same area add a few more.",
+     "Return to Chillwind Camp or the Bulwark to sell and repair."
+    ],
+    "risks": "Undead camps and Scarlet patrols are close; mind the PvP routes through the zone.",
+    "sell": [
+     "Warbear and Rugged Leather – auction house."
+    ]
+   },
+   "de": {
+    "how": "Kranke Grizzlys (55–56) in der Osthälfte der Westlichen Pestländer, um die Weinende Höhle und den Hügel der Betrübnis: Kürschnerei für Kriegsbärleder und unverwüstliches Leder (MetaBot nennt Kürschnerei 275).",
+    "steps": [
+     "Über die östlichen Felder und Hügel reiten und Grizzlys einzeln ziehen.",
+     "Jede Leiche häuten; Seuchenlauerer im selben Gebiet bringen noch ein paar mehr.",
+     "Zum Verkaufen und Reparieren zum Zugwindlager oder zum Bollwerk zurück."
+    ],
+    "risks": "Untote Lager und scharlachrote Patrouillen sind nah; auf die PvP-Wege durch die Zone achten.",
+    "sell": [
+     "Kriegsbärleder und unverwüstliches Leder – Auktionshaus."
+    ]
+   }
+  },
+  {
+   "id": "rune-epl-scourge-warders",
+   "levels": "55–56",
+   "pack": "1–2",
+   "src": [
+    "rb_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      38.3
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Scourge Warders (Essence of Undeath, Runecloth)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "new": {
+    "zone": "Eastern Plaguelands",
+    "mobs": [
+     "Scourge Warder"
+    ],
+    "exact": true,
+    "objectives": [
+     "cloth",
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Scourge Warders (55–56) in the north-west of the Eastern Plaguelands: undead casters for Runecloth and Essence of Undeath. RankedBoost models a high hour, but the data knows only a handful of Warder spawns, so combine them with the undead around them.",
+    "steps": [
+     "Ride the Warder spawns in the north-west and kill each one alone.",
+     "Take the undead next to them along for Runecloth.",
+     "Sell Essence of Undeath and Runecloth in stacks."
+    ],
+    "risks": "Few spawns: one other farmer and the model hour is gone. The figure is a price model, not a timed hour.",
+    "sell": [
+     "Essence of Undeath and Runecloth – auction house."
+    ]
+   },
+   "de": {
+    "how": "Wärter der Geißel (55–56) im Nordwesten der Östlichen Pestländer: untote Zauberwirker für Runenstoff und Essenz des Untodes. RankedBoost modelliert eine hohe Stunde, aber die Daten kennen nur wenige Wärter-Spawns – also mit den Untoten drumherum kombinieren.",
+    "steps": [
+     "Die Wärter-Spawns im Nordwesten abreiten und jeden einzeln töten.",
+     "Die Untoten daneben für Runenstoff mitnehmen.",
+     "Essenz des Untodes und Runenstoff stapelweise verkaufen."
+    ],
+    "risks": "Wenige Spawns: Ein weiterer Farmer und die Modellstunde ist weg. Der Wert ist ein Preismodell, keine gemessene Stunde.",
+    "sell": [
+     "Essenz des Untodes und Runenstoff – Auktionshaus."
+    ]
+   }
+  },
+  {
+   "id": "leather-silithus-dredge-strikers",
+   "levels": "55–56",
+   "pack": "1–2",
+   "src": [
+    "rb_gold"
+   ],
+   "reports": [
+    {
+     "g": [
+      26.1
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Dredge Strikers and Crushers (Rugged Leather and Hide)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "new": {
+    "zone": "Silithus",
+    "mobs": [
+     "Dredge Striker"
+    ],
+    "exact": true,
+    "objectives": [
+     "xp",
+     "skinning"
+    ]
+   },
+   "en": {
+    "how": "Dredge Strikers (55–56), the beetles of northern Silithus around Cenarion Hold: skinning for Rugged Leather and Rugged Hide, which also vendors well.",
+    "steps": [
+     "Ride the northern sands around Cenarion Hold and pull the beetles one at a time.",
+     "Skin every corpse; Stonelash scorpids nearby add more skins.",
+     "Sell leather on the auction house or vendor it in Cenarion Hold when the price is low."
+    ],
+    "risks": "Twilight cultists and Hive'Ashi silithids border the area; keep pulls away from them.",
+    "sell": [
+     "Rugged Leather and Rugged Hide – auction house; vendor price is a safe floor."
+    ]
+   },
+   "de": {
+    "how": "Baggerschläger (55–56), die Käfer im Norden von Silithus um die Burg Cenarius: Kürschnerei für unverwüstliches Leder und unverwüstlichen Balg, die auch beim Händler gut bringen.",
+    "steps": [
+     "Durch den nördlichen Sand um die Burg Cenarius reiten und die Käfer einzeln ziehen.",
+     "Jede Leiche häuten; Steinpeitschen-Skorpide in der Nähe bringen mehr Häute.",
+     "Leder im Auktionshaus verkaufen – oder in der Burg Cenarius beim Händler, wenn der Preis tief ist."
+    ],
+    "risks": "Twilight-Kultisten und Silithiden des Ashischwarms grenzen an; Pulls von ihnen fernhalten.",
+    "sell": [
+     "Unverwüstliches Leder und unverwüstlicher Balg – Auktionshaus; der Händlerpreis ist eine sichere Untergrenze."
+    ]
+   }
+  },
+  {
+   "id": "leather-blasted-helboars",
+   "levels": "52–53",
+   "pack": "1",
+   "src": [
+    "gamingcy_gold"
+   ],
+   "new": {
+    "zone": "Blasted Lands",
+    "mobs": [
+     "Helboar"
+    ],
+    "exact": true,
+    "objectives": [
+     "skinning"
+    ]
+   },
+   "en": {
+    "how": "Helboars (52–53) in the south of the Blasted Lands (around 51.7, 54.3): the source of Blasted Boar Lung for the Blasted Lands buff quests, plus leather from skinning.",
+    "steps": [
+     "Ride south from Nethergarde to the Helboar spawns.",
+     "Kill and skin every boar; keep the lungs.",
+     "Combine with the Snickerfang, Scorpok and basilisk parts in the north for a full buff-parts loop."
+    ],
+    "risks": "Few boars in the data: the lungs are the slow part of a full set. Parts have no vendor price and sell best on raid days.",
+    "sell": [
+     "Blasted Boar Lung – auction house or raiders buying buff sets."
+    ]
+   },
+   "de": {
+    "how": "Hölleneber (52–53) im Süden der Verwüsteten Lande (um 51.7, 54.3): Quelle der Verwüsteten Eberlunge für die Buff-Quests der Verwüsteten Lande, dazu Leder durch Kürschnerei.",
+    "steps": [
+     "Von Nethergarde nach Süden zu den Hölleneber-Spawns reiten.",
+     "Jeden Eber töten und häuten; die Lungen behalten.",
+     "Mit den Teilen von Knackzähnen, Skorpoks und Basilisken im Norden zu einer vollen Buff-Teile-Runde verbinden."
+    ],
+    "risks": "Wenige Eber in den Daten: Die Lungen sind der langsame Teil eines vollen Satzes. Teile haben keinen Händlerpreis und verkaufen sich an Raidtagen am besten.",
+    "sell": [
+     "Feuerverbrannte Eberlunge – Auktionshaus oder Raider, die Buff-Sätze kaufen."
+    ]
+   }
+  },
+  {
+   "id": "gold-wc-cobrahn",
+   "levels": "18–24",
+   "src": [
+    "wm_rogue",
+    "wm_hunter"
+   ],
+   "classes": {
+    "rogue": 3,
+    "hunter": 3
+   },
+   "new": {
+    "zone": "Wailing Caverns",
+    "mobs": [
+     "Lord Cobrahn"
+    ],
+    "exact": true,
+    "objectives": [
+     "gold"
+    ]
+   },
+   "en": {
+    "how": "Solo boss loot in Wailing Caverns at 18–24: Lord Cobrahn and Lady Anacondra for their blue drops, then reset. Named in the Forever rogue and hunter guides; no hourly figure published."
+   },
+   "de": {
+    "how": "Solo-Bossbeute in den Höhlen des Wehklagens mit 18–24: Lord Kobrahn und Lady Anacondra für ihre blauen Drops, dann zurücksetzen. In den Forever-Guides für Schurken und Jäger genannt; kein Stundenwert veröffentlicht."
+   }
+  },
+  {
+   "id": "gold-bfd-bosses",
+   "levels": "28–34",
+   "src": [
+    "wm_hunter"
+   ],
+   "classes": {
+    "hunter": 3
+   },
+   "new": {
+    "zone": "Blackfathom Deeps",
+    "mobs": [
+     "Ghamoo-ra",
+     "Lady Sarevess",
+     "Gelihast",
+     "Lorgus Jett",
+     "Old Serra'kis",
+     "Twilight Lord Kelris",
+     "Aku'mai"
+    ],
+    "exact": true,
+    "objectives": [
+     "gold"
+    ]
+   },
+   "en": {
+    "how": "Solo Blackfathom Deeps at about 30 for the seven bosses from Ghamoo-ra to Aku'mai and their drops. Named in the Forever hunter guide; no hourly figure published."
+   },
+   "de": {
+    "how": "Tiefschwarze Grotte solo mit etwa 30 für die sieben Bosse von Ghamoo-ra bis Aku'mai und ihre Drops. Im Forever-Jäger-Guide genannt; kein Stundenwert veröffentlicht."
+   }
+  },
+  {
+   "id": "gold-rfc-bosses",
+   "levels": "20–30",
+   "src": [
+    "wm_paladin"
+   ],
+   "classes": {
+    "paladin": 3
+   },
+   "new": {
+    "zone": "Ragefire Chasm",
+    "mobs": [
+     "Oggleflint",
+     "Taragaman the Hungerer",
+     "Jergosh the Invoker",
+     "Bazzalan"
+    ],
+    "exact": true,
+    "objectives": [
+     "gold"
+    ]
+   },
+   "en": {
+    "how": "Solo Ragefire Chasm clears for a Protection Paladin at 20–30: the four bosses, their gear and quest items, then reset. Named in the Forever paladin guide; no hourly figure published."
+   },
+   "de": {
+    "how": "Solo-Runs im Flammenschlund für einen Schutz-Paladin mit 20–30: die vier Bosse, ihre Ausrüstung und Questgegenstände, dann zurücksetzen. Im Forever-Paladin-Guide genannt; kein Stundenwert veröffentlicht."
+   }
+  },
+  {
+   "id": "rare-brd-roccor",
+   "levels": "60",
+   "src": [
+    "rb_dungeons"
+   ],
+   "classes": {
+    "druid": 3,
+    "priest": 3
+   },
+   "reports": [
+    {
+     "g": [
+      6.1
+     ],
+     "kind": "estimate",
+     "basis": "AH model, 4 runs/h (vendor value 5.5 g/h)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_dungeons"
+    }
+   ],
+   "new": {
+    "zone": "Blackrock Depths",
+    "mobs": [
+     "Lord Roccor"
+    ],
+    "exact": true,
+    "objectives": [
+     "gold"
+    ]
+   },
+   "en": {
+    "how": "Short Blackrock Depths solo run for Lord Roccor (rare elite, 51) in the Halls of the Law near the entrance: kill him, loot, walk out, reset. Small but steady; the Smoking Heart of the Mountain formula is the drop to hope for."
+   },
+   "de": {
+    "how": "Kurzer Solo-Run in den Schwarzfelstiefen für Lord Roccor (seltener Elite, 51) in den Hallen des Gesetzes nahe dem Eingang: töten, looten, hinaus, zurücksetzen. Klein, aber gleichmäßig; die Formel Rauchendes Herz des Berges ist der erhoffte Drop."
+   }
+  },
+  {
+   "id": "rune-strat-skeletons",
+   "levels": "60",
+   "src": [
+    "rb_dungeons"
+   ],
+   "classes": {
+    "paladin": 4
+   },
+   "reports": [
+    {
+     "g": [
+      20.5
+     ],
+     "kind": "estimate",
+     "basis": "AH model, Protection Paladin, 2.6 runs/h, 101 kills/run (vendor value 12.4 g/h; random drops not included)",
+     "date": "2026-12-21",
+     "specs": [
+      "Protection Paladin"
+     ],
+     "src": "rb_dungeons"
+    }
+   ],
+   "new": {
+    "zone": "Stratholme",
+    "mobs": [
+     "Skeletal Guardian",
+     "Skeletal Berserker"
+    ],
+    "exact": true,
+    "aoe": true,
+    "objectives": [
+     "cloth",
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Protection Paladin AoE run on the non-elite skeletons of Stratholme's undead side (King's Square, Market Row, Festival Lane) for Runecloth, Essence of Undeath and Ichor of Undeath. Forever cut Consecration to four targets, so pull at most four."
+   },
+   "de": {
+    "how": "AoE-Run für Schutz-Paladine auf die nicht-elitären Skelette der untoten Seite von Stratholme (Königsplatz, Marktgasse, Festgasse) für Runenstoff, Essenz des Untodes und Ichor des Untodes. Forever hat Weihe auf vier Ziele begrenzt, also höchstens vier ziehen."
+   }
+  },
+  {
+   "id": "gold-dme-satyrs",
+   "levels": "60",
+   "src": [
+    "rb_dungeons",
+    "wm_warlock"
+   ],
+   "classes": {
+    "warlock": 4
+   },
+   "reports": [
+    {
+     "g": [
+      41.2
+     ],
+     "kind": "estimate",
+     "basis": "AH model, Warlock, 4 runs/h, 74 kills/run (vendor value 27.6 g/h; random drops not included)",
+     "date": "2026-12-21",
+     "specs": [
+      "Affliction/Demonology Warlock"
+     ],
+     "src": "rb_dungeons"
+    }
+   ],
+   "new": {
+    "zone": "Dire Maul",
+    "mobs": [
+     "Wildspawn"
+    ],
+    "objectives": [
+     "cloth",
+     "materials"
+    ]
+   },
+   "en": {
+    "how": "Warlock solo run through the satyr tunnels of Dire Maul East: Subjugate Demon on the Hellcallers, kill their imps and the Wildspawn packs for Felcloth, Runecloth and Essence of Water. The best-rated warlock dungeon farm in the RankedBoost model."
+   },
+   "de": {
+    "how": "Solo-Run für Hexenmeister durch die Satyrtunnel von Düsterbruch Ost: Dämonensklave auf die Höllenrufer, ihre Wichtel und die Wildhufe-Packs töten für Teufelsstoff, Runenstoff und Essenz des Wassers. Im RankedBoost-Modell die am besten bewertete Hexenmeister-Dungeonfarm."
+   }
+  },
+  {
+   "id": "mat-silithus-air",
+   "reports": [
+    {
+     "g": [
+      71
+     ],
+     "kind": "estimate",
+     "basis": "AH price model, Dust Stormer, 97 kills/h",
+     "date": "2026-12",
+     "specs": [],
+     "src": "r_v2_meta"
+    },
+    {
+     "g": [
+      15.9
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Dust Stormers and Desert Rumblers in NW Silithus (luck-heavy)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "r_v2_meta",
+    "rb_gold",
+    "wm_mage"
+   ],
+   "en": {
+    "how": "Dust Stormers (55–57) in north-west Silithus for Elemental Air and Essence of Air. MetaBot models about 71 g/h at 97 kills, RankedBoost only about 16 g/h – the gap is the price they assume for Essence of Air. Mages pull a group, Frost Nova and Blizzard; everyone else pulls singles.",
+    "steps": [
+     "Ride to the north-west of Silithus and work the Stormer spawns in a loop.",
+     "Mages: Dampen Magic, pull a group, Frost Nova and Blizzard; other classes kill one at a time.",
+     "Check the auction price of Essence of Air before you farm and sell in small batches."
+    ],
+    "risks": "Other farmers share the spawns, and the hour swings with Essence luck. A strong rare elemental can turn up and break a pull."
+   },
+   "de": {
+    "how": "Staubstürmer (55–57) im Nordwesten von Silithus für Elementarluft und Essenz der Luft. MetaBot modelliert etwa 71 g/h bei 97 Kills, RankedBoost nur etwa 16 g/h – der Unterschied ist der angenommene Preis der Essenz der Luft. Magier ziehen eine Gruppe, Frostnova und Blizzard; alle anderen ziehen einzeln.",
+    "steps": [
+     "In den Nordwesten von Silithus reiten und die Staubstürmer-Spawns in einer Schleife abarbeiten.",
+     "Magier: Magiedämpfung, Gruppe ziehen, Frostnova und Blizzard; andere Klassen einzeln töten.",
+     "Vor dem Farmen den Auktionspreis der Essenz der Luft prüfen und in kleinen Mengen verkaufen."
+    ],
+    "risks": "Andere Farmer teilen die Spawns, und die Stunde schwankt mit dem Essenz-Glück. Ein starkes seltenes Elementar kann auftauchen und einen Pull sprengen."
+   }
+  },
+  {
+   "id": "mat-silithus-earth",
+   "reports": [],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": {
+    "how": "Desert Rumblers (56–58) in the north-west corner of Silithus (around 23, 14) for Essence of Earth: ride a small circle, they respawn behind you. No hourly figure published; check the auction price before you ride out.",
+    "steps": [
+     "Ride to the north-west corner of Silithus.",
+     "Ride a small circle through the Rumbler spawns and kill each one alone.",
+     "Sell Essence of Earth when the auction price beats its 4 s vendor price by far."
+    ],
+    "risks": "The value depends entirely on the Essence of Earth price."
+   },
+   "de": {
+    "how": "Wüstenrumpler (56–58) in der Nordwestecke von Silithus (um 23, 14) für Essenz der Erde: einen kleinen Kreis reiten, sie spawnen hinter einem nach. Kein Stundenwert veröffentlicht; vor dem Losreiten den Auktionspreis prüfen.",
+    "steps": [
+     "In die Nordwestecke von Silithus reiten.",
+     "Einen kleinen Kreis durch die Rumpler-Spawns reiten und jeden einzeln töten.",
+     "Essenz der Erde verkaufen, wenn der Auktionspreis den Händlerpreis von 4 s deutlich übertrifft."
+    ],
+    "risks": "Der Wert hängt ganz am Preis der Essenz der Erde."
+   }
+  },
+  {
+   "id": "xp-felwood-toxic-horrors",
+   "reports": [
+    {
+     "g": [
+      54.6
+     ],
+     "kind": "estimate",
+     "basis": "calculator, 90 kills/h, Essence of Water about 15–16% per kill",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      70
+     ],
+     "kind": "player",
+     "basis": "on an empty spot",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      75,
+      100
+     ],
+     "kind": "claim",
+     "basis": "untimed claims",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      28.6
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Irontree Woods Toxic Horrors",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold",
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "gold-epl-zulmashar",
+   "reports": [
+    {
+     "g": [
+      94
+     ],
+     "kind": "peak",
+     "basis": "one buffed timed hour",
+     "date": "2026-12-02",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      50
+     ],
+     "kind": "player",
+     "basis": "while learning the route",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      54
+     ],
+     "kind": "estimate",
+     "basis": "calculator, 120 kills/h, Powerful Mojo about 5–6%",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      12.7
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate after the Mojo price crash (luck-heavy)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold",
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "leather-blasted-dreadmaul-beasts",
+   "reports": [
+    {
+     "g": [
+      43
+     ],
+     "kind": "measured",
+     "basis": "timed, long sample (buff parts and skins)",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      75
+     ],
+     "kind": "claim",
+     "basis": "creator average",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      28.3
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Dreadmaul Hold (Vulture Gizzard)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold",
+    "wm_gold"
+   ]
+  },
+  {
+   "id": "leather-burning-black-dragonkin",
+   "reports": [
+    {
+     "g": [
+      40,
+      45
+     ],
+     "kind": "measured",
+     "basis": "timed hours, Skinning 270+",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      41.2
+     ],
+     "kind": "estimate",
+     "basis": "calculator, 90 elite skins/h, Black Dragonscale about 15%",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      12.1
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate after the Black Dragonscale price fall",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold",
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "leather-ungoro-devilsaur",
+   "reports": [
+    {
+     "g": [
+      24,
+      40
+     ],
+     "kind": "estimate",
+     "basis": "model, uncontested",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      10,
+      16
+     ],
+     "kind": "estimate",
+     "basis": "model, busy layer",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    },
+    {
+     "g": [
+      30.1
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold",
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "gold-blasted-scorpok",
+   "reports": [
+    {
+     "g": [
+      29.4
+     ],
+     "kind": "estimate",
+     "basis": "calculator, 100 kills/h, Scorpok Pincer about 39–41%",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold"
+   ]
+  },
+  {
+   "id": "gold-blasted-felguard",
+   "reports": [
+    {
+     "g": [
+      20,
+      33
+     ],
+     "kind": "estimate",
+     "basis": "Felcloth model, about 9–10% per kill",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold"
+   ]
+  },
+  {
+   "id": "gold-tanaris-surf-gliders",
+   "reports": [
+    {
+     "g": [
+      41
+     ],
+     "kind": "player",
+     "basis": "one timed session at level 40 with Skinning and Mining",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold"
+   ]
+  },
+  {
+   "id": "rune-azshara-legashi",
+   "reports": [
+    {
+     "g": [
+      26,
+      63
+     ],
+     "kind": "measured",
+     "basis": "timed hours, before valuing bound Demonic Runes",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold"
+   ]
+  },
+  {
+   "id": "mat-epl-larval-acid",
+   "reports": [
+    {
+     "g": [
+      32.8
+     ],
+     "kind": "estimate",
+     "basis": "calculator, 100 kills/h, Larval Acid about 9–15% per grub",
+     "date": "2026-12-14",
+     "specs": [],
+     "src": "wowbis_gold"
+    }
+   ],
+   "src": [
+    "wowbis_gold"
+   ],
+   "en": {
+    "how": "Grubs in the Eastern Plaguelands (54–57) for Larval Acid, best combined with a herb route. WoWBiS models about 33 g/h, but Larval Acid only fetched 40–57 s in mid-December.",
+    "steps": [
+     "Ride the grub spawns and kill each grub you pass.",
+     "Pick herbs between the grubs.",
+     "Sell Larval Acid in stacks to blacksmiths and raiders."
+    ],
+    "risks": "Low and falling price: check the auction house before you commit an hour."
+   },
+   "de": {
+    "how": "Larven in den Östlichen Pestländern (54–57) für Larvensäure, am besten mit einer Kräuterroute kombiniert. WoWBiS modelliert etwa 33 g/h, aber Larvensäure brachte Mitte Dezember nur 40–57 s.",
+    "steps": [
+     "Die Larven-Spawns abreiten und jede Larve am Weg töten.",
+     "Zwischen den Larven Kräuter sammeln.",
+     "Larvensäure stapelweise an Schmiede und Raider verkaufen."
+    ],
+    "risks": "Niedriger, fallender Preis: Vor einer Stunde das Auktionshaus prüfen."
+   }
+  },
+  {
+   "id": "aoe-silithus-dredge-scorpids",
+   "reports": [
+    {
+     "g": [
+      26
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Stonelash Scorpids (Heavy Scorpid Scale, Rugged Leather)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    },
+    {
+     "g": [
+      11
+     ],
+     "kind": "estimate",
+     "basis": "skins only, Stonelash Flayer, Skinning 285, 76 kills/h",
+     "date": "2026-12",
+     "specs": [],
+     "src": "r_v2_meta"
+    }
+   ],
+   "src": [
+    "rb_gold",
+    "r_v2_meta"
+   ]
+  },
+  {
+   "id": "gold-burning-steppes-firetail",
+   "reports": [
+    {
+     "g": [
+      25.2
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Firetail Scorpids",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "gold-wpl-spiders-bears",
+   "reports": [
+    {
+     "g": [
+      16.4
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Venom Mist Lurkers",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "rune-winterspring-winterfall",
+   "reports": [
+    {
+     "g": [
+      13.3
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Winterfall furbolgs (luck-heavy)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "xp-ungoro-tar",
+   "reports": [
+    {
+     "g": [
+      13.4
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Lakkari Tar Pits elementals (luck-heavy)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "mat-felwood-living",
+   "reports": [
+    {
+     "g": [
+      12.7
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Warpwood Shredders in Irontree Woods (luck-heavy)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold",
+    "r_v2_meta"
+   ],
+   "en": {
+    "how": "Warpwood and Irontree treants in Irontree Woods, northern Felwood (52–54), for Living Essence and Heart of the Wild. MetaBot counts about 125–150 kills per hour on Moss Flayers and Stompers; RankedBoost calls the drops luck-heavy.",
+    "steps": [
+     "Ride into Irontree Woods from the north road.",
+     "Pull the treants one or two at a time; Toxic Horrors in the same woods add water drops.",
+     "Sell Living Essence and Heart of the Wild in stacks."
+    ],
+    "risks": "Drop luck decides the hour. Irontree Woods is a busy farming area."
+   },
+   "de": {
+    "how": "Wucherborken- und Eisenbaum-Treants im Eisenbaumwald im Norden von Teufelswald (52–54) für Lebendige Essenz und Herz der Wildnis. MetaBot zählt etwa 125–150 Kills pro Stunde bei Moosschindern und Stampfern; RankedBoost nennt die Drops glückslastig.",
+    "steps": [
+     "Von der Nordstraße in den Eisenbaumwald reiten.",
+     "Die Treants zu ein bis zwei ziehen; Giftige Schrecken im selben Wald bringen Wasser-Drops dazu.",
+     "Lebendige Essenz und Herz der Wildnis stapelweise verkaufen."
+    ],
+    "risks": "Das Drop-Glück entscheidet die Stunde. Der Eisenbaumwald ist ein viel besuchtes Farmgebiet."
+   }
+  },
+  {
+   "id": "mat-ungoro-fire",
+   "reports": [
+    {
+     "g": [
+      11.8
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Fire Plume Ridge elementals",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "mat-epl-water",
+   "reports": [
+    {
+     "g": [
+      18.9
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Plague Lake water elementals",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "gold-winterspring-frostsabers",
+   "reports": [
+    {
+     "g": [
+      22.2
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Frostsaber Rock cats",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    },
+    {
+     "g": [
+      31.6
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Frostsaber Rock (Tiger Meat)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    }
+   ],
+   "src": [
+    "rb_gold",
+    "wm_gold"
+   ]
+  },
+  {
+   "id": "rune-silithus-twilight",
+   "reports": [
+    {
+     "g": [
+      32
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Twilight Post (Encrypted Twilight Text)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    },
+    {
+     "g": [
+      25.6
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Staghelm Point area (Encrypted Twilight Text)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    },
+    {
+     "g": [
+      14.1
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Twilight Base Camp and Post",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "wm_gold",
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "gold-badlands-scalding-whelps",
+   "reports": [
+    {
+     "g": [
+      19.8
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Lethlor Ravine (Small Flame Sac)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    },
+    {
+     "g": [
+      17.1
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Scalding Whelps in Lethlor Ravine",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    }
+   ],
+   "src": [
+    "wm_gold"
+   ]
+  },
+  {
+   "id": "leather-dustwallow-searing-hatchlings",
+   "reports": [
+    {
+     "g": [
+      14
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Wyrmbog (Small Flame Sac)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    }
+   ],
+   "src": [
+    "wm_gold"
+   ]
+  },
+  {
+   "id": "gold-arathi-exiles",
+   "reports": [
+    {
+     "g": [
+      17.2
+     ],
+     "kind": "estimate",
+     "basis": "AH ranking, Circle of Outer Binding (Elemental Air)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "wm_gold"
+    },
+    {
+     "g": [
+      13.4
+     ],
+     "kind": "estimate",
+     "basis": "AH estimate, Exile circles",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_gold"
+    }
+   ],
+   "src": [
+    "wm_gold",
+    "rb_gold"
+   ]
+  },
+  {
+   "id": "mat-arathi-elemental-fire",
+   "reports": [],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": {
+    "how": "Burning Exiles (38–39) at the Circle of West Binding in north-west Arathi (around 25.6, 30.4) for Elemental Fire. The other three circles hold the water, air and earth Exiles.",
+    "steps": [
+     "Ride to the Circle of West Binding.",
+     "Kill the Burning Exiles one at a time; they hit with fire.",
+     "Continue to East Binding (66.7, 29.8), Outer Binding (51.9, 50.6) and Inner Binding (36.2, 58.3) for the other elements."
+    ],
+    "risks": "Elemental prices swing a lot; warrior weapon quests keep some demand."
+   },
+   "de": {
+    "how": "Brennende Verbannte (38–39) am Kreis der westlichen Bindung im Nordwesten des Arathihochlands (um 25.6, 30.4) für Elementarfeuer. Die anderen drei Kreise halten die Verbannten für Wasser, Luft und Erde.",
+    "steps": [
+     "Zum Kreis der westlichen Bindung reiten.",
+     "Die Brennenden Verbannten einzeln töten; sie treffen mit Feuer.",
+     "Weiter zur östlichen Bindung (66.7, 29.8), äußeren Bindung (51.9, 50.6) und inneren Bindung (36.2, 58.3) für die anderen Elemente."
+    ],
+    "risks": "Elementarpreise schwanken stark; Waffenquests der Krieger halten etwas Nachfrage."
+   }
+  },
+  {
+   "id": "xp-badlands-lesser-rock",
+   "reports": [],
+   "src": [
+    "timesaver_hyper",
+    "gamingcy_gold"
+   ],
+   "en": {
+    "how": "Lesser Rock Elementals (37–39) in north-west Badlands (around 16.7, 39.8) for Elemental Earth (about 9%) and Deeprock Salt. Fast respawn, but very crowded at launch – a Nov 9 report counted about 40 players on one camp.",
+    "steps": [
+     "Check the camp in the north-west; if it is crowded, go to the Rock Elementals in the south instead.",
+     "Pull singles and loot every kill.",
+     "Sell Elemental Earth in stacks."
+    ],
+    "risks": "Crowding decides everything here. The respawn slows as you outlevel the camp."
+   },
+   "de": {
+    "how": "Kleine Felselementare (37–39) im Nordwesten des Ödlands (um 16.7, 39.8) für Elementarerde (etwa 9 %) und Tiefsteinsalz. Schneller Respawn, aber zum Start sehr voll – ein Bericht vom 9. Nov. zählte rund 40 Spieler an einem Lager.",
+    "steps": [
+     "Das Lager im Nordwesten prüfen; ist es voll, lieber zu den Felselementaren im Süden.",
+     "Einzeln ziehen und jeden Kill looten.",
+     "Elementarerde stapelweise verkaufen."
+    ],
+    "risks": "Das Gedränge entscheidet hier alles. Der Respawn wird langsamer, wenn man dem Lager entwächst."
+   }
+  },
+  {
+   "id": "xp-badlands-greater-rock",
+   "reports": [],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": {
+    "how": "Greater Rock Elementals (42–44) in the south-west of the Badlands (camps around 42.9, 82.2 and 54.7, 83.9 with the Enraged ones) for Elemental Earth at 36–45.",
+    "steps": [
+     "Ride the southern camps from west to east.",
+     "Kill each elemental alone; they are slow but hit hard.",
+     "Sell Elemental Earth in stacks."
+    ],
+    "risks": "Dustbelcher ogres share the south-west; keep pulls clean."
+   },
+   "de": {
+    "how": "Große Felselementare (42–44) im Südwesten des Ödlands (Lager um 42.9, 82.2 und 54.7, 83.9 mit den Wütenden) für Elementarerde mit 36–45.",
+    "steps": [
+     "Die südlichen Lager von West nach Ost abreiten.",
+     "Jedes Elementar einzeln töten; sie sind langsam, treffen aber hart.",
+     "Elementarerde stapelweise verkaufen."
+    ],
+    "risks": "Oger der Staubspeier teilen den Südwesten; Pulls sauber halten."
+   }
+  },
+  {
+   "id": "mageweave-felwood-jadefire-south",
+   "reports": [],
+   "src": [
+    "gamingcy_gold"
+   ],
+   "en": {
+    "how": "Jadefire satyrs in the south of Jadefire Glen (around 35.9, 67.5), 47–54: Felsworn, Shadowstalkers and Rogues for Felcloth and Mageweave. GamingCY calls it the best farm that needs no profession.",
+    "steps": [
+     "Ride into the southern Glen and pull satyrs in pairs.",
+     "Watch for stealthed Shadowstalkers and Rogues before you pull.",
+     "Loot Felcloth and Mageweave; Demonic Runes are bound and cannot be sold."
+    ],
+    "risks": "Stealthed satyrs join fights unseen. Demonic Runes are bind-on-pickup."
+   },
+   "de": {
+    "how": "Jadefeuer-Satyrn im Süden der Jadefeuerschlucht (um 35.9, 67.5), 47–54: Teufelsanbeter, Schattenpirscher und Schurken für Teufelsstoff und Magiestoff. GamingCY nennt es die beste Farm ohne Beruf.",
+    "steps": [
+     "In den südlichen Teil der Schlucht reiten und Satyrn paarweise ziehen.",
+     "Vor dem Pull auf getarnte Schattenpirscher und Schurken achten.",
+     "Teufelsstoff und Magiestoff looten; Dämonische Runen sind gebunden und unverkäuflich."
+    ],
+    "risks": "Getarnte Satyrn kommen ungesehen dazu. Dämonische Runen sind beim Aufheben gebunden."
+   }
+  },
+  {
+   "id": "rare-sm-graveyard",
+   "reports": [
+    {
+     "g": [
+      5.4
+     ],
+     "kind": "estimate",
+     "basis": "AH model, Graveyard solo incl. Vishas and Thalnos, 2.6 runs/h (vendor value 4.5 g/h)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_dungeons"
+    }
+   ],
+   "src": [
+    "rb_dungeons",
+    "wm_rogue",
+    "wm_warlock"
+   ]
+  },
+  {
+   "id": "rune-dire-maul",
+   "reports": [
+    {
+     "g": [
+      25
+     ],
+     "kind": "estimate",
+     "basis": "AH model, Rich Thorium jump run with Zevrim and Alzzin, 4 runs/h, Mining 275 (ore from the veins not included)",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_dungeons"
+    }
+   ],
+   "src": [
+    "rb_dungeons"
+   ]
+  },
+  {
+   "id": "rune-stratholme",
+   "reports": [
+    {
+     "g": [
+      6.4
+     ],
+     "kind": "estimate",
+     "basis": "AH model per player, live-side Righteous Orb run, 1 run/h in a group of five",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_dungeons"
+    }
+   ],
+   "src": [
+    "rb_dungeons"
+   ]
+  },
+  {
+   "id": "rune-blackrock-spire",
+   "reports": [
+    {
+     "g": [
+      22.6
+     ],
+     "kind": "estimate",
+     "basis": "AH model per player, full clear in about 180 min",
+     "date": "2026-12-21",
+     "specs": [],
+     "src": "rb_dungeons"
+    }
+   ],
+   "src": [
+    "rb_dungeons"
+   ]
+  }
+ ]
+}

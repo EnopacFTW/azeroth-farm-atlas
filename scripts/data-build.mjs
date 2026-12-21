@@ -664,7 +664,8 @@ for (const e of COMMUNITY.spots) {
   } else {
     const picked = new Map();
     for (const n of npcInfo.values()) {
-      const named = !!e.mobs && !!n.friendly && !(n.npcFlags > 0) && ![1, 3].includes(n.rank);
+      // friendlyElite: elite villagers of one faction (e.g. Pyrewood for Horde) - opt-in per spot, never city guards (rank 3)
+      const named = !!e.mobs && !!n.friendly && !(n.npcFlags > 0) && (![1, 3].includes(n.rank) || (e.friendlyElite && n.rank === 1));
       if ((!n.hostile && !named) || n.lmin == null || !tokenOk(n.name, e.mobs)) continue;
       // without mob names the target items select the mobs: only mobs that drop one of them
       if (!e.mobs && !e.allMobs && !(lootByNpc.get(n.id) ?? []).some((l) => itemSet.has(l.item) && (l.rate == null || l.rate > 0))) continue;

@@ -2,6 +2,61 @@
   "_doc": "Dungeon farms page (researched 2026-12, own wording). Each entry extends a resolved community spot (`spot` = community-spots/spot-guides id): run name, solo/group, time per run, a station-by-station route through the dungeon and, where the spot has no farm guide, a todo list and risks. Routes follow the Classic dungeon layout (no spawn coordinates inside instances); Forever changes are noted in the spot guides. Times are what guides report, not measured.",
   "farms": [
     {
+      "spot": "gold-rfc-bosses",
+      "mode": "solo",
+      "kind": "boss",
+      "bosses": [
+        "Oggleflint",
+        "Taragaman the Hungerer",
+        "Jergosh the Invoker",
+        "Bazzalan"
+      ],
+      "en": {
+        "title": "Ragefire Chasm – Protection Paladin solo clear",
+        "about": "The Forever paladin guide clears Ragefire Chasm (and later Shadowfang Keep) solo as Protection at 20–30: one pack at a time with Seal of Fury, cooldowns saved for bad pulls, and the bosses' gear and quest items as the profit. No hourly figure published.",
+        "prep": [
+          "Level 20–30, Protection, shield and one-hand weapon; Seal of Fury, Divine Protection, Hammer of Justice, Lay on Hands.",
+          "Entrance: the Cleft of Shadow in Orgrimmar (Horde); Alliance paladins cannot reach it.",
+          "Since Nov 20 a dungeon can be entered 5 times per hour."
+        ],
+        "route": [
+          "Clear the trogg packs at the entrance one at a time.",
+          "Oggleflint in the trogg cave: pull him with his last guard.",
+          "Taragaman the Hungerer in the lava hall: fight away from the lava; Hammer of Justice his Uppercut window.",
+          "Jergosh the Invoker in the cultist rooms: interrupt with Hammer of Justice, cleanse his curse.",
+          "Bazzalan at the end: he poisons – Purify and finish him.",
+          "Loot and reset."
+        ],
+        "sell": [
+          "Boss gear – equip or auction house (BoE).",
+          "Linen and vendor trash – vendor in Orgrimmar."
+        ],
+        "risks": "Searing Blade casters hit hard at low level; Lay on Hands has a 20-minute cooldown, so one bad pull per run is all you get."
+      },
+      "de": {
+        "title": "Flammenschlund – Schutz-Paladin solo",
+        "about": "Der Forever-Paladin-Guide räumt den Flammenschlund (und später Burg Schattenfang) solo als Schutz mit 20–30: ein Pack nach dem anderen mit Siegel der Wut, Abklingzeiten für schlechte Pulls aufheben, Gewinn sind die Ausrüstung und Questgegenstände der Bosse. Kein Stundenwert veröffentlicht.",
+        "prep": [
+          "Stufe 20–30, Schutz, Schild und Einhandwaffe; Siegel der Wut, Göttlicher Schutz, Hammer der Gerechtigkeit, Handauflegung.",
+          "Eingang: die Kluft der Schatten in Orgrimmar (Horde); Allianz-Paladine kommen nicht hin.",
+          "Seit dem 20. Nov. kann man einen Dungeon 5-mal pro Stunde betreten."
+        ],
+        "route": [
+          "Die Trogg-Packs am Eingang einzeln räumen.",
+          "Flintauge in der Trogghöhle: mit seiner letzten Wache ziehen.",
+          "Taragaman der Hungerleider in der Lavahalle: weg von der Lava kämpfen; Hammer der Gerechtigkeit für sein Aufwärtshaken-Fenster.",
+          "Jergosh der Herbeirufer in den Kultistenräumen: mit Hammer der Gerechtigkeit unterbrechen, seinen Fluch reinigen.",
+          "Bazzalan am Ende: Er vergiftet – Läutern und ihn erledigen.",
+          "Looten und zurücksetzen."
+        ],
+        "sell": [
+          "Bossausrüstung – anlegen oder Auktionshaus (BoE).",
+          "Leinenstoff und Händlerware – Händler in Orgrimmar."
+        ],
+        "risks": "Searingblade-Zauberer treffen auf niedriger Stufe hart; Handauflegung hat 20 Minuten Abklingzeit, also bleibt pro Run nur ein schlechter Pull."
+      }
+    },
+    {
       "spot": "wool-shadowfang",
       "mode": "both",
       "run": "25–35 min",
@@ -47,6 +102,56 @@
       }
     },
     {
+      "spot": "gold-wc-cobrahn",
+      "mode": "solo",
+      "kind": "boss",
+      "bosses": [
+        "Lord Cobrahn"
+      ],
+      "en": {
+        "title": "Wailing Caverns – Cobrahn and Anacondra solo",
+        "about": "A short boss run for a rogue or Beast Mastery hunter at 18–24: sneak or pet-tank to two Fanglords, take their blue drops and reset. Named in the Forever rogue and hunter guides (one creator video, no hourly figure). Lady Anacondra is in the game but not in our spawn data, so the vendor value below covers Cobrahn only.",
+        "prep": [
+          "Level 18–24 with bandages and a few healing potions; rogues need Stealth, Gouge, Kick and Evasion, hunters a sturdy pet with Mend Pet.",
+          "Entrance: the cave mouth below the oasis south-west of the Crossroads (Lushwater Oasis), The Barrens.",
+          "Mind the lockout: since Nov 20 you can enter a dungeon 5 times per hour."
+        ],
+        "route": [
+          "Enter and follow the left-hand tunnel up the ramp.",
+          "Rogue: stay in stealth past the Deviate packs; hunter: pull single packs to the pet and trap the second mob.",
+          "Lord Cobrahn in his room on the upper level: he turns into a serpent at low health – Kick his heals, use Evasion when he hits hard.",
+          "Lady Anacondra in the next chamber: hunters let the pet tank and shoot from range; rogues Gouge and Kick her Sleep and heals.",
+          "Loot, walk out and reset."
+        ],
+        "sell": [
+          "Bound blue boss drops – equip or vendor.",
+          "Deviate Scales and leather from the way – auction house."
+        ],
+        "risks": "Other players may have killed the bosses; a dead pet in the middle of a fight ends the run. Repairs eat into a slow run."
+      },
+      "de": {
+        "title": "Höhlen des Wehklagens – Kobrahn und Anacondra solo",
+        "about": "Ein kurzer Boss-Run für Schurken oder Tierherrschafts-Jäger mit 18–24: zu zwei Giftzahnlords schleichen oder den Begleiter tanken lassen, ihre blauen Drops mitnehmen und zurücksetzen. In den Forever-Guides für Schurken und Jäger genannt (ein Creator-Video, kein Stundenwert). Lady Anacondra gibt es im Spiel, aber nicht in unseren Spawndaten – der Händlerwert unten gilt nur für Kobrahn.",
+        "prep": [
+          "Stufe 18–24 mit Verbänden und ein paar Heiltränken; Schurken brauchen Verstohlenheit, Solarplexus, Tritt und Entrinnen, Jäger einen robusten Begleiter mit Tier heilen.",
+          "Eingang: die Höhle unter der Oase südwestlich des Wegekreuzes (Oase des Lebenswassers), Brachland.",
+          "Sperre beachten: Seit dem 20. Nov. kann man einen Dungeon 5-mal pro Stunde betreten."
+        ],
+        "route": [
+          "Eintreten und dem linken Tunnel die Rampe hinauf folgen.",
+          "Schurke: verstohlen an den Deviat-Packs vorbei; Jäger: einzelne Packs zum Begleiter ziehen und den zweiten Mob einfrieren.",
+          "Lord Kobrahn in seinem Raum auf der oberen Ebene: Bei wenig Leben wird er zur Schlange – seine Heilungen treten, bei harten Treffern Entrinnen.",
+          "Lady Anacondra in der nächsten Kammer: Jäger lassen den Begleiter tanken und schießen aus der Distanz; Schurken unterbrechen Schlaf und Heilung mit Solarplexus und Tritt.",
+          "Looten, hinausgehen und zurücksetzen."
+        ],
+        "sell": [
+          "Gebundene blaue Bossdrops – anlegen oder beim Händler verkaufen.",
+          "Deviatschuppen und Leder vom Weg – Auktionshaus."
+        ],
+        "risks": "Andere Spieler haben die Bosse vielleicht schon getötet; ein toter Begleiter mitten im Kampf beendet den Run. Reparaturen fressen an einem langsamen Run."
+      }
+    },
+    {
       "spot": "wool-stockade",
       "mode": "solo",
       "run": "20–30 min",
@@ -73,6 +178,68 @@
           "Ostflügel zuletzt: die Gefangenen dort betäuben – Schmuckstück bereithalten.",
           "Hinauslaufen und zurücksetzen."
         ]
+      }
+    },
+    {
+      "spot": "gold-bfd-bosses",
+      "mode": "solo",
+      "kind": "boss",
+      "bosses": [
+        "Ghamoo-ra",
+        "Lady Sarevess",
+        "Gelihast",
+        "Lorgus Jett",
+        "Old Serra'kis",
+        "Twilight Lord Kelris",
+        "Aku'mai"
+      ],
+      "en": {
+        "title": "Blackfathom Deeps – hunter solo boss run",
+        "about": "The Forever hunter guide clears Blackfathom Deeps solo at about 30: one pack at a time with the pet and a trap, every boss pulled away from its adds. Long fights, no published hourly figure – a levelling dungeon that pays its own repairs with boss drops.",
+        "prep": [
+          "Level about 30 (28–34) with Freezing Trap, Scare Beast, Scorpid Sting, Mend Pet, Feign Death and bandages.",
+          "Entrance: the sunken temple at Zoram Strand on the north-west coast of Ashenvale; swim down to the door.",
+          "Bring food for the pet and enough ammo for long boss fights."
+        ],
+        "route": [
+          "Ghamoo-ra, the turtle in the first pool: pet tanks, you shoot from the ledge.",
+          "Lady Sarevess in the flooded hall: pull her to the pet away from her two adds; trap one add.",
+          "Gelihast in the murloc cave: clear the murlocs first, then pull him alone.",
+          "Lorgus Jett patrols with his Twilight guards: trap a guard, kill Jett first.",
+          "Old Serra'kis in the deep pool before the last area: pet tanks under water.",
+          "Twilight Lord Kelris at the altar: he sleeps the pet – Feign Death and re-pull if threat goes wrong.",
+          "Light the altar fires, fight the waves, then Aku'mai in her lair: keep Mend Pet up through her frenzy.",
+          "Loot and reset."
+        ],
+        "sell": [
+          "Boss blues – equip, auction house (BoE) or vendor.",
+          "Cloth and leather from the trash – auction house."
+        ],
+        "risks": "Caster packs focus the pet; long boss fights drain mana and ammo. There is no easy exit before about level 30."
+      },
+      "de": {
+        "title": "Tiefschwarze Grotte – Jäger-Solo-Bossrun",
+        "about": "Der Forever-Jäger-Guide räumt die Tiefschwarze Grotte solo mit etwa 30: ein Pack nach dem anderen mit Begleiter und Falle, jeder Boss weg von seinen Adds gezogen. Lange Kämpfe, kein veröffentlichter Stundenwert – ein Level-Dungeon, der seine Reparaturen mit Bossdrops bezahlt.",
+        "prep": [
+          "Stufe etwa 30 (28–34) mit Eiskältefalle, Wildtier ängstigen, Skorpidstich, Tier heilen, Totstellen und Verbänden.",
+          "Eingang: der versunkene Tempel am Zoramstrand an der Nordwestküste des Eschentals; zur Tür hinabschwimmen.",
+          "Futter für den Begleiter und genug Munition für lange Bosskämpfe mitnehmen."
+        ],
+        "route": [
+          "Ghamoo-ra, die Schildkröte im ersten Becken: Begleiter tankt, man schießt vom Vorsprung.",
+          "Lady Sarevess in der gefluteten Halle: weg von ihren zwei Adds zum Begleiter ziehen; ein Add einfrieren.",
+          "Gelihast in der Murlochöhle: zuerst die Murlocs räumen, dann ihn allein ziehen.",
+          "Lorgus Jett patrouilliert mit seinen Twilight-Wachen: eine Wache einfrieren, Jett zuerst töten.",
+          "Old Serra'kis im tiefen Becken vor dem letzten Bereich: Begleiter tankt unter Wasser.",
+          "Twilight-Lord Kelris am Altar: Er schläfert den Begleiter ein – bei Bedrohungsproblemen Totstellen und neu ziehen.",
+          "Die Altarfeuer entzünden, die Wellen bekämpfen, dann Aku'mai in ihrem Hort: Tier heilen während ihrer Raserei aufrechthalten.",
+          "Looten und zurücksetzen."
+        ],
+        "sell": [
+          "Blaue Bossdrops – anlegen, Auktionshaus (BoE) oder Händler.",
+          "Stoff und Leder vom Trash – Auktionshaus."
+        ],
+        "risks": "Zauberer-Packs gehen auf den Begleiter; lange Bosskämpfe kosten Mana und Munition. Vor etwa Stufe 30 gibt es keinen leichten Ausweg."
       }
     },
     {
@@ -525,6 +692,67 @@
       }
     },
     {
+      "spot": "rare-brd-roccor",
+      "mode": "solo",
+      "run": "~15 min",
+      "kind": "boss",
+      "bosses": [
+        "Lord Roccor"
+      ],
+      "en": {
+        "title": "Blackrock Depths – Lord Roccor solo",
+        "about": "A short in-and-out run at 60: Lord Roccor (rare elite, 51) waits in the Halls of the Law right behind the entrance. RankedBoost models about 6 g/h at auction prices (about 5.5 g/h vendor) at 4 runs per hour; the hope is the Formula: Smoking Heart of the Mountain (about 15% per kill).",
+        "prep": [
+          "Level 60, any class that can solo a level-51 elite; RankedBoost names Feral Druid and Priest. Healing potions.",
+          "Entrance: Blackrock Mountain, from the Searing Gorge (Cauldron) or the Burning Steppes side; no key needed.",
+          "Mind the lockout: 5 dungeon entries per hour since Nov 20."
+        ],
+        "route": [
+          "Enter Blackrock Depths and go down to the Halls of the Law next to the entrance.",
+          "Clear only the pack in the hall piece next to the entrance.",
+          "Wait for Lord Roccor and pull him; interrupt his heals (Earth Shock) and kill him.",
+          "Loot, walk out and reset."
+        ],
+        "todo": [
+          "Loot the formula and the Rockshard Pellets.",
+          "Vendor the bound blues.",
+          "Reset at most 5 times per hour."
+        ],
+        "sell": [
+          "Formula: Smoking Heart of the Mountain – auction house while it sells above vendor.",
+          "Rockshard Pellets – auction house.",
+          "Bound blues – vendor."
+        ],
+        "risks": "A small earner: it is a filler between bigger runs, not a main farm. Roccor is a rare and is not always there."
+      },
+      "de": {
+        "title": "Schwarzfelstiefen – Lord Roccor solo",
+        "about": "Ein kurzer Rein-raus-Run mit 60: Lord Roccor (seltener Elite, 51) wartet in den Hallen des Gesetzes gleich hinter dem Eingang. RankedBoost modelliert etwa 6 g/h zu Auktionspreisen (etwa 5,5 g/h beim Händler) bei 4 Runs pro Stunde; die Hoffnung ist die Formel: Rauchendes Herz des Berges (etwa 15 % pro Kill).",
+        "prep": [
+          "Stufe 60, jede Klasse, die einen Stufe-51-Elite solo schafft; RankedBoost nennt Wilder Druide und Priester. Heiltränke.",
+          "Eingang: Schwarzfels, von der Sengenden Schlucht (Kessel) oder der Brennenden Steppe aus; kein Schlüssel nötig.",
+          "Sperre beachten: seit dem 20. Nov. 5 Dungeon-Betretungen pro Stunde."
+        ],
+        "route": [
+          "Die Schwarzfelstiefen betreten und zu den Hallen des Gesetzes neben dem Eingang hinab.",
+          "Nur das Pack im Hallenstück neben dem Eingang räumen.",
+          "Auf Lord Roccor warten und ihn ziehen; seine Heilungen unterbrechen (Erdschock) und ihn töten.",
+          "Looten, hinausgehen und zurücksetzen."
+        ],
+        "todo": [
+          "Formel und Felssplitterkügelchen looten.",
+          "Gebundene Blaue beim Händler verkaufen.",
+          "Höchstens 5-mal pro Stunde zurücksetzen."
+        ],
+        "sell": [
+          "Formel: Rauchendes Herz des Berges – Auktionshaus, solange sie über Händlerpreis verkauft.",
+          "Felssplitterkügelchen – Auktionshaus.",
+          "Gebundene Blaue – Händler."
+        ],
+        "risks": "Ein kleiner Verdienst: Lückenfüller zwischen größeren Runs, keine Hauptfarm. Roccor ist ein Rare und nicht immer da."
+      }
+    },
+    {
       "spot": "rune-blackrock-spire",
       "mode": "group",
       "run": "45–60 min",
@@ -647,6 +875,71 @@
       }
     },
     {
+      "spot": "gold-dme-satyrs",
+      "mode": "solo",
+      "run": "~15 min",
+      "kind": "mixed",
+      "bosses": [
+        "Hydrospawn"
+      ],
+      "en": {
+        "title": "Dire Maul East – warlock satyr and imp run",
+        "about": "A warlock solo run through the satyr tunnels: enslave the Hellcallers, kill their imps and the Wildspawn packs, and use an enslaved demon on Hydrospawn. RankedBoost models about 41 g/h at auction (27.6 g/h vendor) at 4 runs and 74 kills per run, plus random drops; it is the best warlock dungeon farm in that model.",
+        "prep": [
+          "Level 60 warlock with Subjugate Demon (Enslave), Banish and soul shards.",
+          "Powerful Anti-Venom (First Aid 300) against the satyr poison.",
+          "Entrance: Dire Maul East in central Feralas; reach the lower tunnels by the jump from the east balcony. 5 entries per hour since Nov 20."
+        ],
+        "route": [
+          "Jump down from the east balcony into the first tunnel.",
+          "Kill the stealthed satyrs in tunnel 1 one by one.",
+          "Subjugate each Wildspawn Hellcaller and DoT its imps; the demon fights for you.",
+          "Park the enslaved demon in the pool and kill Hydrospawn with it.",
+          "Clear the Rogue and Trickster packs with Subjugate and Banish; watch the rogues' stun.",
+          "Loot everything, walk out and reset."
+        ],
+        "todo": [
+          "Keep an enslaved Hellcaller up as your tank.",
+          "Banish the second demon of a pull.",
+          "Loot Felcloth, Runecloth and Essence of Water."
+        ],
+        "sell": [
+          "Felcloth and Runecloth – auction house.",
+          "Essence of Water – auction house.",
+          "Bound boss drops and Demonic Runes – vendor."
+        ],
+        "risks": "Enslave breaks at the worst moment; Wildspawn Rogues stun. Other players farm Dire Maul East too."
+      },
+      "de": {
+        "title": "Düsterbruch Ost – Hexenmeister-Satyr- und Wichtelrun",
+        "about": "Ein Solo-Run für Hexenmeister durch die Satyrtunnel: die Höllenrufer versklaven, ihre Wichtel und die Wildhufe-Packs töten und einen versklavten Dämon auf Hydrobrut ansetzen. RankedBoost modelliert etwa 41 g/h zu Auktionspreisen (27,6 g/h beim Händler) bei 4 Runs und 74 Kills pro Run, dazu Zufallsdrops; im Modell die beste Hexenmeister-Dungeonfarm.",
+        "prep": [
+          "Hexenmeister Stufe 60 mit Dämonensklave, Verbannen und Seelensplittern.",
+          "Mächtiges Gegengift (Erste Hilfe 300) gegen das Satyrgift.",
+          "Eingang: Düsterbruch Ost im zentralen Feralas; die unteren Tunnel per Sprung vom Ostbalkon erreichen. Seit dem 20. Nov. 5 Betretungen pro Stunde."
+        ],
+        "route": [
+          "Vom Ostbalkon in den ersten Tunnel springen.",
+          "Die getarnten Satyrn in Tunnel 1 einzeln töten.",
+          "Jeden Höllenrufer der Wildhufe versklaven und seine Wichtel mit DoTs belegen; der Dämon kämpft für einen.",
+          "Den versklavten Dämon im Becken abstellen und damit Hydrobrut töten.",
+          "Die Schurken- und Schwindler-Packs mit Dämonensklave und Verbannen räumen; auf die Betäubung der Schurken achten.",
+          "Alles looten, hinausgehen und zurücksetzen."
+        ],
+        "todo": [
+          "Einen versklavten Höllenrufer als Tank halten.",
+          "Den zweiten Dämon eines Pulls verbannen.",
+          "Teufelsstoff, Runenstoff und Essenz des Wassers looten."
+        ],
+        "sell": [
+          "Teufelsstoff und Runenstoff – Auktionshaus.",
+          "Essenz des Wassers – Auktionshaus.",
+          "Gebundene Bossdrops und Dämonische Runen – Händler."
+        ],
+        "risks": "Die Versklavung bricht im ungünstigsten Moment; Schurken der Wildhufe betäuben. Andere Spieler farmen Düsterbruch Ost ebenfalls."
+      }
+    },
+    {
       "spot": "rune-stratholme",
       "mode": "both",
       "run": "30–45 min",
@@ -671,6 +964,66 @@
           "Gruppe: Scharlachrote Seite bis Archivar Galford und Balnazzar.",
           "Hinauslaufen und zurücksetzen."
         ]
+      }
+    },
+    {
+      "spot": "rune-strat-skeletons",
+      "mode": "solo",
+      "run": "~23 min",
+      "kind": "trash",
+      "en": {
+        "title": "Stratholme – Protection Paladin skeleton pulls",
+        "about": "Protection Paladin AoE on the non-elite Skeletal Guardians and Berserkers of the undead side. RankedBoost models about 20.5 g/h at auction (12.4 g/h vendor) at 2.6 runs and about 100 kills per run, plus random drops. Forever cut Consecration to four targets and 0.042 spell power per tick, so pulls stay at four.",
+        "prep": [
+          "Level 60, Protection with a shield and a slow weapon; Exorcism, Holy Wrath, Consecration, Seal of Wisdom.",
+          "Entrance: the Service Entrance (undead side) of Stratholme in the north of the Eastern Plaguelands; no key needed for the skeleton streets.",
+          "Mobs respawn after 2 hours; reset when the three streets are empty (5 entries per hour)."
+        ],
+        "route": [
+          "Enter by the Service Entrance and go to King's Square.",
+          "Pull up to four skeletons: Exorcism, Holy Wrath, then Consecration; finish by hand.",
+          "Market Row: repeat, skip the elite Cadavers and Plague Ghouls.",
+          "Festival Lane: last skeleton street; avoid the Patchwork Horror.",
+          "Walk out and reset."
+        ],
+        "todo": [
+          "Pull at most four skeletons at a time.",
+          "Use Seal of Wisdom when mana runs low.",
+          "Loot Runecloth, Essence and Ichor of Undeath from every pile."
+        ],
+        "sell": [
+          "Runecloth (about 30% of kills) – auction house.",
+          "Essence of Undeath (about 2%) – auction house.",
+          "Ichor of Undeath (about 6%) – vendor unless the auction house pays more."
+        ],
+        "risks": "Elite Cadavers, Plague Ghouls and the Patchwork Horror stand between the skeletons; a fifth mob in a pull takes no Consecration damage."
+      },
+      "de": {
+        "title": "Stratholme – Skelett-Pulls für Schutz-Paladine",
+        "about": "Schutz-Paladin-AoE auf die nicht-elitären Skelettwächter und Skelettberserker der untoten Seite. RankedBoost modelliert etwa 20,5 g/h zu Auktionspreisen (12,4 g/h beim Händler) bei 2,6 Runs und etwa 100 Kills pro Run, dazu Zufallsdrops. Forever hat Weihe auf vier Ziele und 0,042 Zaubermacht pro Tick gesenkt, also bleiben die Pulls bei vier.",
+        "prep": [
+          "Stufe 60, Schutz mit Schild und langsamer Waffe; Exorzismus, Heiliger Zorn, Weihe, Siegel der Weisheit.",
+          "Eingang: der Dienstboteneingang (untote Seite) von Stratholme im Norden der Östlichen Pestländer; für die Skelettstraßen ist kein Schlüssel nötig.",
+          "Mobs spawnen nach 2 Stunden neu; zurücksetzen, wenn die drei Straßen leer sind (5 Betretungen pro Stunde)."
+        ],
+        "route": [
+          "Durch den Dienstboteneingang zum Königsplatz.",
+          "Bis zu vier Skelette ziehen: Exorzismus, Heiliger Zorn, dann Weihe; den Rest von Hand.",
+          "Marktgasse: wiederholen, die elitären Kadaver und Seuchenghule auslassen.",
+          "Festgasse: letzte Skelettstraße; dem Flickwerkschrecken ausweichen.",
+          "Hinausgehen und zurücksetzen."
+        ],
+        "todo": [
+          "Höchstens vier Skelette auf einmal ziehen.",
+          "Bei wenig Mana Siegel der Weisheit nutzen.",
+          "Runenstoff, Essenz und Sekret des Untodes von jedem Haufen looten."
+        ],
+        "sell": [
+          "Runenstoff (etwa 30 % der Kills) – Auktionshaus.",
+          "Essenz des Untodes (etwa 2 %) – Auktionshaus.",
+          "Sekret des Untodes (etwa 6 %) – Händler, außer das Auktionshaus zahlt mehr."
+        ],
+        "risks": "Elitäre Kadaver, Seuchenghule und der Flickwerkschrecken stehen zwischen den Skeletten; ein fünfter Mob im Pull bekommt keinen Weihe-Schaden."
       }
     },
     {

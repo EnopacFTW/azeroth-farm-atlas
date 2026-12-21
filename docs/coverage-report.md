@@ -1,6 +1,6 @@
 # Coverage-Report (automatisch erzeugt)
 
-Build: 2026-12-21T22:18:03.903Z  ·  Seed SHA-256: `5822ae4c9e2e6bd0…`
+Build: 2026-12-21T23:27:07.492Z  ·  Seed SHA-256: `f16063b70593d722…`
 
 ## Datensätze
 
@@ -15,9 +15,9 @@ Build: 2026-12-21T22:18:03.903Z  ·  Seed SHA-256: `5822ae4c9e2e6bd0…`
 | lootRows | 316092 |
 | lootRowsForeverRelation | 161687 |
 | lootRowsClassicWithRate | 154405 |
-| spots | 1983 |
+| spots | 2005 |
 | curatedRoutes | 0 |
-| communitySpots | 287 |
+| communitySpots | 309 |
 | skippedLootReferences | 19125 |
 
 ## Spots je Levelband und Farmziel (offene Welt)
@@ -25,15 +25,15 @@ Build: 2026-12-21T22:18:03.903Z  ·  Seed SHA-256: `5822ae4c9e2e6bd0…`
 | Band | xp | gold | cloth | skinning | mining | herbalism | fishing | rare |
 |---|---|---|---|---|---|---|---|---|
 | 1-10 | 203 | 112 | 112 | 76 | 5 | 20 | 7 | 19 |
-| 11-20 | 341 | 203 | 201 | 118 | 37 | 70 | 19 | 62 |
-| 21-30 | 288 | 173 | 164 | 108 | 57 | 76 | 19 | 98 |
-| 31-40 | 300 | 166 | 137 | 117 | 70 | 84 | 13 | 194 |
-| 41-50 | 319 | 183 | 127 | 135 | 66 | 78 | 13 | 204 |
-| 51-60 | 324 | 214 | 148 | 127 | 69 | 78 | 15 | 219 |
+| 11-20 | 345 | 206 | 205 | 118 | 37 | 70 | 19 | 62 |
+| 21-30 | 293 | 174 | 167 | 108 | 57 | 76 | 19 | 98 |
+| 31-40 | 304 | 166 | 137 | 119 | 70 | 84 | 13 | 194 |
+| 41-50 | 320 | 183 | 127 | 136 | 66 | 78 | 13 | 204 |
+| 51-60 | 329 | 215 | 149 | 131 | 69 | 78 | 15 | 219 |
 
 ## Community-Spots
 
-Aufgelöst: 287
+Aufgelöst: 309
 
 
 ## Quellen

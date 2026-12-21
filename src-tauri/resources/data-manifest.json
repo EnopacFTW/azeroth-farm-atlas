@@ -1,6 +1,6 @@
 {
   "seedSchemaVersion": 5,
-  "builtAt": "2026-12-21T22:18:03.903Z",
+  "builtAt": "2026-12-21T23:27:07.492Z",
   "sources": [
     {
       "id": "questiedb_forever",
@@ -61,18 +61,18 @@
     "lootRows": 316092,
     "lootRowsForeverRelation": 161687,
     "lootRowsClassicWithRate": 154405,
-    "spots": 1983,
+    "spots": 2005,
     "spotsByKind": {
       "fishing_pool": 10,
       "fishing_zone": 37,
-      "instance_run": 20,
-      "mob_cluster": 1185,
+      "instance_run": 26,
+      "mob_cluster": 1201,
       "mob_scattered": 48,
       "node_zone": 395,
       "rare_mob": 288
     },
     "curatedRoutes": 0,
-    "communitySpots": 287,
+    "communitySpots": 309,
     "skippedLootReferences": 19125
   },
   "coverage": {
@@ -87,9 +87,9 @@
       "rare": 19
     },
     "11-20": {
-      "xp": 341,
-      "gold": 203,
-      "cloth": 201,
+      "xp": 345,
+      "gold": 206,
+      "cloth": 205,
       "skinning": 118,
       "mining": 37,
       "herbalism": 70,
@@ -97,9 +97,9 @@
       "rare": 62
     },
     "21-30": {
-      "xp": 288,
-      "gold": 173,
-      "cloth": 164,
+      "xp": 293,
+      "gold": 174,
+      "cloth": 167,
       "skinning": 108,
       "mining": 57,
       "herbalism": 76,
@@ -107,35 +107,35 @@
       "rare": 98
     },
     "31-40": {
-      "xp": 300,
+      "xp": 304,
       "gold": 166,
       "cloth": 137,
-      "skinning": 117,
+      "skinning": 119,
       "mining": 70,
       "herbalism": 84,
       "fishing": 13,
       "rare": 194
     },
     "41-50": {
-      "xp": 319,
+      "xp": 320,
       "gold": 183,
       "cloth": 127,
-      "skinning": 135,
+      "skinning": 136,
       "mining": 66,
       "herbalism": 78,
       "fishing": 13,
       "rare": 204
     },
     "51-60": {
-      "xp": 324,
-      "gold": 214,
-      "cloth": 148,
-      "skinning": 127,
+      "xp": 329,
+      "gold": 215,
+      "cloth": 149,
+      "skinning": 131,
       "mining": 69,
       "herbalism": 78,
       "fishing": 15,
       "rare": 219
     }
   },
-  "seedSha256": "5822ae4c9e2e6bd0a1cabece12d57829742b23fd42a0560bdd1259349baf76e2"
+  "seedSha256": "f16063b70593d722beb019c85610c03c8bf35231a63c1618e9a2795fc94f5592"
 }
